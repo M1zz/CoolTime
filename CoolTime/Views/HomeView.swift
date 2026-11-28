@@ -6,6 +6,7 @@ import LeeoKit
 struct HomeView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var manager = CooldownManager()
     @State private var selectedItem: CooldownItem?
     private let router = CoolTimeRouter.shared
@@ -271,9 +272,14 @@ struct HomeView: View {
 
     // MARK: - Summary Section
 
+    /// 두 칸씩 놓는 줄. 아주 큰 글자에서는 반 폭에 숫자가 안 들어가 한 칸씩 세운다.
+    private var summaryRow: AnyLayout {
+        typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 12)) : AnyLayout(HStackLayout(spacing: 12))
+    }
+
     private var summarySection: some View {
         VStack(spacing: 12) {
-            HStack(spacing: 12) {
+            summaryRow {
                 SummaryCard(
                     title: String(localized: "준수율"),
                     value: "\(Int(manager.overallComplianceRate * 100).formatted())%",
@@ -293,7 +299,7 @@ struct HomeView: View {
                 .accessibilityLabel("이번 달 예상 절약 금액 \(manager.monthlySavings)원")
             }
 
-            HStack(spacing: 12) {
+            summaryRow {
                 SummaryCard(
                     title: String(localized: "사용 가능"),
                     value: String(localized: "\(manager.availableItems.count)개"),
