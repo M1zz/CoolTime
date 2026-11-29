@@ -109,15 +109,9 @@ struct UseItemSheet: View {
                 .font(.title2)
                 .foregroundStyle(AppTheme.warning)
 
-            VStack(alignment: .leading, spacing: 4) {
-                Text("쿨타임 중입니다!")
-                    .font(.subheadline)
-                    .fontWeight(.semibold)
-
-                Text("지금 사용하면 준수율이 낮아집니다")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-            }
+            Text("지금 사용하면 준수율이 낮아집니다")
+                .font(.subheadline)
+                .fontWeight(.semibold)
 
             Spacer()
         }

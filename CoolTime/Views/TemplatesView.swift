@@ -15,23 +15,6 @@ struct TemplatesView: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 24) {
-                    // 헤더
-                    VStack(spacing: 8) {
-                        Image(systemName: "sparkles")
-                            .font(.largeTitle)
-                            .foregroundStyle(.yellow)
-                        
-                        Text("추천 템플릿")
-                            .font(.title2)
-                            .fontWeight(.bold)
-                        
-                        Text("자주 사용하는 쿨타임 항목들이에요\n탭해서 바로 추가하세요")
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
-                            .multilineTextAlignment(.center)
-                    }
-                    .padding()
-                    
                     // 카테고리별 템플릿
                     ForEach(TemplateCategory.allCases, id: \.self) { category in
                         categorySection(category)

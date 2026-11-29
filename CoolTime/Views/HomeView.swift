@@ -425,11 +425,6 @@ struct HomeView: View {
                 .font(.title2)
                 .fontWeight(.bold)
 
-            Text("템플릿에서 추가하거나\n직접 만들어보세요")
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
-                .multilineTextAlignment(.center)
-
             HStack(spacing: 12) {
                 Button(action: { manager.showingTemplates = true }) {
                     HStack {
@@ -512,7 +507,7 @@ struct SummaryCard: View {
 
 // MARK: - Settings View
 
-/// 설정 화면 (개발자 문의 포함)
+/// 설정 화면
 struct SettingsView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var purchases = PurchaseManager.shared
@@ -524,7 +519,6 @@ struct SettingsView: View {
         NavigationStack {
             Form {
                 planSection
-                DeveloperContactSection()
                 Section {
                     LeeoSupportSection<CoolTimeSpec>()
                 } header: {
@@ -576,24 +570,6 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
-        }
-    }
-}
-
-// MARK: - 개발자 문의
-struct DeveloperContactSection: View {
-    var body: some View {
-        Section {
-            Link(destination: URL(string: "mailto:leeo@kakao.com")!) {
-                Label("이메일로 문의하기", systemImage: "envelope")
-            }
-            Link(destination: URL(string: "https://instagram.com/lee25_ios")!) {
-                Label("인스타그램 DM (@lee25_ios)", systemImage: "paperplane")
-            }
-        } header: {
-            Text("개발자에게 문의")
-        } footer: {
-            Text("버그 제보와 기능 제안을 환영합니다.")
         }
     }
 }
