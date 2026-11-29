@@ -118,31 +118,35 @@ struct OnboardingPageView: View {
     let page: OnboardingPage
 
     var body: some View {
-        VStack(spacing: 24) {
-            Spacer()
+        // 큰 글자에서는 한 장이 화면을 넘친다 — 줄이지 않고 스크롤로 끝까지 읽게 한다.
+        // 짧을 때는 화면 높이만큼 늘려 가운데에 둔다.
+        GeometryReader { proxy in
+            ScrollView {
+                VStack(spacing: 24) {
+                    // 이모지
+                    Text(page.emoji)
+                        .font(.system(size: 100))
 
-            // 이모지
-            Text(page.emoji)
-                .font(.system(size: 100))
+                    // 제목
+                    Text(page.title)
+                        .font(.title)
+                        .fontWeight(.bold)
+                        .multilineTextAlignment(.center)
+                        .lineSpacing(4)
 
-            // 제목
-            Text(page.title)
-                .font(.title)
-                .fontWeight(.bold)
-                .multilineTextAlignment(.center)
-                .lineSpacing(4)
-
-            // 설명
-            Text(page.description)
-                .font(.body)
-                .foregroundStyle(.secondary)
-                .multilineTextAlignment(.center)
-                .lineSpacing(4)
-
-            Spacer()
-            Spacer()
+                    // 설명
+                    Text(page.description)
+                        .font(.body)
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
+                        .lineSpacing(4)
+                }
+                .padding(.horizontal, 32)
+                .padding(.vertical, 24)
+                .frame(maxWidth: .infinity, minHeight: proxy.size.height)
+            }
+            .scrollBounceBehavior(.basedOnSize)
         }
-        .padding(.horizontal, 32)
     }
 }
 

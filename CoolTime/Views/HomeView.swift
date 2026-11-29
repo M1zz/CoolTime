@@ -274,13 +274,13 @@ struct HomeView: View {
 
     // MARK: - Summary Section
 
-    /// 두 칸씩 놓는 줄. 아주 큰 글자에서는 반 폭에 숫자가 안 들어가 한 칸씩 세운다.
-    private var summaryRow: AnyLayout {
+    /// 두 칸씩 놓는 줄(요약 카드 · 빈 화면 단추). 아주 큰 글자에서는 반 폭에 글이 안 들어가 한 칸씩 세운다.
+    private var pairRow: AnyLayout {
         typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 12)) : AnyLayout(HStackLayout(spacing: 12))
     }
 
     private var summarySection: some View {
-        summaryRow {
+        pairRow {
             SummaryCard(
                 title: String(localized: "준수율"),
                 value: "\(Int(manager.overallComplianceRate * 100).formatted())%",
@@ -423,7 +423,7 @@ struct HomeView: View {
                 .font(.title2)
                 .fontWeight(.bold)
 
-            HStack(spacing: 12) {
+            pairRow {
                 Button(action: { manager.showingTemplates = true }) {
                     HStack {
                         Image(systemName: "sparkles")
