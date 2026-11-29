@@ -278,46 +278,24 @@ struct HomeView: View {
     }
 
     private var summarySection: some View {
-        VStack(spacing: 12) {
-            summaryRow {
-                SummaryCard(
-                    title: String(localized: "준수율"),
-                    value: "\(Int(manager.overallComplianceRate * 100).formatted())%",
-                    icon: "checkmark.shield.fill",
-                    color: AppTheme.complianceColor(for: manager.overallComplianceRate),
-                    colorScheme: colorScheme
-                )
-                .accessibilityLabel("준수율 \(Int(manager.overallComplianceRate * 100))퍼센트")
+        summaryRow {
+            SummaryCard(
+                title: String(localized: "준수율"),
+                value: "\(Int(manager.overallComplianceRate * 100).formatted())%",
+                icon: "checkmark.shield.fill",
+                color: AppTheme.complianceColor(for: manager.overallComplianceRate),
+                colorScheme: colorScheme
+            )
+            .accessibilityLabel("준수율 \(Int(manager.overallComplianceRate * 100))퍼센트")
 
-                SummaryCard(
-                    title: String(localized: "예상 절약"),
-                    value: "₩\(manager.monthlySavings.formatted())",
-                    icon: "wonsign.circle.fill",
-                    color: AppTheme.ready,
-                    colorScheme: colorScheme
-                )
-                .accessibilityLabel("이번 달 예상 절약 금액 \(manager.monthlySavings)원")
-            }
-
-            summaryRow {
-                SummaryCard(
-                    title: String(localized: "사용 가능"),
-                    value: String(localized: "\(manager.availableItems.count)개"),
-                    icon: "checkmark.circle.fill",
-                    color: AppTheme.ready,
-                    colorScheme: colorScheme
-                )
-                .accessibilityLabel("사용 가능한 아이템 \(manager.availableItems.count)개")
-
-                SummaryCard(
-                    title: String(localized: "쿨타임 중"),
-                    value: String(localized: "\(manager.onCooldownItems.count)개"),
-                    icon: "clock.fill",
-                    color: AppTheme.cooldown,
-                    colorScheme: colorScheme
-                )
-                .accessibilityLabel("쿨타임 중인 아이템 \(manager.onCooldownItems.count)개")
-            }
+            SummaryCard(
+                title: String(localized: "예상 절약"),
+                value: "₩\(manager.monthlySavings.formatted())",
+                icon: "wonsign.circle.fill",
+                color: AppTheme.ready,
+                colorScheme: colorScheme
+            )
+            .accessibilityLabel("이번 달 예상 절약 금액 \(manager.monthlySavings)원")
         }
     }
 
