@@ -7,6 +7,7 @@ struct HomeView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.dynamicTypeSize) private var typeSize
+    @Environment(\.openURL) private var openURL
     @State private var manager = CooldownManager()
     @State private var selectedItem: CooldownItem?
     private let router = CoolTimeRouter.shared
@@ -42,7 +43,10 @@ struct HomeView: View {
 
                     // 요약 카드 (아이템이 있을 때만 — 없으면 0 만 늘어선다)
                     if !manager.items.isEmpty {
-                        summarySection
+                        VStack(alignment: .trailing, spacing: 10) {
+                            summarySection
+                            if manager.monthlySavings > 0 { retireLink }
+                        }
                     }
 
                     // 응원 부탁 — 이미 Pro 를 가진 사람에게만, 쿨타임을 꽤 지켜 왔을 때 드물게(방금 쓰고 돌아온 자리)
@@ -299,6 +303,27 @@ struct HomeView: View {
             )
             .accessibilityLabel("이번 달 예상 절약 금액 \(manager.monthlySavings)원")
         }
+    }
+
+    /// 아낀 돈을 퇴사각으로 넘긴다. 퇴사각이 이 금액을 매달 더 모으면 퇴사일이 얼마나 빨라지는지 보여 준다.
+    /// 퇴사각이 없으면 App Store 의 퇴사각 페이지를 연다.
+    private var retireLink: some View {
+        Button {
+            guard let url = URL(string: "firetracker://handoff/savings?monthly=\(manager.monthlySavings)"),
+                  let store = URL(string: "https://apps.apple.com/app/id6779654854") else { return }
+            openURL(url) { opened in
+                if !opened { openURL(store) }
+            }
+        } label: {
+            HStack(spacing: 4) {
+                Text("퇴사각에서 이 돈이 퇴사를 얼마나 앞당기는지 보기")
+                    .multilineTextAlignment(.trailing)
+                Image(systemName: "arrow.up.forward")
+            }
+            .font(.footnote.weight(.semibold))
+            .foregroundStyle(AppTheme.ready)
+        }
+        .buttonStyle(.plain)
     }
 
     // MARK: - Available Section

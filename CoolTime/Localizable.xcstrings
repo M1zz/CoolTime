@@ -47940,6 +47940,160 @@
           }
         }
       }
+    },
+    "퇴사각에서 이 돈이 퇴사를 얼마나 앞당기는지 보기" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شاهد في Toesagak كم يقرّب هذا المال موعد تقاعدك"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podívejte se v Toesagak, o kolik dřív díky tomu můžete skončit v práci"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se i Toesagak, hvor meget tidligere du kan stoppe med de penge"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Toesagak ansehen, wie viel früher du damit aufhören kannst"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δείτε στο Toesagak πόσο νωρίτερα μπορείτε να αποσυρθείτε με αυτά τα χρήματα"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See in Toesagak how much sooner this lets you retire"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See in Toesagak how much sooner this lets you retire"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mira en Toesagak cuánto adelanta tu jubilación este dinero"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Katso Toesagakista, kuinka paljon aiemmin voit lopettaa työt näillä rahoilla"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voir dans Toesagak de combien cet argent avance votre retraite"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lihat di Toesagak seberapa cepat uang ini memajukan pensiun Anda"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarda in Toesagak di quanto questi soldi anticipano la pensione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このお金で退職がどれだけ早まるか Toesagak で見る"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "퇴사각에서 이 돈이 퇴사를 얼마나 앞당기는지 보기"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se i Toesagak hvor mye tidligere du kan slutte med disse pengene"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bekijk in Toesagak hoeveel eerder je hiermee kunt stoppen met werken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobacz w Toesagak, o ile wcześniej dzięki tym pieniądzom rzucisz pracę"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veja no Toesagak quanto esse dinheiro antecipa sua aposentadoria"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Посмотреть в Toesagak, насколько эти деньги приблизят уход с работы"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se i Toesagak hur mycket tidigare du kan sluta jobba med de här pengarna"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูใน Toesagak ว่าเงินก้อนนี้ช่วยให้เกษียณเร็วขึ้นแค่ไหน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu paranın emekliliğini ne kadar öne çektiğini Toesagak'ta gör"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem trong Toesagak số tiền này giúp bạn nghỉ hưu sớm hơn bao lâu"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Toesagak 看看这笔钱能让你提前多久退休"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Toesagak 看看這筆錢能讓你提早多久退休"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
