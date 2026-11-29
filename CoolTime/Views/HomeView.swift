@@ -40,8 +40,10 @@ struct HomeView: View {
                         notificationPermissionBanner
                     }
 
-                    // 요약 카드
-                    summarySection
+                    // 요약 카드 (아이템이 있을 때만 — 없으면 0 만 늘어선다)
+                    if !manager.items.isEmpty {
+                        summarySection
+                    }
 
                     // 응원 부탁 — 이미 Pro 를 가진 사람에게만, 쿨타임을 꽤 지켜 왔을 때 드물게(방금 쓰고 돌아온 자리)
                     if purchases.tier == .pro {
@@ -403,10 +405,6 @@ struct HomeView: View {
             Text("'\(manager.searchText)' 검색 결과 없음")
                 .font(.headline)
                 .foregroundStyle(.secondary)
-
-            Text("다른 키워드로 검색해보세요")
-                .font(.subheadline)
-                .foregroundStyle(.tertiary)
         }
         .padding(.vertical, 40)
         .accessibilityElement(children: .combine)
