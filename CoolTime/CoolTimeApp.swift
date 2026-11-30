@@ -51,6 +51,11 @@ struct CoolTimeApp: App {
     static let cloudContainer = "iCloud.com.Ysoup.CoolTime"
     /// 이번 실행이 iCloud 와 이어져 열렸는가 (sharedModelContainer 가 한 번 정한다).
     private(set) static var usesCloud = false
+    /// 켠 실행이 첫 화면에서 몇 초 버티지 못하고 끝났는지 기억해 허브로 보낸다 (LeeoKit `LeeoCrashLoopGuard`).
+    /// MetricKit 은 크래시가 나야 보고가 오고 성능 묶음도 일부 기기만 보내, 허브에서 크래시 0건과 "안 보냄"이
+    /// 갈리지 않았다(품질 탭 안정성 "진단 안 옴"). 스펙(docs/usage-spec.json `release.stabilityEvents`)에
+    /// `launch_incomplete` 를 적어 두어 허브는 0건도 "끊긴 설치 없음"으로 읽는다.
+    static let launchGuard = LeeoCrashLoopGuard(name: "app", defaults: .standard)
 
     init() {
         #if DEBUG
@@ -61,6 +66,7 @@ struct CoolTimeApp: App {
         // 백업 금고 · 앱 실행 등록(리뷰/만족도 프롬프트 게이팅) · 크래시 진단 · 익명 사용 통계 (FeedbackHub).
         // 금고가 예약된 복원을 적용해야 하므로 저장소보다 먼저 켠다.
         LeeoKit.bootstrap(CoolTimeSpec.self)
+        Self.launchGuard.beginLaunch()
         // 알림 카테고리 설정
         NotificationManager.shared.setupNotificationCategories()
         // Siri · 단축어가 같은 저장소를 쓰게 한다 (→ CoolTimeIntents.swift)
@@ -81,6 +87,11 @@ struct CoolTimeApp: App {
                 .storeFallbackNotice()
                 // 산 칸을 영수증으로 다시 읽는다(팁 엔진도 스토어가 함께 깨운다).
                 .task { await PurchaseManager.shared.refresh() }
+                // 첫 화면이 서고 몇 초 버티면 무사히 뜬 실행이다. 지난번에 못 뜬 실행이 있으면 허브로 (→ launchGuard).
+                .task {
+                    Self.launchGuard.markLaunchSucceededAfterSurvivalDelay()
+                    await Self.launchGuard.reportIncompleteLaunches(to: LeeoUsageReporter(spec: CoolTimeSpec.self))
+                }
                 // 창 크기로 접힘을 재서 아래로 흘린다. 시트 · 알림창도 접힌 선을 비킨다 (LeeoKit Fold).
                 .foldAware()
         }
