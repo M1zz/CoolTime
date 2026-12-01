@@ -16,7 +16,7 @@ https://m1zz.github.io/CoolTime/
 
 ### 이름
 
-쿨타임
+쿨타임 - 무지출 챌린지와 절약
 
 ### 부제
 
@@ -24,7 +24,7 @@ https://m1zz.github.io/CoolTime/
 
 ### 키워드
 
-구매욕,참을성,지출줄이기,충동조절,참기,소비절제,무지출챌린지,쇼핑중독,소비통제,쇼핑참기,배달끊기,배달줄이기,절약챌린지,습관끊기,절약앱,지출관리,챌린지,금욕,장바구니
+충동구매,구매욕,참을성,지출줄이기,충동조절,소비절제,쇼핑중독,쇼핑참기,배달끊기,배달줄이기,습관끊기,지출관리,가계부,짠테크,돈모으기,저축,참기,금욕,장바구니,커피값,배달비,위시리스트
 
 ### 프로모션 텍스트
 
@@ -264,7 +264,7 @@ https://m1zz.github.io/CoolTime/zh-Hant/
 
 ### 키워드
 
-省錢,存錢,記帳,自律,習慣養成,戒購物,理財,倒數計時,計時器,外送,手搖飲,咖啡,戒酒,遊戲課金,預算,目標,克制,自制力,打卡,節制,延遲滿足,存款,開銷,小目標,攢錢
+省錢,存錢,記帳,自律,習慣養成,戒購物,理財,倒數計時,計時器,外送,手搖飲,咖啡,戒酒,遊戲課金,預算,目標,克制,自制力,打卡,節制,延遲滿足,存款,開銷,小目標,攢錢,剁手,願望清單,購物清單
 
 ### 프로모션 텍스트
 
@@ -444,7 +444,7 @@ Frena las compras impulsivas
 
 ### 키워드
 
-ahorro,hábitos,autocontrol,presupuesto,dinero,reto,sin gastos,café,alcohol,temporizador,metas
+ahorro,hábitos,autocontrol,presupuesto,dinero,reto,sin gastos,caprichos,café,temporizador,metas
 
 ### 프로모션 텍스트
 
@@ -504,7 +504,7 @@ Warten, bevor du Geld ausgibst
 
 ### 키워드
 
-Sparen,Gewohnheit,Selbstkontrolle,Budget,Finanzen,Timer,Lieferdienst,Kaffee,Alkohol,Disziplin
+Sparen,Impulskauf,Gewohnheit,Selbstkontrolle,Budget,Finanzen,Timer,Lieferdienst,Kaffee,Alkohol,Ziele
 
 ### 프로모션 텍스트
 
@@ -564,7 +564,7 @@ Patientez avant de dépenser
 
 ### 키워드
 
-économies,habitudes,maîtrise,budget,argent,défi,sans dépense,livraison,café,alcool,minuteur
+économies,habitudes,maîtrise,budget,argent,défi,sans dépense,livraison,café,alcool,minuteur,impulsif
 
 ### 프로모션 텍스트
 
@@ -684,7 +684,7 @@ Espere antes de gastar
 
 ### 키워드
 
-economia,hábitos,autocontrole,orçamento,dinheiro,desafio,sem gastos,delivery,café,bebida,timer
+economia,hábitos,autocontrole,orçamento,dinheiro,desafio,sem gastos,delivery,consumo,impulso,café
 
 ### 프로모션 텍스트
 
@@ -1103,7 +1103,7 @@ Jeda sebelum belanja
 
 ### 키워드
 
-hemat,tabungan,kebiasaan,kontrol diri,anggaran,uang,tantangan,tanpa belanja,pesan antar,kopi,timer
+hemat,tabungan,kebiasaan,kontrol diri,anggaran,uang,tantangan,impulsif,boros,pesan antar,kopi,timer
 
 ### 프로모션 텍스트
 
@@ -1283,7 +1283,7 @@ Pauza przed wydatkiem
 
 ### 키워드
 
-oszczędzanie,nawyki,samokontrola,budżet,pieniądze,wyzwanie,bez wydatków,dostawa,kawa,alkohol
+oszczędzanie,nawyki,samokontrola,budżet,pieniądze,wyzwanie,bez wydatków,dostawa,kawa,alkohol,zakupy
 
 ### 프로모션 텍스트
 
