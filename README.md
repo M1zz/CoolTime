@@ -1,1 +1,118 @@
+<!-- leeo-readme:v1 -->
+<div align="center">
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/63/29/9c632988-51c4-2edd-60aa-c44069c981e5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="120" alt="쿨타임 아이콘">
+
+# 쿨타임 · CoolTime
+
+**충동 소비에 거는 대기 시간**
+
+*Wait before you impulse buy*
+
+<a href="https://apps.apple.com/kr/app/id6755988507"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="44" alt="App Store에서 받기"></a>
+&nbsp;&nbsp;<a href="https://m1zz.github.io/CoolTime/"><img src="https://img.shields.io/badge/소개_페이지-보기-1f6feb?style=for-the-badge" height="44" alt="소개 페이지"></a>
+
+iPhone
+
+<img src="docs/screenshots/marketing/ko/01-home.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/02-break.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/03-stats.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/04-templates.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/vision-01-home.jpg" width="150" alt="스크린샷">
+
+</div>
+
+## 소개
+
+배달 음식, 쇼핑, 카페 디저트. 지르고 싶을 때 게임 스킬처럼 쿨타임을 걸어 보세요.  
+쿨타임이 끝나기 전까지는 기다리고, 참은 만큼 아낀 돈을 확인하는 소비 습관 앱입니다.
+
+#### 쿨타임 걸기
+
+- 아이템마다 이름과 이모지, 다시 써도 되는 주기, 한 번 쓸 때 드는 비용을 정합니다. 3일, 1주, 1개월처럼 자주 쓰는 주기는 한 번에 고를 수 있습니다.
+
+#### 지금 써도 되는지 한눈에
+
+- 첫 화면에 사용 가능한 아이템과 쿨타임 중인 아이템이 나뉘어 보이고, 남은 시간이 원형 게이지로 줄어듭니다.
+
+#### 쿨타임을 깨기 전에 한 번 더
+
+- 쿨타임 중에 쓰려고 하면 남은 시간과 함께 준수율이 내려간다고 알려 줍니다. 그래도 써야 한다면 메모와 실제 비용을 남길 수 있습니다.
+
+#### 준수율과 예상 절약 금액
+
+- 쿨타임을 지킨 비율과 이번 달 아낀 금액을 보여 주고, 통계에서 아이템별, 카테고리별 준수율과 사용 기록을 확인합니다.
+
+#### 추천 템플릿
+
+- 여행, 쇼핑, 음식, 엔터테인먼트, 라이프스타일, 건강, 금융 분야의 자주 쓰는 쿨타임을 탭 한 번으로 추가합니다.
+
+#### 알림과 위젯
+
+- 쿨타임이 절반 지났을 때와 끝났을 때 알림을 보내고, 홈 화면과 잠금 화면 위젯에서 남은 시간을 바로 봅니다.
+
+기록은 이 기기에만 저장되며 계정이 필요 없습니다.
+
+#### 구독 안내
+
+- 쿨타임 Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
+- 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- 개인정보처리방침: https://m1zz.github.io/CoolTime/privacy.html
+
+## English
+
+<details>
+<summary><b>CoolTime: Spending Cooldown</b> — Wait before you impulse buy</summary>
+
+Food delivery, shopping, café desserts. When the urge to splurge hits, put a cooldown on it like a skill in a game.  
+CoolTime is a spending habit app: wait until the cooldown ends, then see how much you saved by holding off.
+
+#### Set a cooldown
+
+- For each item, choose a name, an emoji, how long to wait before using it again and what it costs each time. Common lengths like 3 days, 1 week or 1 month are one tap away.
+
+#### See what's ready at a glance
+
+- The home screen separates items you can use now from items on cooldown, and a circular gauge shrinks as the time runs down.
+
+- One more pause before you break it
+- If you try to use something during its cooldown, the app shows the time left and tells you your compliance rate will drop. If you still need it, you can add a note and the actual cost.
+
+- Compliance rate and estimated savings
+- See how often you kept your cooldowns and how much you saved this month. Stats show compliance by item and by category, plus your usage history.
+
+#### Recommended templates
+
+- Add common cooldowns for travel, shopping, food, entertainment, lifestyle, health and finance with a single tap.
+
+#### Notifications and widgets
+
+- Get a notification when a cooldown is halfway through and when it ends, and check the time left right on your Home Screen and Lock Screen widgets.
+
+Your records stay on this device, and no account is needed.
+
+#### Subscriptions
+
+- CoolTime Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless canceled at least 24 hours before the period ends. Manage or cancel anytime in Settings.
+- Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- Privacy Policy: https://m1zz.github.io/CoolTime/en/privacy.html
+
+</details>
+
+## 만든 방식
+
+- iOS · Swift · SwiftUI
+- 지원: iPhone
+- 소개 페이지: https://m1zz.github.io/CoolTime/
+- App Store: https://apps.apple.com/kr/app/id6755988507
+
+## 개발 노트
+
+<details>
+<summary>이전 README · 개발 기록</summary>
+
+<!-- leeo-readme:old -->
 # CoolTime
+<!-- /leeo-readme:old -->
+
+</details>
+
+---
+
+<p align="center">만든 사람 <a href="https://github.com/M1zz">Leeo</a> · 다른 앱도 보러 오세요</p>
