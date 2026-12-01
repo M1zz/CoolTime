@@ -22,6 +22,15 @@ enum AppTheme {
         })
     }
 
+    /// 밝은 화면에서도 기본값이 흰 글씨를 못 받치는 색. 어두운 화면은 `dark`,
+    /// 밝은 화면은 `light`(흰 글씨 4.5:1 이상), '대비 증가'면 더 진한 `increased`(7:1 가까이).
+    private static func adaptive(dark: Color, light: Color, increased: Color) -> Color {
+        Color(UIColor { trait in
+            if trait.userInterfaceStyle == .dark { return UIColor(dark) }
+            return UIColor(trait.accessibilityContrast == .high ? increased : light)
+        })
+    }
+
     /// 색 바탕(사용·깨기 단추, 개수 배지 등) 위 글씨 색.
     /// 기본은 흰색, 어두운 화면에서 '대비 증가'를 켜면 밝은 색 바탕과 대비되는 검정.
     static let onFill = Color(UIColor { trait in
@@ -31,9 +40,10 @@ enum AppTheme {
 
     // MARK: - Primary Colors
 
-    /// 사용 가능/성공 (에메랄드 그린)
-    static let ready = adaptive(Color(red: 0.18, green: 0.8, blue: 0.44),
-                                increased: Color(red: 0.05, green: 0.5, blue: 0.27))
+    /// 사용 가능/성공 (에메랄드 그린). 밝은 화면은 흰 바탕·흰 글씨 모두 5.0:1, 대비 증가 7.1:1.
+    static let ready = adaptive(dark: Color(red: 0.18, green: 0.8, blue: 0.44),
+                                light: Color(red: 0.05, green: 0.5, blue: 0.27),
+                                increased: Color(red: 0.04, green: 0.4, blue: 0.21))
 
     /// 쿨타임 중 (생생한 블루)
     static let cooldown = adaptive(Color(red: 0.35, green: 0.55, blue: 1.0),
@@ -55,8 +65,10 @@ enum AppTheme {
 
     /// 사용 가능 그라데이션
     static let readyGradient = LinearGradient(
-        colors: [ready, adaptive(Color(red: 0.0, green: 0.85, blue: 0.7),
-                                 increased: Color(red: 0.0, green: 0.5, blue: 0.42))],
+        // 끝 색도 밝은 화면에서 흰 글씨 4.9:1, 대비 증가 7.7:1.
+        colors: [ready, adaptive(dark: Color(red: 0.0, green: 0.85, blue: 0.7),
+                                 light: Color(red: 0.0, green: 0.5, blue: 0.42),
+                                 increased: Color(red: 0.0, green: 0.37, blue: 0.31))],
         startPoint: .topLeading,
         endPoint: .bottomTrailing
     )
