@@ -101,6 +101,24 @@ final class CooldownItem {
     }
 }
 
+// MARK: - 금액 곱셈
+
+extension Int {
+    /// 넘치면 Int.max/min 에 멈추는 곱셈. 금액은 사람이 마음대로 적어서, 그냥 `*` 는 넘쳐 죽을 수 있다.
+    func saturatingTimes(_ other: Int) -> Int {
+        let (value, overflow) = multipliedReportingOverflow(by: other)
+        guard overflow else { return value }
+        return (self < 0) == (other < 0) ? .max : .min
+    }
+
+    /// 넘치면 Int.max/min 에 멈추는 덧셈.
+    func saturatingPlus(_ other: Int) -> Int {
+        let (value, overflow) = addingReportingOverflow(other)
+        guard overflow else { return value }
+        return other > 0 ? .max : .min
+    }
+}
+
 // MARK: - 사용 기록
 
 struct UsageRecord: Codable, Identifiable {

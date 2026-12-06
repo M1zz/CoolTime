@@ -71,7 +71,7 @@ final class CooldownManager {
 
         var savings = 0
         for item in items {
-            guard let cost = item.estimatedCost else { continue }
+            guard let cost = item.estimatedCost, item.cooldownDuration > 0 else { continue }
 
             // 이번 달에 쿨타임으로 인해 사용 안 한 횟수 추정
             let expectedUsesPerMonth = 30.0 / (item.cooldownDuration / 86400)
@@ -80,7 +80,7 @@ final class CooldownManager {
             }.count
 
             let savedUses = max(0, Int(expectedUsesPerMonth) - actualUses - 1)
-            savings += savedUses * cost
+            savings = savings.saturatingPlus(savedUses.saturatingTimes(cost))
         }
 
         return savings
