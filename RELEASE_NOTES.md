@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+화면마다 같은 말이 겹치지 않게 정리했어요
+큰 글자에서도 글이 잘리지 않아요
+밝은 화면에서 단추 글씨가 또렷해졌어요
+큰 금액을 넣어도 앱이 멈추지 않아요
+
+### 앱스토어 (English)
+
+Tidier screens with nothing said twice
+Large text no longer gets cut off
+Buttons are easier to read in light mode
+Very large amounts no longer crash
+
+### 앱스토어 (en-GB)
+
+Tidier screens with nothing said twice
+Large text no longer gets cut off
+Buttons are easier to read in light mode
+Very large amounts no longer crash
+
+### 앱스토어 (简体中文)
+
+界面更清爽，同样的内容不再重复出现
+使用大字体时文字不再被截断
+浅色模式下按钮文字更清晰
+输入大额金额时不再闪退
+
+### 앱스토어 (繁體中文)
+
+畫面更清爽，相同的內容不再重複出現
+使用大字體時文字不再被截斷
+淺色模式下按鈕文字更清楚
+輸入大筆金額時不再閃退
+
+### 앱스토어 (日本語)
+
+同じ説明の重複をなくし、画面をすっきりさせました
+文字を大きくしても途中で切れなくなりました
+ライトモードでボタンの文字が読みやすくなりました
+大きな金額を入力しても落ちなくなりました
+
+### 앱스토어 (Русский)
+
+Экраны стали чище, без повторов
+Крупный текст больше не обрезается
+Кнопки в светлой теме читаются лучше
+Большие суммы больше не вызывают сбой
+
+### 앱스토어 (Español)
+
+Pantallas más limpias, sin repeticiones
+El texto grande ya no se corta
+Botones más legibles en modo claro
+Los importes altos ya no cierran la app
+
+### 앱스토어 (Deutsch)
+
+Aufgeräumtere Ansichten ohne Doppelungen
+Großer Text wird nicht mehr gekürzt
+Tasten im hellen Modus besser lesbar
+Kein Absturz mehr bei hohen Beträgen
+
+### 앱스토어 (Français)
+
+Des écrans plus clairs, sans répétitions
+Le texte agrandi n’est plus coupé
+Boutons plus lisibles en mode clair
+Les gros montants ne font plus planter
+
+### 앱스토어 (Italiano)
+
+Schermate più pulite, senza ripetizioni
+Il testo grande non viene più tagliato
+Pulsanti più leggibili in tema chiaro
+Niente più blocchi con importi alti
+
+### 앱스토어 (pt-BR)
+
+Telas mais limpas, sem repetições
+O texto grande não fica mais cortado
+Botões mais legíveis no modo claro
+Valores altos não travam mais o app
+
+### 앱스토어 (ไทย)
+
+หน้าจอสะอาดตาขึ้น ไม่มีข้อความซ้ำ
+ตัวอักษรขนาดใหญ่ไม่ถูกตัดแล้ว
+ปุ่มอ่านง่ายขึ้นในโหมดสว่าง
+ใส่จำนวนเงินมาก ๆ แอปก็ไม่ปิดเอง
+
+### 앱스토어 (Tiếng Việt)
+
+Màn hình gọn hơn, không lặp lại nội dung
+Chữ cỡ lớn không còn bị cắt
+Nút dễ đọc hơn ở chế độ sáng
+Nhập số tiền rất lớn không còn bị thoát
+
+### 앱스토어 (Čeština)
+
+Přehlednější obrazovky bez opakování
+Velký text už se neořezává
+Čitelnější tlačítka ve světlém režimu
+Vysoké částky už aplikaci neshodí
+
+### 앱스토어 (Dansk)
+
+Enklere skærme uden gentagelser
+Stor tekst bliver ikke længere skåret af
+Knapper er tydeligere i lys tilstand
+Store beløb lukker ikke længere appen
+
+### 앱스토어 (Ελληνικά)
+
+Πιο καθαρές οθόνες, χωρίς επαναλήψεις
+Το μεγάλο κείμενο δεν κόβεται πια
+Πιο ευανάγνωστα κουμπιά στο φωτεινό θέμα
+Τα μεγάλα ποσά δεν κλείνουν την εφαρμογή
+
+### 앱스토어 (Suomi)
+
+Selkeämmät näkymät ilman toistoa
+Suuri teksti ei enää katkea
+Painikkeet erottuvat vaaleassa tilassa
+Suuret summat eivät enää kaada appia
+
+### 앱스토어 (Indonesia)
+
+Layar lebih rapi, tanpa pengulangan
+Teks besar tidak lagi terpotong
+Tombol lebih mudah dibaca di mode terang
+Jumlah besar tidak lagi menutup app
+
+### 앱스토어 (Norsk bokmål)
+
+Ryddigere skjermer uten gjentakelser
+Stor tekst blir ikke lenger kuttet
+Knapper er lettere å lese i lys modus
+Store beløp lukker ikke lenger appen
+
+### 앱스토어 (Nederlands)
+
+Rustigere schermen zonder herhalingen
+Grote tekst wordt niet meer afgekapt
+Knoppen beter leesbaar in lichte modus
+Hoge bedragen laten de app niet crashen
+
+### 앱스토어 (Polski)
+
+Przejrzystsze ekrany, bez powtórzeń
+Duży tekst nie jest już ucinany
+Czytelniejsze przyciski w trybie jasnym
+Duże kwoty nie zamykają już aplikacji
+
+### 앱스토어 (Svenska)
+
+Renare skärmar utan upprepningar
+Stor text kapas inte längre
+Knappar är lättare att läsa i ljust läge
+Stora belopp kraschar inte längre appen
+
+### 앱스토어 (Türkçe)
+
+Daha sade ekranlar, tekrar yok
+Büyük yazılar artık kesilmiyor
+Düğmeler açık modda daha okunaklı
+Büyük tutarlar artık uygulamayı kapatmıyor
+
+### 앱스토어 (아랍어)
+
+شاشات أوضح دون تكرار
+النص الكبير لم يعد يُقطع
+الأزرار أسهل قراءة في الوضع الفاتح
+المبالغ الكبيرة جدًا لم تعد تغلق التطبيق
+
 ## 1.0.6
 
 ### 앱스토어 (한국어)
