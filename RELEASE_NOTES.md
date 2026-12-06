@@ -171,7 +171,7 @@ Stora belopp kraschar inte längre appen
 Daha sade ekranlar, tekrar yok
 Büyük yazılar artık kesilmiyor
 Düğmeler açık modda daha okunaklı
-Büyük tutarlar artık uygulamayı kapatmıyor
+Büyük tutarlarda uygulama kapanmıyor
 
 ### 앱스토어 (아랍어)
 
