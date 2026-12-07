@@ -6,11 +6,16 @@
 //   - "쿨타임, 커피 써도 돼?": 남은 대기 시간을 알려 준다.
 //   - "쿨타임, 커피 썼어": 사용을 남긴다. 아직 쿨타임 중이면 정말 남길지 한 번 묻는다.
 //   - "쿨타임에 새 항목 추가": 이름과 대기 일수로 새 항목을 만든다(앱처럼 처음 쓸 때부터 돈다).
+//   - "쿨타임, 지금 쓸 수 있는 거 뭐야?": 쿨타임이 끝난 항목들을 돌려준다.
 //   - Spotlight: 항목 이름이 색인돼 Siri 도 찾는다. 누르면 그 항목의 사용 화면이 열린다.
+//
+//  답은 단축어에서 이어 쓸 수 있게 값으로도 돌려준다 — 다시 쓸 수 있는 시각(Date), 만든 항목, 쓸 수 있는 항목들.
+//  저장소는 앱과 같은 컨테이너(@Dependency, StoreLocation.url)만 쓴다.
 //
 
 import AppIntents
 import CoreSpotlight
+import CoreTransferable
 import Foundation
 import SwiftData
 
@@ -36,6 +41,13 @@ struct CooldownItemEntity: AppEntity {
 }
 
 extension CooldownItemEntity: IndexedEntity {}
+
+/// 단축어에서 글로 넘기면 항목 이름이 간다.
+extension CooldownItemEntity: Transferable {
+    static var transferRepresentation: some TransferRepresentation {
+        ProxyRepresentation(exporting: \.name)
+    }
+}
 
 struct CooldownItemQuery: EntityStringQuery {
     @Dependency private var container: ModelContainer
@@ -68,15 +80,17 @@ struct CheckCooldownIntent: AppIntent {
 
     @Dependency private var container: ModelContainer
 
-    func perform() async throws -> some IntentResult & ProvidesDialog {
+    /// 다시 쓸 수 있는 시각을 돌려준다(지금 써도 되면 지금). 단축어에서 미리 알림 · 캘린더로 이어 쓴다.
+    func perform() async throws -> some IntentResult & ReturnsValue<Date> & ProvidesDialog {
+        let now = Date()
         guard let found = CoolTimeLibrary.item(item.id, in: container) else {
-            return .result(dialog: IntentDialog(LocalizedStringResource("그 항목을 찾지 못했어요.", comment: "Siri: item not found")))
+            return .result(value: now, dialog: IntentDialog(LocalizedStringResource("그 항목을 찾지 못했어요.", comment: "Siri: item not found")))
         }
         guard found.isOnCooldown else {
-            return .result(dialog: IntentDialog(LocalizedStringResource("\(found.name), 이제 써도 돼요.", comment: "Siri: cooldown over. Argument is the item name")))
+            return .result(value: now, dialog: IntentDialog(LocalizedStringResource("\(found.name), 이제 써도 돼요.", comment: "Siri: cooldown over. Argument is the item name")))
         }
         let left = CoolTimeLibrary.spoken(found.remainingCooldown)
-        return .result(dialog: IntentDialog(LocalizedStringResource("\(found.name)은 아직 \(left) 남았어요.", comment: "Siri: still cooling down. Arguments: item name, time left")))
+        return .result(value: now.addingTimeInterval(found.remainingCooldown), dialog: IntentDialog(LocalizedStringResource("\(found.name)은 아직 \(left) 남았어요.", comment: "Siri: still cooling down. Arguments: item name, time left")))
     }
 }
 
@@ -100,10 +114,11 @@ struct UseItemIntent: AppIntent {
 
     @Dependency private var container: ModelContainer
 
-    func perform() async throws -> some IntentResult & ProvidesDialog {
+    /// 다음에 쓸 수 있는 시각을 돌려준다.
+    func perform() async throws -> some IntentResult & ReturnsValue<Date?> & ProvidesDialog {
         let context = ModelContext(container)
         guard let found = try? context.fetch(FetchDescriptor<CooldownItem>()).first(where: { $0.id == item.id }) else {
-            return .result(dialog: IntentDialog(LocalizedStringResource("그 항목을 찾지 못했어요.", comment: "Siri: item not found")))
+            return .result(value: nil, dialog: IntentDialog(LocalizedStringResource("그 항목을 찾지 못했어요.", comment: "Siri: item not found")))
         }
         let breaking = found.isOnCooldown
         if breaking {
@@ -116,7 +131,7 @@ struct UseItemIntent: AppIntent {
             itemId: found.id, name: found.name, emoji: found.emoji, cooldownDuration: found.cooldownDuration
         )
         let next = CoolTimeLibrary.spoken(found.cooldownDuration)
-        return .result(dialog: IntentDialog(LocalizedStringResource("남겼어요. 다음은 \(next) 뒤예요.", comment: "Siri: use recorded. Argument is the cooldown length")))
+        return .result(value: Date().addingTimeInterval(found.cooldownDuration), dialog: IntentDialog(LocalizedStringResource("남겼어요. 다음은 \(next) 뒤예요.", comment: "Siri: use recorded. Argument is the cooldown length")))
     }
 }
 
@@ -138,9 +153,14 @@ struct AddCooldownIntent: AppIntent {
                inclusiveRange: (1, 365))
     var days: Int
 
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$name)에 \(\.$days)일 쿨타임 걸기")
+    }
+
     @Dependency private var container: ModelContainer
 
-    func perform() async throws -> some IntentResult & ProvidesDialog {
+    /// 만든 항목을 돌려준다. 한도에 걸리면 nil.
+    func perform() async throws -> some IntentResult & ReturnsValue<CooldownItemEntity?> & ProvidesDialog {
         let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else {
             throw $name.needsValueError(IntentDialog(LocalizedStringResource("무엇에 쿨타임을 걸까요?", comment: "Siri: ask item name")))
@@ -148,15 +168,35 @@ struct AddCooldownIntent: AppIntent {
         // 앱과 같은 한도. 무료는 다섯 개까지다(→ ProFeature.freeItemLimit).
         let count = CoolTimeLibrary.items(in: container).count
         guard await MainActor.run(body: { PurchaseManager.shared.canAddItem(currentCount: count) }) else {
-            return .result(dialog: IntentDialog(LocalizedStringResource(
+            return .result(value: nil, dialog: IntentDialog(LocalizedStringResource(
                 "무료로는 쿨타임을 \(ProFeature.freeItemLimit)개까지 걸 수 있어요. 더 걸려면 앱에서 Plus를 열어 주세요.",
                 comment: "Siri: free item limit reached. Argument is the limit (5)")))
         }
         let context = ModelContext(container)
         // 앱에서 추가할 때와 같다. 쿨타임은 처음 쓸 때부터 돈다.
-        context.insert(CooldownItem(name: trimmed, emoji: "⏳", cooldownDuration: TimeInterval(days) * 86_400))
+        let created = CooldownItem(name: trimmed, emoji: "⏳", cooldownDuration: TimeInterval(days) * 86_400)
+        context.insert(created)
         try context.save()
-        return .result(dialog: IntentDialog(LocalizedStringResource("\(trimmed)을 \(days)일 쿨타임으로 추가했어요.", comment: "Siri: item added. Arguments: name, days")))
+        return .result(value: CooldownItemEntity(created), dialog: IntentDialog(LocalizedStringResource("\(trimmed)을 \(days)일 쿨타임으로 추가했어요.", comment: "Siri: item added. Arguments: name, days")))
+    }
+}
+
+/// 쿨타임이 끝나 지금 쓸 수 있는 항목들. 아직 한 번도 안 쓴 항목도 쓸 수 있는 것이다.
+struct ReadyItemsIntent: AppIntent {
+    static let title = LocalizedStringResource("지금 쓸 수 있는 것", comment: "Siri: list items whose cooldown is over")
+    static let description = IntentDescription(
+        LocalizedStringResource("쿨타임이 끝나 지금 써도 되는 항목을 알려 줍니다.", comment: "Siri: ready items description")
+    )
+
+    @Dependency private var container: ModelContainer
+
+    func perform() async throws -> some IntentResult & ReturnsValue<[CooldownItemEntity]> & ProvidesDialog {
+        let ready = CoolTimeLibrary.items(in: container).filter { !$0.isOnCooldown }.map(CooldownItemEntity.init)
+        let names = ready.map(\.name).formatted(.list(type: .and))
+        let dialog = ready.isEmpty
+            ? IntentDialog(LocalizedStringResource("지금 쓸 수 있는 건 없어요. 모두 쿨타임 중이에요.", comment: "Siri: nothing is ready"))
+            : IntentDialog(LocalizedStringResource("지금 쓸 수 있는 건 \(names)이에요.", comment: "Siri: items that are ready. Argument is one name or a list of names"))
+        return .result(value: ready, dialog: dialog)
     }
 }
 
@@ -213,6 +253,15 @@ struct CoolTimeShortcuts: AppShortcutsProvider {
             ],
             shortTitle: "Add Cooldown",
             systemImageName: "plus.circle"
+        )
+        AppShortcut(
+            intent: ReadyItemsIntent(),
+            phrases: [
+                "What can I use in \(.applicationName)",
+                "What’s ready in \(.applicationName)"
+            ],
+            shortTitle: "Ready Now",
+            systemImageName: "checkmark.seal"
         )
     }
 }
