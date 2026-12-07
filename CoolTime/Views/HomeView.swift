@@ -83,7 +83,8 @@ struct HomeView: View {
                 .padding()
             }
             .background(AppTheme.pageBackground(for: colorScheme))
-            .navigationTitle("쿨타임")
+            .navigationTitle("")
+            .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItemGroup(placement: .topBarLeading) {
                     // 펼친 화면에서는 통계가 늘 옆 판에 서 있으므로 여는 버튼이 필요 없다.

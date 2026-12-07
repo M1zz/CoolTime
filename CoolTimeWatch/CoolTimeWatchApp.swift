@@ -49,13 +49,10 @@ struct CooldownList: View {
                 }
             } else {
                 ContentUnavailableView {
-                    Label("쿨타임", systemImage: "hourglass")
-                } description: {
-                    Text("iPhone에서 쿨타임을 걸면 여기에 떠요")
+                    Label("iPhone에서 쿨타임을 걸면 여기에 떠요", systemImage: "hourglass")
                 }
             }
         }
-        .navigationTitle("쿨타임")
     }
 }
 
