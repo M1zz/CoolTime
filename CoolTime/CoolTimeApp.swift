@@ -13,12 +13,13 @@ struct CoolTimeApp: App {
         let schema = Schema([
             CooldownItem.self,
         ])
+        // 기록 파일은 앱 그룹이 아니라 앱 폴더에 둔다 (→ StoreLocation.swift).
         // 1. 사용자의 iCloud(앱 자체 컨테이너의 개인 데이터베이스). 기기에 있던 기록은 그대로 올라가고,
         //    새 기기는 계정에 있던 것을 받아 온다. 컨테이너를 이름으로 못박는다 — 비워 두면(.automatic)
         //    entitlements 의 첫 컨테이너(FeedbackHub, 피드백 전송용)로 가려다 스키마 검사에서 실패한다.
         if let synced = try? ModelContainer(
             for: schema,
-            configurations: ModelConfiguration(schema: schema, cloudKitDatabase: .private(cloudContainer))
+            configurations: ModelConfiguration(schema: schema, url: StoreLocation.url, cloudKitDatabase: .private(cloudContainer))
         ) {
             usesCloud = true
             #if DEBUG
@@ -29,7 +30,7 @@ struct CoolTimeApp: App {
         // 2. 같은 파일을 기기 안에서만. entitlement 가 없거나 컨테이너가 아직 없는 빌드도 기록은 잃지 않는다.
         let modelConfiguration = ModelConfiguration(
             schema: schema,
-            isStoredInMemoryOnly: false,
+            url: StoreLocation.url,
             cloudKitDatabase: .none
         )
 

@@ -24,6 +24,7 @@
 		72DE86628C475B0D7BA5FC76 /* CoolTimeWatchWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 55594632ED81C03AB884A478 /* CoolTimeWatchWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		75D5F6B0114933E06D9CB20D /* CoolTimeWatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B28B4A3C9A4E39E2E43F010 /* CoolTimeWatchLink.swift */; };
 		7A1C0DE3AB000002 /* CloudKitSchemaWarmup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0DE2AB000002 /* CloudKitSchemaWarmup.swift */; };
+		7A1C0DE3AB000003 /* StoreLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0DE2AB000003 /* StoreLocation.swift */; };
 		7B32960ACE29316B5A91EF60 /* CoolTimeSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B24944E03832EA64EE36A57 /* CoolTimeSpec.swift */; };
 		7E0390B931D7C9EF59A6686C /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 2E2E19A2083D3D4C5000D551 /* LeeoKit */; };
 		9C61BFBA2EDD56D200BC5930 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9C61BFB92EDD56D200BC5930 /* WidgetKit.framework */; };
@@ -132,6 +133,7 @@
 		699CF6E36A010E38FC454D90 /* CoolTimeWatchWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = CoolTimeWatchWidget.entitlements; sourceTree = "<group>"; };
 		6D1A3CFBECEE6A96B1775D07 /* WatchLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
 		7A1C0DE2AB000002 /* CloudKitSchemaWarmup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudKitSchemaWarmup.swift; sourceTree = "<group>"; };
+		7A1C0DE2AB000003 /* StoreLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreLocation.swift; sourceTree = "<group>"; };
 		7AAC9B539528F37276952268 /* WatchStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchStore.swift; sourceTree = "<group>"; };
 		7B24944E03832EA64EE36A57 /* CoolTimeSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CoolTimeSpec.swift; sourceTree = "<group>"; };
 		858AB56599E01929DF3AD622 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -280,6 +282,7 @@
 			children = (
 				B7A00002001 /* CoolTimeApp.swift */,
 				7A1C0DE2AB000002 /* CloudKitSchemaWarmup.swift */,
+				7A1C0DE2AB000003 /* StoreLocation.swift */,
 				B7A00005004 /* Models */,
 				B7A00005005 /* ViewModels */,
 				B7A00005006 /* Views */,
@@ -603,6 +606,7 @@
 			files = (
 				B7A00001001 /* CoolTimeApp.swift in Sources */,
 				7A1C0DE3AB000002 /* CloudKitSchemaWarmup.swift in Sources */,
+				7A1C0DE3AB000003 /* StoreLocation.swift in Sources */,
 				B7A00001003 /* CooldownItem.swift in Sources */,
 				B7A00001004 /* CooldownTemplate.swift in Sources */,
 				B7A00001005 /* CooldownManager.swift in Sources */,
