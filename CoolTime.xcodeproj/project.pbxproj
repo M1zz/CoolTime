@@ -7,14 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		C1C0AA010000000000000001 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = C1C0AA010000000000000000 /* AppIcon.icon */; };
-		C1C0AA010000000000000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = C1C0AA010000000000000000 /* AppIcon.icon */; };
 		061D8270FB029BA671767EB9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ED74E0454024B1C1F3CB1ADC /* Assets.xcassets */; };
 		13BB50847B6A2A3615F3223F /* WatchStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AAC9B539528F37276952268 /* WatchStore.swift */; };
+		1FCCDEEF6A1A0D6597A5F174 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E25C2F09ADA967412C078237 /* PrivacyInfo.xcprivacy */; };
 		22100603E714453DE9021D41 /* WatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D1A3CFBECEE6A96B1775D07 /* WatchLink.swift */; };
 		223B93121D9960109C10252D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D47CC6C933E9D096D61CB8AF /* Foundation.framework */; };
 		28DD20A51FD8E3A9A9F722B3 /* CoolTimeWatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B28B4A3C9A4E39E2E43F010 /* CoolTimeWatchLink.swift */; };
 		3184C6355A90BA90347214B4 /* CooldownComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B9A6AC38FD9F07022CED077 /* CooldownComplication.swift */; };
+		395857B3579B4D01B5DEB135 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F87303CF395857B3579B4D01 /* InfoPlist.xcstrings */; };
 		3E4262375CE3F18AF133E142 /* CoolTimeIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DBB9368AAAF3FBFEEDAD376 /* CoolTimeIntents.swift */; };
 		444D2C1D88C6B4DB5D1007DA /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 14A8FA2D1B42803469EC43A3 /* Localizable.xcstrings */; };
 		51B9D52994CE9C3BCF6146DC /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F8001F068C8CE41802E8A319 /* Localizable.xcstrings */; };
@@ -32,6 +32,7 @@
 		9C61BFCD2EDD56D300BC5930 /* widgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9C61BFB72EDD56D200BC5930 /* widgetExtension.appex */; platformFilters = (ios, ); settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		A0CC8A5D1B8A289E97DAFABB /* CoolTimeWatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B28B4A3C9A4E39E2E43F010 /* CoolTimeWatchLink.swift */; };
 		A3B89E4EF10B7E34724B3F0A /* CoolTimeRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 210EE58A9E0CA658B5FC4C78 /* CoolTimeRoadmap.swift */; };
+		B5567C7E96EBBB6F9C88E62B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3BBF869AF4200AC2810FBF91 /* PrivacyInfo.xcprivacy */; };
 		B7A00001001 /* CoolTimeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A00002001 /* CoolTimeApp.swift */; };
 		B7A00001002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B7A00002002 /* Assets.xcassets */; };
 		B7A00001003 /* CooldownItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A00002003 /* CooldownItem.swift */; };
@@ -51,11 +52,12 @@
 		B7A00001011 /* ItemCardCompact.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A00002011 /* ItemCardCompact.swift */; };
 		B8E9B4D8FBAE855E0958E8FD /* PhoneWatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ECB7D9F7FF3229A4AD28B75 /* PhoneWatchLink.swift */; };
 		B9AB5D5626ED5B1A0339512F /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 3E8684F09481615763E85F45 /* AppShortcuts.xcstrings */; };
-		395857B3579B4D01B5DEB135 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F87303CF395857B3579B4D01 /* InfoPlist.xcstrings */; };
 		C0011001 /* ProPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0012001 /* ProPlan.swift */; };
 		C0011002 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0012002 /* PurchaseManager.swift */; };
 		C0011003 /* HistoryExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0012003 /* HistoryExport.swift */; };
 		C0011004 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0012004 /* PaywallView.swift */; };
+		C1C0AA010000000000000001 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = C1C0AA010000000000000000 /* AppIcon.icon */; };
+		C1C0AA010000000000000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = C1C0AA010000000000000000 /* AppIcon.icon */; };
 		DE2375C7CBF473553F8770C5 /* WatchStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AAC9B539528F37276952268 /* WatchStore.swift */; };
 		E2DE6734E38D6254937B3F05 /* CoolTimeWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBB8DBE98D66714AA2EF09C0 /* CoolTimeWatchApp.swift */; };
 /* End PBXBuildFile section */
@@ -121,11 +123,10 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		C1C0AA010000000000000000 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		14A8FA2D1B42803469EC43A3 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		210EE58A9E0CA658B5FC4C78 /* CoolTimeRoadmap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CoolTimeRoadmap.swift; sourceTree = "<group>"; };
+		3BBF869AF4200AC2810FBF91 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		3E8684F09481615763E85F45 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
-		F87303CF395857B3579B4D01 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		4B28B4A3C9A4E39E2E43F010 /* CoolTimeWatchLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CoolTimeWatchLink.swift; sourceTree = "<group>"; };
 		4DBB9368AAAF3FBFEEDAD376 /* CoolTimeIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CoolTimeIntents.swift; sourceTree = "<group>"; };
 		55594632ED81C03AB884A478 /* CoolTimeWatchWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CoolTimeWatchWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -166,10 +167,13 @@
 		C0012004 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
 		C0012005 /* CoolTime.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = CoolTime.storekit; sourceTree = "<group>"; };
 		C0012006 /* widgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = widgetExtension.entitlements; sourceTree = "<group>"; };
+		C1C0AA010000000000000000 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		D2DB652F078509D652450CF0 /* CoolTimeWatch.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = CoolTimeWatch.entitlements; sourceTree = "<group>"; };
 		D47CC6C933E9D096D61CB8AF /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		E25C2F09ADA967412C078237 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		ED74E0454024B1C1F3CB1ADC /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F8001F068C8CE41802E8A319 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		F87303CF395857B3579B4D01 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		FFD66514CB19707667EC625C /* CoolTimeWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoolTimeWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -299,6 +303,7 @@
 				C0012005 /* CoolTime.storekit */,
 				4B28B4A3C9A4E39E2E43F010 /* CoolTimeWatchLink.swift */,
 				9ECB7D9F7FF3229A4AD28B75 /* PhoneWatchLink.swift */,
+				3BBF869AF4200AC2810FBF91 /* PrivacyInfo.xcprivacy */,
 			);
 			path = CoolTime;
 			sourceTree = "<group>";
@@ -377,6 +382,7 @@
 				14A8FA2D1B42803469EC43A3 /* Localizable.xcstrings */,
 				6D1A3CFBECEE6A96B1775D07 /* WatchLink.swift */,
 				7AAC9B539528F37276952268 /* WatchStore.swift */,
+				E25C2F09ADA967412C078237 /* PrivacyInfo.xcprivacy */,
 			);
 			name = CoolTimeWatch;
 			path = CoolTimeWatch;
@@ -539,6 +545,7 @@
 				061D8270FB029BA671767EB9 /* Assets.xcassets in Resources */,
 				C1C0AA010000000000000002 /* AppIcon.icon in Resources */,
 				6E9D57C2648A6DD31E2C6DCC /* Localizable.xcstrings in Resources */,
+				1FCCDEEF6A1A0D6597A5F174 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -566,6 +573,7 @@
 				51B9D52994CE9C3BCF6146DC /* Localizable.xcstrings in Resources */,
 				B9AB5D5626ED5B1A0339512F /* AppShortcuts.xcstrings in Resources */,
 				395857B3579B4D01B5DEB135 /* InfoPlist.xcstrings in Resources */,
+				B5567C7E96EBBB6F9C88E62B /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
