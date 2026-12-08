@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.1
+
+### 앱스토어 (한국어, ko)
+
+Siri에게 지금 써도 되는 것을 물어봐요
+다시 쓸 수 있는 시각을 미리 알림에 이어요
+앱이 뒤에서 갑자기 꺼지던 문제를 고쳤어요
+첫 화면이 더 깔끔해졌어요
+
+### App Store (English, en)
+
+Ask Siri what you can spend on now
+Pass the next allowed time to Reminders
+Fixed the app closing in the background
+A cleaner home screen
+
+### App Store (en-GB)
+
+Ask Siri what you can spend on now
+Pass the next allowed time to Reminders
+Fixed the app closing in the background
+A cleaner home screen
+
+### App Store (Chinese Simplified, zh-Hans)
+
+问问 Siri 现在可以花哪一项
+把下次可用时间接到提醒事项
+修复了 App 在后台被关闭的问题
+首页更简洁了
+
+### App Store (Chinese Traditional, zh-Hant)
+
+問問 Siri 現在可以花哪一項
+把下次可用時間接到提醒事項
+修正了 App 在背景被關閉的問題
+首頁更簡潔了
+
+### App Store (Japanese, ja)
+
+Siriに今使えるものを聞けます
+次に使える時刻をリマインダーに渡せます
+バックグラウンドで終了する問題を修正
+ホーム画面がすっきりしました
+
+### App Store (Russian, ru)
+
+Спросите Siri, на что уже можно тратить
+Время следующей траты в Напоминания
+Приложение больше не закрывается в фоне
+Главный экран стал чище
+
+### App Store (Spanish, es)
+
+Pregunta a Siri en qué puedes gastar ya
+Envía la próxima hora a Recordatorios
+La app ya no se cierra en segundo plano
+Pantalla de inicio más limpia
+
+### App Store (German, de)
+
+Frag Siri, was du jetzt kaufen darfst
+Nächste Kaufzeit an Erinnerungen senden
+App schließt nicht mehr im Hintergrund
+Aufgeräumter Startbildschirm
+
+### App Store (French, fr)
+
+Demandez à Siri ce qui est permis
+Envoyez la prochaine date dans Rappels
+L’app ne se ferme plus en arrière-plan
+Écran d’accueil plus épuré
+
+### App Store (Italian, it)
+
+Chiedi a Siri cosa puoi comprare ora
+Invia il prossimo orario a Promemoria
+L’app non si chiude più in background
+Schermata iniziale più pulita
+
+### App Store (Portuguese Brazil, pt-BR)
+
+Pergunte à Siri o que já pode gastar
+Envie o próximo horário para Lembretes
+O app não fecha mais em segundo plano
+Tela inicial mais limpa
+
+### App Store (Thai, th)
+
+ถาม Siri ว่าตอนนี้ใช้จ่ายอะไรได้
+ส่งเวลาใช้ได้ครั้งถัดไปเข้าเตือนความจำ
+แก้ปัญหาแอปปิดเองขณะอยู่เบื้องหลัง
+หน้าแรกดูสะอาดตาขึ้น
+
+### App Store (Vietnamese, vi)
+
+Hỏi Siri xem giờ được chi khoản nào
+Gửi giờ được chi tiếp vào Lời nhắc
+Sửa lỗi ứng dụng tự đóng khi chạy nền
+Màn hình chính gọn gàng hơn
+
+### App Store (Czech, cs)
+
+Zeptejte se Siri, co už můžete utratit
+Další čas pošlete do Připomínek
+Aplikace se už na pozadí nezavírá
+Přehlednější úvodní obrazovka
+
+### App Store (Danish, da)
+
+Spørg Siri, hvad du må købe nu
+Send næste tidspunkt til Påmindelser
+Appen lukker ikke længere i baggrunden
+En renere startskærm
+
+### App Store (Greek, el)
+
+Ρωτήστε το Siri τι μπορείτε να αγοράσετε
+Στείλτε την επόμενη ώρα στις Υπομνήσεις
+Δεν κλείνει πια στο παρασκήνιο
+Πιο καθαρή αρχική οθόνη
+
+### App Store (Finnish, fi)
+
+Kysy Siriltä, mitä saat nyt ostaa
+Lähetä seuraava aika Muistutuksiin
+Appi ei enää sulkeudu taustalla
+Selkeämpi aloitusnäkymä
+
+### App Store (Indonesian, id)
+
+Tanya Siri apa yang boleh dibeli kini
+Kirim waktu berikutnya ke Pengingat
+App tak lagi tertutup di latar belakang
+Layar utama lebih rapi
+
+### App Store (Norwegian, nb)
+
+Spør Siri hva du kan kjøpe nå
+Send neste tidspunkt til Påminnelser
+Appen lukkes ikke lenger i bakgrunnen
+En ryddigere startskjerm
+
+### App Store (Dutch, nl)
+
+Vraag Siri wat je nu mag kopen
+Volgende moment naar Herinneringen
+De app sluit niet meer op de achtergrond
+Een rustiger beginscherm
+
+### App Store (Polish, pl)
+
+Zapytaj Siri, na co możesz już wydać
+Wyślij następny termin do Przypomnień
+Aplikacja nie zamyka się już w tle
+Czytelniejszy ekran główny
+
+### App Store (Swedish, sv)
+
+Fråga Siri vad du får köpa nu
+Skicka nästa tid till Påminnelser
+Appen stängs inte längre i bakgrunden
+En renare startskärm
+
+### App Store (Turkish, tr)
+
+Siri’ye şimdi ne alabileceğinizi sorun
+Sonraki zamanı Anımsatıcılar’a gönderin
+Uygulama artık arka planda kapanmıyor
+Daha sade bir ana ekran
+
+### App Store (Arabic, ar)
+
+اسأل Siri عمّا يمكنك شراؤه الآن
+أرسل الموعد التالي إلى التذكيرات
+لم يعد التطبيق يُغلق في الخلفية
+شاشة رئيسية أكثر ترتيبًا
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
