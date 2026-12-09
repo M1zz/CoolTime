@@ -1545,3 +1545,7 @@ The Plans screen also opens when adding a 6th cooldown item, and from the "Unloc
 
 No storefront or device restrictions. No account or login is needed.
 "Restore", "Terms of Use" and "Privacy Policy" are on the Plans screen.
+
+## 연령 등급
+
+해당 없음
