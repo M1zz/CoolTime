@@ -84,7 +84,7 @@ Wait before you impulse buy
 
 ### 키워드
 
-nobuy,regret,urge,compulsive,splurge,temptation,wishlist,challenge,addiction,no spend,frugal,budget
+splurge,shopaholic,remorse,craving,delay,pause,resist,underconsumption,deinfluence,nobuy,overspend
 
 ### 프로모션 텍스트
 
@@ -204,7 +204,7 @@ https://m1zz.github.io/CoolTime/zh-Hans/
 
 ### 키워드
 
-不乱花钱,节制,延迟满足,拒绝剁手,消费冷静,心愿单,拔草,断舍离,种草,想买清单,剁手,极简,克制,戒酒,咖啡,预算,自控,存款,奶茶,小目标,游戏充值,习惯养成,目标,省钱,倒计时,自律,存钱
+不乱花钱,延迟满足,拒绝剁手,消费冷静,想买清单,拔草,节制,游戏充值,冷静期,剁手党,购物成瘾,不买,理智消费,克制,剁手,心愿单,理性,乱买,不剁手,戒剁手,物欲,败家,少买,购物欲,自控
 
 ### 프로모션 텍스트
 
@@ -324,7 +324,7 @@ https://m1zz.github.io/CoolTime/ja/
 
 ### 키워드
 
-衝動買い防止,無駄遣い防止,散財,物欲,我慢アプリ,買い物記録,買い物依存,欲しい物,ほしいものリスト,節約アプリ,貯金アプリ,節制,我慢,自制心,予算,無駄遣い,サブスク,カウントダウン,コーヒー
+衝動買い防止,買い物依存,散財防止,散財,浪費,浪費癖,浪費防止,使いすぎ,使いすぎ防止,物欲,欲しいもの,我慢,節制,自制心,無駄遣い,爆買い,買い物欲,ポチりすぎ,自分ルール,節約,ガマン,浪費家
 
 ### 프로모션 텍스트
 
