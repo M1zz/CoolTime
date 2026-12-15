@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-15",
+  "commit": "d22ac7d",
+  "verdict": "fail",
+  "passed": 13,
+  "failed": 4,
+  "bugs": [
+    {"id": "B1", "title": "쿨타임 중 아이템을 지우다 앱이 꺼짐(1번 발생, 재시험 3번 재현 안 됨, 충돌 기록 있음)", "severity": "high", "locale": "ko", "test": "CoolTimeUITests/QACoreTests/test11_DeleteUsedItemsNoCrash"},
+    {"id": "B2", "title": "미국 영어에서 템플릿 가격 · 절약 금액이 원화(₩)로 보임", "severity": "medium", "locale": "en-US", "test": "CoolTimeUITests/QALocaleTests/test_enUS"},
+    {"id": "B3", "title": "아직 안 쓴 아이템은 지울 방법이 없음(길게 누르면 사용하기 화면이 열림)", "severity": "medium", "locale": "ko", "test": "CoolTimeUITests/QACoreTests/test10_DeleteAvailableItem"},
+    {"id": "B4", "title": "앱을 지우고 새로 깔면 첫 실행은 비고, 다시 켜면 예전 기록이 말없이 돌아옴(스토어의 '이 기기에만 저장'과 다름)", "severity": "medium", "locale": "ko", "test": "CoolTimeUITests/QACoreTests/test12_ReinstallStaysEmptyAfterRelaunch"},
+    {"id": "B5", "title": "쿨타임 중인 카드 본체를 눌러도 반응 없음('깨기' 버튼만 동작)", "severity": "low", "locale": "ko", "test": "CoolTimeUITests/QAButtonTests/test_CooldownCardTapResponds"},
+    {"id": "B6", "title": "영어 요금제 표에서 Unlimited 가 Unlimit-ed 로 끊김", "severity": "low", "locale": "en-US", "test": ""},
+    {"id": "B7", "title": "사용 가능 카드에서 긴 이름이 글자 중간에서 줄바뀜", "severity": "low", "locale": "ko", "test": ""}
+  ],
+  "notChecked": [
+    "쿨타임 절반 · 끝 알림 도착",
+    "홈 화면 · 잠금 화면 위젯",
+    "Siri 에 목소리로 묻기",
+    "다시 쓸 수 있는 시각을 미리 알림 앱에 잇기",
+    "뒤에서 갑자기 꺼지던 문제 고침",
+    "구독 · 평생 구매 · 구매 복원 · 개발자 응원하기",
+    "다른 기기로 iCloud 복원",
+    "리뷰 · 개인정보 처리방침 · 지원 페이지 · 퇴사각 바깥 링크",
+    "Apple Watch · visionOS 판",
+    "새 쿨타임의 아이콘 · 카테고리 고르기, 통계 CSV 내보내기",
+    "en-US 사용하기 화면 스크린샷",
+    "ko · en-US 를 뺀 23개 언어(ar 오른쪽에서 왼쪽 배치 포함)"
+  ],
+  "suspects": [
+    {"id": "S1", "title": "iCloud 자동 복원으로 돌아온 아이템이 무료 한도(5개)를 넘어도 무료 상태에 그대로 들어옴(13~17개)", "severity": "low", "locale": "ko", "test": "CoolTimeUITests/QACoreTests/test12_ReinstallStaysEmptyAfterRelaunch"},
+    {"id": "S2", "title": "무료 한도가 찼을 때 템플릿 화면 카드 글씨가 흐리게 보임 — 한도 표시인지 대비 문제인지 못 가림", "severity": "low", "locale": "ko,en-US", "test": "CoolTimeUITests/QALocaleTests/test_ko"}
+  ],
+  "device": "iPhone 16 Plus (iOS 27.2.1, 실기기)",
+  "locales": ["ko", "en-US"],
+  "failures": [
+    {"feature": "아이템 지우기", "what": "아직 안 쓴 아이템을 길게 눌렀더니 삭제 메뉴 대신 사용하기 화면이 열렸고, 밀어도 지울 방법이 없다", "test": "CoolTimeUITests/QACoreTests/test10_DeleteAvailableItem", "locale": "ko"},
+    {"feature": "기록 저장", "what": "앱을 지우고 새로 깔아 첫 실행엔 0개였는데, 껐다 켜니 지운 앱의 예전 아이템 13개가 안내 없이 돌아왔다", "test": "CoolTimeUITests/QACoreTests/test12_ReinstallStaysEmptyAfterRelaunch", "locale": "ko"},
+    {"feature": "영어 화면", "what": "미국 영어로 켠 템플릿 화면의 가격이 모두 원화(₩)로 나온다", "test": "CoolTimeUITests/QALocaleTests/test_enUS", "locale": "en-US"},
+    {"feature": "쿨타임 중 아이템 누르기", "what": "쿨타임 중인 카드를 눌렀더니 아무 반응이 없다(깨기 버튼만 동작)", "test": "CoolTimeUITests/QAButtonTests/test_CooldownCardTapResponds", "locale": "ko"}
+  ]
+}

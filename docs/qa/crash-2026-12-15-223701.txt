@@ -1,0 +1,16 @@
+앱: CoolTime 2026.50.1 12 / 기기 iPhone 16 Plus, iOS iPhone OS 27.2.1
+시각: 2026-12-15 22:37:00.0704 +0900
+예외: EXC_BREAKPOINT SIGTRAP
+멈춘 스레드 (위에서 12줄):
+   libswiftCore.dylib _assertionFailure(_:_:file:line:flags:)
+   SwiftData ?
+   SwiftData ?
+   SwiftData ?
+   CoolTime.debug.dylib CooldownItem.usageHistory.getter
+   CoolTime.debug.dylib CooldownManager.monthlySavings.getter
+   CoolTime.debug.dylib CooldownManager.syncWidgetData()
+   CoolTime.debug.dylib CooldownManager.saveContext()
+   CoolTime.debug.dylib CooldownManager.deleteItem(_:)
+   CoolTime.debug.dylib closure #1 in closure #3 in closure #1 in closure #2 in closure #1 in HomeView.cooldownSection.getter
+   SwiftUI <deduplicated_symbol>
+   SwiftUI specialized static MainActor.assumeIsolated<A>(_:file:line:)
