@@ -26,6 +26,20 @@ enum CoolTimeSpec: LeeoAppSpec {
                 proOnly: Set(ProFeature.allCases.filter { $0 != .unlimitedItems }.map(\.rawValue))),
             // 위젯과 함께 쓰는 통. 권한 캐시가 여기 산다.
             cacheSuiteName: WidgetDataStore.appGroupID,
+            // 선물하기 — 칸(Plus · Pro) × 기간(1개월 · 1년) 구독 선물. 보내는 사람이 소모성 선물 상품을 사면
+            // 허브 공개 DB 의 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 받는 사람은 "사용" 한 번 —
+            // 여는 것은 App Store 다(지침 3.1.1). 묶음 열쇠는 저절로 "<번들>#<구독 상품 ID>" 다.
+            // ⚠️ 선물 상품은 productIDs · entitlementIDs 에 넣지 않는다. 넣으면 선물을 산 사람이 그 칸이 된다.
+            moreGifts: [
+                (ProEntitlement.giftPlusMonthlyID, ProEntitlement.plusMonthlyID, "Plus", LeeoGiftTerm.month),
+                (ProEntitlement.giftPlusYearlyID, ProEntitlement.plusYearlyID, "Plus", .year),
+                (ProEntitlement.giftProMonthlyID, ProEntitlement.proMonthlyID, "Pro", .month),
+                (ProEntitlement.giftProYearlyID, ProEntitlement.proYearlyID, "Pro", .year),
+            ].map { gift, grants, tier, term in
+                LeeoGiftConfig(productID: gift, grantsProductID: grants,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, tierName: tier, term: term)
+            },
             // 개발자 응원 팁. 아무것도 열지 않는다. ⚠️ productIDs · entitlementIDs 에 넣지 않는다.
             tipJar: LeeoTipJarConfig(productIDs: ProEntitlement.tipProductIDs)))
 
