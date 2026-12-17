@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>쿨타임: 충동 소비에 거는 대기 시간</title>
-  <meta name="description" content="배달은 3일에 한 번, 옷은 2주에 한 번. 게임 스킬처럼 소비에 쿨타임을 걸고 다시 써도 될 때까지 기다리는 습관을 만들어요. 아이템 5개까지는 무료로 쓸 수 있어요.">
+  <title>CoolTime: a cooldown for impulse spending</title>
+  <meta name="description" content="Takeout every 3 days, new clothes every 2 weeks. Put a cooldown on spending like a game skill and wait until it&#x27;s ready again. Free for up to 5 items.">
   <meta name="theme-color" content="#3366E6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6755988507">
-  <link rel="canonical" href="https://m1zz.github.io/CoolTime/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/CoolTime/">
+  <link rel="canonical" href="https://m1zz.github.io/CoolTime/en/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/CoolTime/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/CoolTime/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/CoolTime/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/CoolTime/zh-Hant/">
@@ -33,12 +33,12 @@
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/CoolTime/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/CoolTime/tr/">
   <link rel="alternate" hreflang="ar" href="https://m1zz.github.io/CoolTime/ar/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/CoolTime/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/CoolTime/en/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="쿨타임: 충동 소비에 거는 대기 시간">
-  <meta property="og:description" content="배달은 3일에 한 번, 옷은 2주에 한 번. 게임 스킬처럼 소비에 쿨타임을 걸고 다시 써도 될 때까지 기다리는 습관을 만들어요. 아이템 5개까지는 무료로 쓸 수 있어요.">
-  <meta property="og:url" content="https://m1zz.github.io/CoolTime/">
-  <meta property="og:image" content="https://m1zz.github.io/CoolTime/img/ko/og.jpg">
+  <meta property="og:title" content="CoolTime: a cooldown for impulse spending">
+  <meta property="og:description" content="Takeout every 3 days, new clothes every 2 weeks. Put a cooldown on spending like a game skill and wait until it&#x27;s ready again. Free for up to 5 items.">
+  <meta property="og:url" content="https://m1zz.github.io/CoolTime/en/">
+  <meta property="og:image" content="https://m1zz.github.io/CoolTime/img/en/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
@@ -47,7 +47,7 @@
   <style>:root{--accent:#3366E6}@media (prefers-color-scheme:dark){:root{--accent:#598CFF}}</style>
   <script>document.documentElement.classList.add("js")</script>
   <script>(function () {
-    var P = {"ko": "", "en": "en/", "zh-Hans": "zh-Hans/", "zh-Hant": "zh-Hant/", "ja": "ja/", "ru": "ru/", "es": "es/", "de": "de/", "fr": "fr/", "it": "it/", "pt-BR": "pt-BR/", "th": "th/", "vi": "vi/", "cs": "cs/", "da": "da/", "el": "el/", "fi": "fi/", "id": "id/", "nb": "nb/", "nl": "nl/", "pl": "pl/", "sv": "sv/", "tr": "tr/", "ar": "ar/"}, here = "ko", want;
+    var P = {"ko": "ko/", "en": "en/", "zh-Hans": "zh-Hans/", "zh-Hant": "zh-Hant/", "ja": "ja/", "ru": "ru/", "es": "es/", "de": "de/", "fr": "fr/", "it": "it/", "pt-BR": "pt-BR/", "th": "th/", "vi": "vi/", "cs": "cs/", "da": "da/", "el": "el/", "fi": "fi/", "id": "id/", "nb": "nb/", "nl": "nl/", "pl": "pl/", "sv": "sv/", "tr": "tr/", "ar": "ar/"}, here = "en", want;
     try { want = localStorage.getItem("sitegen-lang"); } catch (e) {}
     function match(tag) {
       var t = (tag || "").toLowerCase(), b = t.split("-")[0], ks = Object.keys(P), i;
@@ -67,99 +67,99 @@
   })();</script>
 </head>
 <body>
-  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="bar">
-    <a class="brand" href=""><img src="icon.png" alt="" width="32" height="32">쿨타임</a>
-    <a class="lang-link" href="#languages">언어</a>
+    <a class="brand" href="en/"><img src="icon.png" alt="" width="32" height="32">CoolTime</a>
+    <a class="lang-link" href="#languages">Language</a>
   </header>
 
   <main id="main">
     <section class="hero">
       <div class="copy">
-        <h1>지르고 싶을 땐<br>쿨타임부터</h1>
-        <p class="lead">게임 스킬처럼 소비에도 기다리는 시간을 걸어 두세요. 쓰고 나면 원이 비고, 다시 써도 될 때까지 천천히 차올라요.</p>
-        <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6755988507?pt=121139664&ct=web-landing">App Store에서 무료로 받기</a><a class="try" href="#try">직접 써 보세요 ↓</a></div>
-        <p class="muted small">아이템 5개까지 무료예요. 계정도 광고도 없어요.</p>
+        <h1>Want to splurge?<br>Cooldown first.</h1>
+        <p class="lead">Give your spending a cooldown, like a skill in a game. Use it and the circle empties, then slowly fills until you're allowed again.</p>
+        <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6755988507?pt=121139664&ct=web-landing">Get it free on the App Store</a><a class="try" href="#try">Try it here ↓</a></div>
+        <p class="muted small">Free for up to 5 items. No account, no ads.</p>
       </div>
-      <div class="phone"><img src="img/ko/01-home.jpg" alt="지르고 싶을 땐 쿨타임부터" width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="img/en/01-home.jpg" alt="Want to splurge? Cooldown first." width="600" height="1303" decoding="async"></div>
     </section>
 
 
     <section class="reveal" id="try">
-      <h2>직접 써 보세요</h2>
-      <p class="muted">아이템을 고르고 사용하기를 누른 다음, 하루씩 시간을 보내 보세요. 쿨타임 중에 쓰면 어떻게 되는지도 볼 수 있어요.</p>
-      <div id="demo" class="card demo-card" data-text="{&quot;title&quot;: &quot;직접 써 보세요&quot;, &quot;lead&quot;: &quot;아이템을 고르고 사용하기를 누른 다음, 하루씩 시간을 보내 보세요. 쿨타임 중에 쓰면 어떻게 되는지도 볼 수 있어요.&quot;, &quot;nextDay&quot;: &quot;하루 지나기&quot;, &quot;note&quot;: &quot;체험에서는 버튼으로 하루씩 넘기지만, 앱에서는 실제 시간이 흐르고 끝나면 알림이 와요.&quot;, &quot;items&quot;: [{&quot;emoji&quot;: &quot;🍕&quot;, &quot;name&quot;: &quot;배달음식&quot;, &quot;days&quot;: 3, &quot;every&quot;: &quot;배달은 3일에 한 번&quot;}, {&quot;emoji&quot;: &quot;☕&quot;, &quot;name&quot;: &quot;카페&quot;, &quot;days&quot;: 2, &quot;every&quot;: &quot;커피는 이틀에 한 번&quot;}, {&quot;emoji&quot;: &quot;👕&quot;, &quot;name&quot;: &quot;옷 쇼핑&quot;, &quot;days&quot;: 14, &quot;every&quot;: &quot;옷은 2주에 한 번&quot;}], &quot;use&quot;: &quot;사용하기&quot;, &quot;breakShort&quot;: &quot;깨기&quot;, &quot;breakIt&quot;: &quot;쿨타임 깨기&quot;, &quot;warnTitle&quot;: &quot;쿨타임 중입니다!&quot;, &quot;warnText&quot;: &quot;지금 사용하면 준수율이 낮아집니다&quot;, &quot;ready&quot;: &quot;사용 가능&quot;, &quot;left&quot;: &quot;남은 시간: %@&quot;, &quot;dh&quot;: &quot;%lld일 %lld시간&quot;, &quot;half&quot;: &quot;%@ 절반 달성!&quot;, &quot;end&quot;: &quot;%@ 쿨타임 종료!&quot;, &quot;compliance&quot;: &quot;준수율&quot;, &quot;total&quot;: &quot;총 사용&quot;, &quot;breaks&quot;: &quot;깬 횟수&quot;}"></div>
+      <h2>Try it here</h2>
+      <p class="muted">Pick an item, tap Use it, then move time forward a day at a time. You can also see what happens if you use it during the cooldown.</p>
+      <div id="demo" class="card demo-card" data-text="{&quot;title&quot;: &quot;Try it here&quot;, &quot;lead&quot;: &quot;Pick an item, tap Use it, then move time forward a day at a time. You can also see what happens if you use it during the cooldown.&quot;, &quot;nextDay&quot;: &quot;Next day&quot;, &quot;note&quot;: &quot;Here you skip ahead a day with a button. In the app, real time passes and you get a notification when it&#x27;s over.&quot;, &quot;items&quot;: [{&quot;emoji&quot;: &quot;🍕&quot;, &quot;name&quot;: &quot;Food delivery&quot;, &quot;days&quot;: 3, &quot;every&quot;: &quot;Delivery every 3 days&quot;}, {&quot;emoji&quot;: &quot;☕&quot;, &quot;name&quot;: &quot;Café&quot;, &quot;days&quot;: 2, &quot;every&quot;: &quot;Coffee every other day&quot;}, {&quot;emoji&quot;: &quot;👕&quot;, &quot;name&quot;: &quot;Clothes shopping&quot;, &quot;days&quot;: 14, &quot;every&quot;: &quot;Clothes once every 2 weeks&quot;}], &quot;use&quot;: &quot;Use it&quot;, &quot;breakShort&quot;: &quot;Break&quot;, &quot;breakIt&quot;: &quot;Break cooldown&quot;, &quot;warnTitle&quot;: &quot;On cooldown!&quot;, &quot;warnText&quot;: &quot;Using it now will lower your compliance rate&quot;, &quot;ready&quot;: &quot;Ready&quot;, &quot;left&quot;: &quot;Time left: %@&quot;, &quot;dh&quot;: &quot;%lldd %lldh&quot;, &quot;half&quot;: &quot;%@ Halfway there!&quot;, &quot;end&quot;: &quot;%@ Cooldown over!&quot;, &quot;compliance&quot;: &quot;Compliance&quot;, &quot;total&quot;: &quot;Total uses&quot;, &quot;breaks&quot;: &quot;Times broken&quot;}"></div>
     </section>
 
     <section class="problem reveal">
-      <h2>"이번 한 번만"이 일주일에 네 번이었던 적 있나요?</h2>
-      <p>배달 앱을 열 때마다 이번만이라고 생각하지만, 지난번이 언제였는지는 잘 기억나지 않아요. 쿨타임은 마지막으로 쓴 때와 다시 써도 되는 때를 보여 줘서, 참을지 말지를 그때 기분이 아니라 미리 정해 둔 규칙으로 고르게 해 줘요.</p>
+      <h2>Ever had "just this once" four times in one week?</h2>
+      <p>Every time you open a delivery app it feels like the first time in ages, but you can't really remember when the last time was. CoolTime shows when you last used something and when you're allowed again, so the call comes from a rule you set ahead of time, not from how you feel right now.</p>
     </section>
 
     <section class="feature reveal">
       <div class="copy">
-        <h2>깨기 전에 한 번 더 물어봐요</h2>
-        <p>쿨타임 중에 쓰려고 하면 남은 시간과 함께 준수율이 내려간다고 알려 줘요.<br>그래도 써야 한다면 왜 썼는지 메모와 실제 비용을 남길 수 있어요. 깬 기록도 그대로 남아요.</p>
+        <h2>One more pause before you break it</h2>
+        <p>Try to use something during its cooldown and the app shows the time left and warns that your compliance rate will drop.<br>Still need it? Add a note on why and what it actually cost. The break stays in your history.</p>
       </div>
-      <div class="phone"><img src="img/ko/02-break.jpg" alt="깨기 전에 한 번 더 물어봐요" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="img/en/02-break.jpg" alt="One more pause before you break it" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
       <div class="copy">
-        <h2>참은 만큼 숫자로 보여요</h2>
-        <p>쿨타임을 지킨 비율인 준수율, 아이템별·카테고리별 기록, 깬 횟수를 한 화면에서 봐요.<br>예상 비용을 넣어 둔 아이템은 이번 달에 아낀 금액도 어림해서 보여 줘요.</p>
+        <h2>See your restraint in numbers</h2>
+        <p>Your compliance rate, history by item and by category, and how many times you broke a cooldown, all on one screen.<br>Give an item an estimated cost and it also estimates how much you saved this month.</p>
       </div>
-      <div class="phone"><img src="img/ko/03-stats.jpg" alt="참은 만큼 숫자로 보여요" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="img/en/03-stats.jpg" alt="See your restraint in numbers" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
       <div class="copy">
-        <h2>자주 거는 쿨타임은 탭 한 번으로</h2>
-        <p>여행, 쇼핑, 음식부터 건강, 금융까지 추천 템플릿에서 골라 바로 더해요.<br>쿨타임이 절반 지났을 때와 끝났을 때 알림이 오고, 홈 화면과 잠금 화면 위젯에서 남은 시간을 바로 볼 수 있어요.</p>
+        <h2>Common cooldowns in one tap</h2>
+        <p>Pick from recommended templates for travel, shopping and food through to health and finance.<br>You get a notification halfway through and when the cooldown ends, and Home Screen and Lock Screen widgets show the time left.</p>
       </div>
-      <div class="phone"><img src="img/ko/04-templates.jpg" alt="자주 거는 쿨타임은 탭 한 번으로" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="img/en/04-templates.jpg" alt="Common cooldowns in one tap" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="reveal">
-      <h2>시작은 세 단계면 돼요</h2>
-      <ol class="steps"><li class="card"><span class="n">1</span><h3>아이템을 만들어요</h3><p>이름과 이모지, 기다릴 시간(시간·일·주·개월)을 정하거나 추천 템플릿에서 골라요.</p></li>
-<li class="card"><span class="n">2</span><h3>쓸 때 사용하기를 눌러요</h3><p>그 순간부터 쿨타임이 시작되고 원이 비어요.</p></li>
-<li class="card"><span class="n">3</span><h3>알림이 오면 다시 써요</h3><p>끝나면 알림으로 알려 줘요. 처음 한 번만 알림을 허용해 주세요.</p></li></ol>
+      <h2>Three steps to start</h2>
+      <ol class="steps"><li class="card"><span class="n">1</span><h3>Add an item</h3><p>Pick a name, an emoji and how long to wait, in hours, days, weeks or months. Or grab a template.</p></li>
+<li class="card"><span class="n">2</span><h3>Tap Use it when you use it</h3><p>The cooldown starts right then and the circle empties.</p></li>
+<li class="card"><span class="n">3</span><h3>Go again when it pings</h3><p>You get a notification when it's over. Just allow notifications once.</p></li></ol>
     </section>
 
     <section class="reveal" id="commands">
-      <h2>추천 템플릿에 있는 쿨타임</h2>
+      <h2>Cooldowns in the recommended templates</h2>
       <div class="card table">
-        <dl><div><dt>🌏 여행</dt><dd>해외여행 · 국내여행 · 호캉스</dd></div><div><dt>🛍️ 쇼핑</dt><dd>옷 쇼핑 · 충동구매 · 전자기기</dd></div><div><dt>🍔 음식</dt><dd>패스트푸드 · 배달음식 · 카페 · 디저트 · 외식 · 야식</dd></div><div><dt>🎮 엔터테인먼트</dt><dd>게임 과금 · 영화관 · 넷플릭스 빈지워칭 · 콘서트/공연</dd></div><div><dt>💅 라이프스타일</dt><dd>술 마시기 · 택시 · 네일아트 · 미용실 · 마사지/스파</dd></div><div><dt>🏃 건강</dt><dd>휴식의 날 (운동 스킵) · 치팅데이</dd></div><div><dt>💰 금융</dt><dd>주식 매매 · 로또</dd></div></dl>
+        <dl><div><dt>🌏 Travel</dt><dd>Overseas trip · Domestic trip · Hotel staycation</dd></div><div><dt>🛍️ Shopping</dt><dd>Clothes shopping · Impulse buy · Gadgets</dd></div><div><dt>🍔 Food</dt><dd>Fast food · Food delivery · Café · Dessert · Eating out · Late-night snack</dd></div><div><dt>🎮 Entertainment</dt><dd>In-game purchases · Movie theater · Binge-watching · Concert / show</dd></div><div><dt>💅 Lifestyle</dt><dd>Drinking · Taxi · Nail art · Hair salon · Massage / spa</dd></div><div><dt>🏃 Health</dt><dd>Rest day (skip workout) · Cheat day</dd></div><div><dt>💰 Finance</dt><dd>Stock trading · Lottery</dd></div></dl>
       </div>
-      <p class="muted">템플릿마다 알맞은 주기와 예상 비용이 미리 들어 있어요. 원하는 게 없으면 직접 만들면 돼요.</p>
+      <p class="muted">Each template comes with a sensible wait and an estimated cost. Don't see yours? Make your own.</p>
     </section>
 
 
 
     <section class="reveal" id="faq">
-      <h2>자주 묻는 질문</h2>
-      <div class="faq"><details><summary>쿨타임 중에 써 버렸어요.</summary><p>써도 돼요. 사용 기록에 쿨타임 중에 썼다는 표시가 남고, 쿨타임은 그때부터 다시 시작돼요. 통계의 준수율과 깬 횟수에도 반영돼요.</p></details>
-<details><summary>절약 금액은 어떻게 계산하나요?</summary><p>아이템에 예상 비용을 넣어 두면, 이번 달에 쿨타임 덕분에 덜 쓴 횟수를 어림해 아낀 금액을 보여 줘요. 정확한 금액이 아니라 추정치이고, 예상 비용을 비워 둔 아이템은 계산에서 빠져요.</p></details>
-<details><summary>알림이 오지 않아요.</summary><p>iPhone의 설정 &gt; 알림 &gt; 쿨타임에서 알림이 켜져 있는지 확인해 주세요. 앱 첫 화면에 알림이 꺼져 있다는 안내가 보이면, 거기 있는 설정 버튼으로 바로 갈 수 있어요.</p></details>
-<details><summary>위젯은 어떻게 추가하나요?</summary><p>홈 화면을 길게 누르고 왼쪽 위의 +를 누른 다음 쿨타임을 찾아 추가하세요. 잠금 화면 위젯도 있어요. 지금 쓸 수 있는 아이템과 남은 시간을 보여 줘요.</p></details>
-<details><summary>기록을 지우고 싶어요.</summary><p>아이템을 삭제하면 그 아이템의 기록도 함께 지워져요. 앱을 삭제하면 모든 기록이 사라져요. 기록은 기기 안에만 있어서 지운 기록은 되살릴 수 없어요.</p></details>
-<details><summary>다른 기기와 동기화되나요?</summary><p>아직은 안 돼요. 기록은 지금 쓰는 iPhone 하나에만 있어요. 기기 간 동기화와 백업은 앱의 설정 &gt; 앞으로 만들 기능에 올라 있어요.</p></details>
-<details><summary>무료로 어디까지 쓸 수 있나요?</summary><p>아이템 5개까지 무료로 쓸 수 있고, 깨기 전 경고, 끝 알림, 전체 준수율과 아낀 금액, 사용 기록, CSV 내보내기도 무료예요. Plus는 아이템 개수 제한을 없애고 쿨타임이 절반 지났을 때 응원 알림을 보내 줘요. Pro는 Plus에 더해 홈 화면·잠금 화면 위젯, 아이템별·카테고리별 준수율, 최근 활동을 보여 줘요. 주·월·연 구독이나 한 번 결제하는 평생 중에서 고를 수 있어요. 설정에서 보내는 팁은 따로이고, 기능을 열지 않아요.</p></details>
-<details><summary>제 기록이 어딘가로 보내지나요?</summary><p>아니요. 계정도 광고도 없고, 쿨타임과 사용 기록은 iPhone 안에만 저장돼요. 개발자에게 가는 것은 익명 사용 통계와 오류 보고, 직접 보낸 피드백뿐이에요. 자세한 내용은 아래 개인정보 처리방침에 있어요.</p></details>
-<details><summary>버그를 찾았거나 바라는 기능이 있어요.</summary><p>앱의 설정 &gt; 지원 &gt; 피드백 보내기, 인스타그램 DM @lee25_ios, 또는 아래 메일로 편하게 알려 주세요. 막힌 화면이 있었다면 어떤 상황이었는지와 iOS 버전을 함께 적어 주시면 훨씬 빨리 찾을 수 있어요.</p></details></div>
-      <p class="contact">궁금한 점이나 의견은 <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>로 보내 주세요.</p>
+      <h2>Questions</h2>
+      <div class="faq"><details><summary>I used it during a cooldown.</summary><p>That's fine. Your history marks it as used during a cooldown, and the cooldown starts over from that moment. It counts toward your compliance rate and break count in Stats.</p></details>
+<details><summary>How are savings calculated?</summary><p>If you enter an estimated cost for an item, the app estimates how many uses the cooldown saved you this month and shows that amount. It's an estimate, not an exact figure, and items without an estimated cost are left out.</p></details>
+<details><summary>I'm not getting notifications.</summary><p>On your iPhone, check Settings &gt; Notifications &gt; CoolTime. If the app's first screen says notifications are off, the Settings button there takes you straight to it.</p></details>
+<details><summary>How do I add the widget?</summary><p>Touch and hold the Home Screen, tap + at the top left, find CoolTime and add it. There are Lock Screen widgets too. They show what you can use now and the time left.</p></details>
+<details><summary>How do I delete my records?</summary><p>Deleting an item also deletes its records. Deleting the app removes all of them. Records live only on your device, so once deleted they can't be recovered.</p></details>
+<details><summary>Does it sync to my other devices?</summary><p>Not yet. Your records live on this one iPhone. Sync across devices and backups are on the list in Settings &gt; Coming Features.</p></details>
+<details><summary>What's free?</summary><p>Up to 5 items are free, along with the warning before you break a cooldown, end notifications, your overall compliance rate, savings and history, and CSV export. Plus removes the item limit and sends a cheer notification at the halfway point. Pro adds Home Screen and Lock Screen widgets, compliance by item and by category, and recent activity on top of Plus. Choose a weekly, monthly or yearly subscription, or pay once for lifetime. Tips in Settings are separate and unlock nothing.</p></details>
+<details><summary>Are my records sent anywhere?</summary><p>No. There's no account and no ads, and your cooldowns and history are stored only on your iPhone. The developer receives only anonymous usage statistics, error reports and any feedback you send yourself. The Privacy Policy below has the details.</p></details>
+<details><summary>I found a bug or want a feature.</summary><p>Tell us in the app under Settings &gt; Support &gt; Send Feedback, by Instagram DM at @lee25_ios, or by email below. If a screen got stuck, mention what you were doing and your iOS version and we'll find it much faster.</p></details></div>
+      <p class="contact">Questions or feedback? Write to <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>.</p>
     </section>
 
     <section class="closing reveal">
-      <h2>다음 충동이 오기 전에<br>쿨타임을 걸어 두세요</h2>
-      <a class="cta" href="https://apps.apple.com/app/id6755988507?pt=121139664&ct=web-landing">App Store에서 무료로 받기</a>
+      <h2>Set the cooldown<br>before the next urge</h2>
+      <a class="cta" href="https://apps.apple.com/app/id6755988507?pt=121139664&ct=web-landing">Get it free on the App Store</a>
     </section>
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="언어"><a href="" hreflang="ko" lang="ko" aria-current="page">한국어</a>
-<a href="en/" hreflang="en" lang="en">English</a>
+    <nav id="languages" class="langs" aria-label="Language"><a href="ko/" hreflang="ko" lang="ko">한국어</a>
+<a href="en/" hreflang="en" lang="en" aria-current="page">English</a>
 <a href="zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
 <a href="ja/" hreflang="ja" lang="ja">日本語</a>
@@ -182,7 +182,7 @@
 <a href="sv/" hreflang="sv" lang="sv">Svenska</a>
 <a href="tr/" hreflang="tr" lang="tr">Türkçe</a>
 <a href="ar/" hreflang="ar" lang="ar">العربية</a></nav>
-    <p><a href="privacy.html">개인정보 처리방침</a> · <a href="support.html">지원 · 문의</a> · <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> · © 2026 Leeo</p>
+    <p><a href="en/privacy.html">Privacy Policy</a> · <a href="en/support.html">Support</a> · <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> · © 2026 Leeo</p>
   </footer>
 
   <script>
