@@ -551,11 +551,6 @@ struct SettingsView: View {
                 Section {
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     LeeoShareAppLink<CoolTimeSpec>()
-                    LeeoTipJarLink<CoolTimeSpec>(tipJar: CoolTimeTip.tipJar)
-                    if let first = PurchaseManager.shared.store.gifts.first,
-                       let last = PurchaseManager.shared.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: PurchaseManager.shared.store.gifts)
-                    }
                 }
             }
             .navigationTitle("설정")
@@ -575,7 +570,8 @@ struct SettingsView: View {
         }
     }
 
-    /// 쿨타임 Plus · Pro. 구독 중이면 구독 관리와 '평생으로 바꾸기' 가 늘 아래에 선다.
+    /// 요금제와 응원: 쿨타임 Plus · Pro → 개발자 응원하기 → 선물하기.
+    /// 구독 중이면 구독 관리와 '평생으로 바꾸기' 가 요금제 줄 아래에 늘 선다.
     private var planSection: some View {
         Section {
             Button {
@@ -598,6 +594,13 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
+            LeeoTipJarLink<CoolTimeSpec>(tipJar: CoolTimeTip.tipJar)
+            if let first = PurchaseManager.shared.store.gifts.first,
+               let last = PurchaseManager.shared.store.gifts.last {
+                GiftLink(first: first, last: last, gifts: PurchaseManager.shared.store.gifts)
+            }
+        } header: {
+            Text(LeeoTipText.planSection)
         }
     }
 }
