@@ -22,6 +22,7 @@ struct CoolTimeApp: App {
             configurations: ModelConfiguration(schema: schema, url: StoreLocation.url, cloudKitDatabase: .private(cloudContainer))
         ) {
             usesCloud = true
+            StoreRecovery.run(into: synced, opened: StoreLocation.url, group: StoreLocation.groupURL)
             #if DEBUG
             ScreenshotSeed.applyIfRequested(to: synced)
             #endif
@@ -39,6 +40,7 @@ struct CoolTimeApp: App {
                 for: schema,
                 configurations: [modelConfiguration]
             )
+            StoreRecovery.run(into: container, opened: StoreLocation.url, group: StoreLocation.groupURL)
             #if DEBUG
             ScreenshotSeed.applyIfRequested(to: container)
             #endif
