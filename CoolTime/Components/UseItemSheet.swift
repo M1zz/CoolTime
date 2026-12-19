@@ -166,14 +166,14 @@ struct UseItemSheet: View {
                 Spacer()
 
                 if let estimated = item.estimatedCost {
-                    Text("예상: ₩\(estimated.formatted())")
+                    Text("예상: \(Money.text(estimated))")
                         .font(.caption)
                         .foregroundStyle(.tertiary)
                 }
             }
 
             HStack {
-                Text("₩")
+                Text(verbatim: Money.symbol)
                     .foregroundStyle(.secondary)
 
                 TextField("0", text: $actualCost)

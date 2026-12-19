@@ -131,6 +131,30 @@ enum CoolTimeWidgetLink {
     static let paywall = URL(string: "cooltime://paywall")!
 }
 
+/// 금액에 붙는 통화. 처음 켤 때 한 번 정하고 바꾸지 않는다 — 적어 둔 금액의 뜻이 여행지에서 바뀌면 안 된다.
+/// 위젯도 같은 통화를 읽도록 앱 그룹에 둔다.
+enum Money {
+    private static let key = "money.currency"
+    private static var defaults: UserDefaults? { UserDefaults(suiteName: WidgetDataStore.appGroupID) }
+
+    /// 정해진 적이 없으면 원 — 예전 판은 모든 금액을 원으로 보였다.
+    static var code: String { defaults?.string(forKey: key) ?? "KRW" }
+    static var isSettled: Bool { defaults?.string(forKey: key) != nil }
+    static func settle(_ code: String) { defaults?.set(code, forKey: key) }
+
+    static func text(_ amount: Int) -> String {
+        amount.formatted(.currency(code: code).presentation(.narrow).precision(.fractionLength(0)))
+    }
+
+    /// 금액 칸 앞에 세우는 기호.
+    static var symbol: String {
+        let formatter = NumberFormatter()
+        formatter.numberStyle = .currency
+        formatter.currencyCode = code
+        return formatter.currencySymbol
+    }
+}
+
 /// 위젯용 통계 데이터
 struct WidgetStats: Codable {
     var totalItems: Int = 0

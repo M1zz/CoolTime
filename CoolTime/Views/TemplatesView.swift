@@ -116,7 +116,7 @@ struct TemplateCard: View {
                     .foregroundStyle(.secondary)
                 
                 if let cost = template.estimatedCost {
-                    Text("₩\(cost.formatted())")
+                    Text(verbatim: Money.text(cost))
                         .font(.caption2)
                         .foregroundStyle(.secondary)
                 }

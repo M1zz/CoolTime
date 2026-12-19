@@ -8582,156 +8582,156 @@
         }
       }
     },
-    "고가 쇼핑 (10만원+)" : {
+    "고가 쇼핑 (%@+)" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "مشتريات كبيرة (فوق مئة ألف وون)"
+            "value" : "مشتريات كبيرة (فوق %@)"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Velký nákup (nad ₩100 000)"
+            "value" : "Velký nákup (nad %@)"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stort køb (over ₩100.000)"
+            "value" : "Stort køb (over %@)"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Große Anschaffung (ab ₩100.000)"
+            "value" : "Große Anschaffung (ab %@)"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Μεγάλη αγορά (άνω των ₩100.000)"
+            "value" : "Μεγάλη αγορά (άνω των %@)"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Big purchase (₩100,000+)"
+            "value" : "Big purchase (%@+)"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Big purchase (₩100,000+)"
+            "value" : "Big purchase (%@+)"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compra grande (más de ₩100.000)"
+            "value" : "Compra grande (más de %@)"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Iso ostos (yli ₩100 000)"
+            "value" : "Iso ostos (yli %@)"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gros achat (plus de 100 000 ₩)"
+            "value" : "Gros achat (plus de %@)"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Belanja besar (di atas ₩100.000)"
+            "value" : "Belanja besar (di atas %@)"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acquisto importante (oltre 100.000 ₩)"
+            "value" : "Acquisto importante (oltre %@)"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "高額な買い物（10万ウォン以上）"
+            "value" : "高額な買い物（%@以上）"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "고가 쇼핑 (10만원+)"
+            "value" : "고가 쇼핑 (%@+)"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stort kjøp (over ₩100 000)"
+            "value" : "Stort kjøp (over %@)"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Grote aankoop (boven ₩100.000)"
+            "value" : "Grote aankoop (boven %@)"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Duży zakup (powyżej ₩100 000)"
+            "value" : "Duży zakup (powyżej %@)"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compra grande (acima de ₩100.000)"
+            "value" : "Compra grande (acima de %@)"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Крупная покупка (от ₩100 000)"
+            "value" : "Крупная покупка (от %@)"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stort köp (över ₩100 000)"
+            "value" : "Stort köp (över %@)"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ช้อปปิ้งชิ้นใหญ่ (₩100,000 ขึ้นไป)"
+            "value" : "ช้อปปิ้งชิ้นใหญ่ (%@ ขึ้นไป)"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Büyük alışveriş (₩100.000 üzeri)"
+            "value" : "Büyük alışveriş (%@ üzeri)"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mua sắm lớn (từ ₩100.000)"
+            "value" : "Mua sắm lớn (từ %@)"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "大额购物（10万韩元以上）"
+            "value" : "大额购物（%@以上）"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "高價購物（10萬韓元以上）"
+            "value" : "高價購物（%@以上）"
           }
         }
       }
@@ -21026,156 +21026,156 @@
         }
       }
     },
-    "예상: ₩%@" : {
+    "예상: %@" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "المتوقع: ₩%@"
+            "value" : "المتوقع: %@"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odhad: ₩%@"
+            "value" : "Odhad: %@"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Anslået: ₩%@"
+            "value" : "Anslået: %@"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geschätzt: ₩%@"
+            "value" : "Geschätzt: %@"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Εκτίμηση: ₩%@"
+            "value" : "Εκτίμηση: %@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estimated: ₩%@"
+            "value" : "Estimated: %@"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estimated: ₩%@"
+            "value" : "Estimated: %@"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Previsto: ₩%@"
+            "value" : "Previsto: %@"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arvio: ₩%@"
+            "value" : "Arvio: %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estimé : ₩%@"
+            "value" : "Estimé : %@"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Perkiraan: ₩%@"
+            "value" : "Perkiraan: %@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stimato: ₩%@"
+            "value" : "Stimato: %@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "予想: ₩%@"
+            "value" : "予想: %@"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "예상: ₩%@"
+            "value" : "예상: %@"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Anslått: ₩%@"
+            "value" : "Anslått: %@"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geschat: ₩%@"
+            "value" : "Geschat: %@"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Szacunkowo: ₩%@"
+            "value" : "Szacunkowo: %@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estimado: ₩%@"
+            "value" : "Estimado: %@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ожидалось: ₩%@"
+            "value" : "Ожидалось: %@"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uppskattat: ₩%@"
+            "value" : "Uppskattat: %@"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ประมาณ: ₩%@"
+            "value" : "ประมาณ: %@"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tahmini: ₩%@"
+            "value" : "Tahmini: %@"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dự kiến: ₩%@"
+            "value" : "Dự kiến: %@"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "预计：₩%@"
+            "value" : "预计：%@"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "預估：₩%@"
+            "value" : "預估：%@"
           }
         }
       }
@@ -23339,156 +23339,156 @@
         }
       }
     },
-    "이번 달 예상 절약 금액 %lld원" : {
+    "이번 달 예상 절약 금액 %@" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "التوفير المتوقع هذا الشهر: %lld وون"
+            "value" : "التوفير المتوقع هذا الشهر: %@"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odhadované úspory tento měsíc: %lld wonů"
+            "value" : "Odhadované úspory tento měsíc: %@"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Anslået besparelse denne måned: %lld won"
+            "value" : "Anslået besparelse denne måned: %@"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geschätzte Ersparnis diesen Monat: %lld Won"
+            "value" : "Geschätzte Ersparnis diesen Monat: %@"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Εκτιμώμενη εξοικονόμηση αυτόν τον μήνα: %lld γουόν"
+            "value" : "Εκτιμώμενη εξοικονόμηση αυτόν τον μήνα: %@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estimated savings this month: ₩%lld"
+            "value" : "Estimated savings this month: %@"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estimated savings this month: ₩%lld"
+            "value" : "Estimated savings this month: %@"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ahorro estimado este mes: %lld wones"
+            "value" : "Ahorro estimado este mes: %@"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arvioitu säästö tässä kuussa: %lld wonia"
+            "value" : "Arvioitu säästö tässä kuussa: %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Économies estimées ce mois-ci : %lld wons"
+            "value" : "Économies estimées ce mois-ci : %@"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Perkiraan penghematan bulan ini: %lld won"
+            "value" : "Perkiraan penghematan bulan ini: %@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Risparmio stimato questo mese: %lld won"
+            "value" : "Risparmio stimato questo mese: %@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今月の節約見込み額 %lld ウォン"
+            "value" : "今月の節約見込み額 %@"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이번 달 예상 절약 금액 %lld원"
+            "value" : "이번 달 예상 절약 금액 %@"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Anslått sparing denne måneden: %lld won"
+            "value" : "Anslått sparing denne måneden: %@"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geschatte besparing deze maand: %lld won"
+            "value" : "Geschatte besparing deze maand: %@"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Szacowane oszczędności w tym miesiącu: %lld won"
+            "value" : "Szacowane oszczędności w tym miesiącu: %@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Economia estimada neste mês: %lld wons"
+            "value" : "Economia estimada neste mês: %@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Оценка экономии в этом месяце: %lld вон"
+            "value" : "Оценка экономии в этом месяце: %@"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uppskattad besparing den här månaden: %lld won"
+            "value" : "Uppskattad besparing den här månaden: %@"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เดือนนี้ประหยัดได้ประมาณ %lld วอน"
+            "value" : "เดือนนี้ประหยัดได้ประมาณ %@"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu ay tahmini tasarruf: %lld won"
+            "value" : "Bu ay tahmini tasarruf: %@"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Số tiền tiết kiệm ước tính tháng này: %lld won"
+            "value" : "Số tiền tiết kiệm ước tính tháng này: %@"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "本月预计节省金额 %lld 韩元"
+            "value" : "本月预计节省金额 %@"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "本月預估節省金額 %lld 韓元"
+            "value" : "本月預估節省金額 %@"
           }
         }
       }

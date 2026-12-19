@@ -1,6 +1,7 @@
 import Foundation
 import SwiftUI
 import SwiftData
+import CoreData
 import Combine
 import UserNotifications
 import WidgetKit
@@ -131,6 +132,18 @@ final class CooldownManager {
         ) { [weak self] _ in
             MainActor.assumeIsolated { self?.handleAppWillResignActive() }
         }
+
+        // iCloud 에서 기록이 들어오면 바로 보인다. 새로 깐 앱이 다음에 켤 때까지 빈 화면이면 기록을 잃은 줄 안다.
+        NotificationCenter.default.addObserver(
+            forName: NSPersistentCloudKitContainer.eventChangedNotification,
+            object: nil,
+            queue: .main
+        ) { [weak self] note in
+            let key = NSPersistentCloudKitContainer.eventNotificationUserInfoKey
+            guard let event = note.userInfo?[key] as? NSPersistentCloudKitContainer.Event,
+                  event.type == .import, event.endDate != nil, event.succeeded else { return }
+            MainActor.assumeIsolated { self?.fetchItems() }
+        }
     }
 
     private func handleAppBecameActive() {
@@ -220,6 +233,8 @@ final class CooldownManager {
         // 알림 취소
         cancelNotifications(for: item)
 
+        // 저장하면서 위젯 데이터를 맞출 때 지운 아이템의 기록을 읽으면 SwiftData 가 앱을 멈춘다 — 목록에서 먼저 뺀다.
+        items.removeAll { $0.id == item.id }
         context.delete(item)
         saveContext()
         fetchItems()

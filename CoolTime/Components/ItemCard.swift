@@ -48,7 +48,7 @@ struct ItemCard: View {
                 }
 
                 if let cost = item.estimatedCost {
-                    Text("₩\(cost.formatted())")
+                    Text(verbatim: Money.text(cost))
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
@@ -95,6 +95,9 @@ struct ItemCard: View {
         }
         .padding(16)
         .appCardStyle(colorScheme: colorScheme, isActive: isReady, activeColor: AppTheme.ready)
+        // 단추만이 아니라 카드 어디를 눌러도 같은 화면이 열린다
+        .contentShape(Rectangle())
+        .onTapGesture { isReady ? onUse?() : onBreak?() }
         // 카드 하나를 한 요소로 읽고, 누르면 사용/깨기 단추가 눌린다
         .accessibilityElement(children: .combine)
     }

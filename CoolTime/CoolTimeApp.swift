@@ -23,6 +23,7 @@ struct CoolTimeApp: App {
         ) {
             usesCloud = true
             StoreRecovery.run(into: synced, opened: StoreLocation.url, group: StoreLocation.groupURL)
+            settleCurrency(for: synced)
             #if DEBUG
             ScreenshotSeed.applyIfRequested(to: synced)
             #endif
@@ -41,6 +42,7 @@ struct CoolTimeApp: App {
                 configurations: [modelConfiguration]
             )
             StoreRecovery.run(into: container, opened: StoreLocation.url, group: StoreLocation.groupURL)
+            settleCurrency(for: container)
             #if DEBUG
             ScreenshotSeed.applyIfRequested(to: container)
             #endif
@@ -49,6 +51,14 @@ struct CoolTimeApp: App {
             return StoreFallback.memoryContainer(schema: schema, after: error)
         }
     }()
+
+    /// 통화를 처음 한 번 정한다. 이미 적어 둔 금액이 있으면 예전에 보이던 대로 원, 없으면 이 기기 지역의 통화.
+    private static func settleCurrency(for container: ModelContainer) {
+        guard !Money.isSettled else { return }
+        let priced = FetchDescriptor<CooldownItem>(predicate: #Predicate { $0.estimatedCost != nil })
+        let hasPrices = ((try? ModelContext(container).fetchCount(priced)) ?? 0) > 0
+        Money.settle(hasPrices ? "KRW" : Money.regional)
+    }
 
     /// 앱 자체 iCloud 컨테이너. entitlements 에 이 이름이 있어야 1 단계가 열린다.
     static let cloudContainer = "iCloud.com.Ysoup.CoolTime"
@@ -141,6 +151,7 @@ enum ScreenshotSeed {
 
     static func applyIfRequested(to container: ModelContainer) {
         guard isOn else { return }
+        Money.settle(Money.regional)   // 언어마다 그 나라 통화로 찍는다
         let context = ModelContext(container)
         try? context.delete(model: CooldownItem.self)
         let day: TimeInterval = 86400
@@ -156,11 +167,11 @@ enum ScreenshotSeed {
         ]
         let now = Date()
         for (index, row) in rows.enumerated() {
-            let item = CooldownItem(name: row.0, emoji: row.1, cooldownDuration: row.2, estimatedCost: row.3, category: row.4)
+            let item = CooldownItem(name: row.0, emoji: row.1, cooldownDuration: row.2, estimatedCost: Money.local(won: row.3), category: row.4)
             item.createdAt = now.addingTimeInterval(-Double(index + 1) * day)  // 위 순서대로 화면에 나온다
             let last = now.addingTimeInterval(-row.7)
             item.usageHistory = (0..<row.5).map { n in
-                UsageRecord(date: last.addingTimeInterval(-Double(n) * row.2), note: nil, cost: row.3, brokeCooldown: n >= row.5 - row.6)
+                UsageRecord(date: last.addingTimeInterval(-Double(n) * row.2), note: nil, cost: Money.local(won: row.3), brokeCooldown: n >= row.5 - row.6)
             }
             item.totalUseCount = row.5
             item.breakCount = row.6

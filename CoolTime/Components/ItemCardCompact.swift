@@ -30,16 +30,21 @@ struct ItemCardCompact: View {
                     .font(.system(size: 36))
 
                 // 이름
-                Text(item.name)
-                    .font(.subheadline)
-                    .fontWeight(.semibold)
-                    .lineLimit(2)
-                    .multilineTextAlignment(.center)
-                    .minimumScaleFactor(0.7)
+                // 띄어쓰기 없는 긴 이름은 글자 중간에서 끊긴다 — 작은 글씨로 한 줄에 들어가면 그렇게, 안 되면 두 줄.
+                ViewThatFits(in: .horizontal) {
+                    Text(item.name).lineLimit(1)
+                    Text(item.name).font(.caption).lineLimit(1)
+                    Text(item.name)
+                        .lineLimit(2)
+                        .multilineTextAlignment(.center)
+                        .minimumScaleFactor(0.7)
+                }
+                .font(.subheadline)
+                .fontWeight(.semibold)
 
                 // 예상 비용 (있을 때만)
                 if let cost = item.estimatedCost {
-                    Text("₩\(cost.formatted())")
+                    Text(verbatim: Money.text(cost))
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }

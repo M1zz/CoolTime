@@ -139,9 +139,12 @@ struct PaywallView: View {
                 .font(.body)
                 .foregroundStyle(.tertiary)
         case .text(let text):
+            // "Unlimited" 가 좁은 칸에서 "Unlimit-ed" 로 끊기지 않게 한 줄로
             Text(text)
                 .font(.body)
                 .monospacedDigit()
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
         }
     }
 

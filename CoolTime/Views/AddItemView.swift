@@ -172,7 +172,7 @@ struct AddItemView: View {
                 // 비용 (선택)
                 Section("예상 비용 (선택)") {
                     HStack {
-                        Text("₩")
+                        Text(verbatim: Money.symbol)
                         TextField("0", text: $estimatedCost)
                             .keyboardType(.numberPad)
                     }

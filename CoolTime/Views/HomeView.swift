@@ -297,12 +297,12 @@ struct HomeView: View {
 
             SummaryCard(
                 title: String(localized: "예상 절약"),
-                value: "₩\(manager.monthlySavings.formatted())",
-                icon: "wonsign.circle.fill",
+                value: Money.text(manager.monthlySavings),
+                icon: Money.code == "KRW" ? "wonsign.circle.fill" : "banknote.fill",
                 color: AppTheme.ready,
                 colorScheme: colorScheme
             )
-            .accessibilityLabel("이번 달 예상 절약 금액 \(manager.monthlySavings)원")
+            .accessibilityLabel("이번 달 예상 절약 금액 \(Money.text(manager.monthlySavings))")
         }
     }
 
@@ -359,11 +359,20 @@ struct HomeView: View {
                         ItemCardCompact(item: item) {
                             selectedItem = item
                         }
+                        .contextMenu { deleteButton(item) }
                         .accessibilityLabel("\(item.emoji) \(item.name), 사용 가능")
                         .accessibilityHint("탭하여 사용하기")
                     }
                 }
             }
+        }
+    }
+
+    private func deleteButton(_ item: CooldownItem) -> some View {
+        Button(role: .destructive) {
+            manager.deleteItem(item)
+        } label: {
+            Label("삭제", systemImage: "trash")
         }
     }
 
@@ -401,11 +410,7 @@ struct HomeView: View {
                         onBreak: { selectedItem = item }
                     )
                     .contextMenu {
-                        Button(role: .destructive) {
-                            manager.deleteItem(item)
-                        } label: {
-                            Label("삭제", systemImage: "trash")
-                        }
+                        deleteButton(item)
 
                         Button {
                             manager.resetCooldown(item)

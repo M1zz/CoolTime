@@ -254,7 +254,7 @@ struct LargeWidgetView: View {
                         .fontWeight(.bold)
 
                     if entry.stats.monthlySavings > 0 {
-                        Text("이번 달 ₩\(entry.stats.monthlySavings.formatted()) 절약")
+                        Text("이번 달 \(Money.text(entry.stats.monthlySavings)) 절약")
                             .font(.caption)
                             .foregroundStyle(.secondary)
                     }

@@ -333,7 +333,7 @@ struct StatsView: View {
                             HStack {
                                 Text("총 지출 (추정)")
                                 Spacer()
-                                Text("₩\(cost.saturatingTimes(item.totalUseCount).formatted())")
+                                Text(verbatim: Money.text(cost.saturatingTimes(item.totalUseCount)))
                             }
                             .font(.caption)
                         }
