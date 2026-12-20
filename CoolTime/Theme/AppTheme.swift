@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import UIKit
 
 /// 앱 테마 색상
@@ -161,6 +162,8 @@ extension View {
             .background(
                 RoundedRectangle(cornerRadius: 20)
                     .fill(AppTheme.cardBackground(for: colorScheme))
+                    // 쿨타임 중인 카드는 바탕에 성에가 낀다 (LeeoKit 효과). 글자는 그 위라 흐려지지 않는다.
+                    .leeoFrost(!isActive, level: .subtle)
                     .shadow(
                         color: AppTheme.shadowColor(for: colorScheme, isActive: isActive, activeColor: activeColor),
                         radius: isActive ? 12 : 8,

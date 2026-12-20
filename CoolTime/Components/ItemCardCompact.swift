@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 /// 사용 가능한 아이템을 위한 컴팩트 카드
 struct ItemCardCompact: View {
@@ -85,6 +86,8 @@ struct ItemCardCompact: View {
                 RoundedRectangle(cornerRadius: 20)
                     .stroke(AppTheme.ready.opacity(0.3), lineWidth: 1.5)
             )
+            // 다 기다려서 풀린 아이템은 빛이 한 줄 훑고 지나간다 (LeeoKit 효과).
+            .leeoShine(item.lastUsedDate != nil, every: 5)
         }
         .buttonStyle(.plain)
     }
