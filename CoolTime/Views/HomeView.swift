@@ -575,7 +575,7 @@ struct SettingsView: View {
         }
     }
 
-    /// 요금제와 응원: 쿨타임 Plus · Pro → 개발자 응원하기 → 선물하기.
+    /// 요금제와 응원: 쿨타임 Plus · Pro → 내 회원 카드 → 개발자 응원하기 → 선물하기.
     /// 구독 중이면 구독 관리와 '평생으로 바꾸기' 가 요금제 줄 아래에 늘 선다.
     private var planSection: some View {
         Section {
@@ -599,6 +599,8 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
+            // 내 회원 카드: 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
+            LeeoMemberCardRow<CoolTimeSpec>()
             LeeoTipJarLink<CoolTimeSpec>(tipJar: CoolTimeTip.tipJar)
             if let first = PurchaseManager.shared.store.gifts.first,
                let last = PurchaseManager.shared.store.gifts.last {
