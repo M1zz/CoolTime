@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+기다리는 카드엔 성에가, 풀리면 빛이 나요
+설정에서 내 회원 카드를 볼 수 있어요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (English)
+
+Waiting items frost over and shine when ready
+See your membership card in Settings
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Waiting items frost over and shine when ready
+See your membership card in Settings
+Smoother and more reliable overall
+
+### App Store (zh-Hans)
+
+等待中的卡片会结霜，解锁后会闪光
+可在设置中查看你的会员卡
+整体更稳定、更流畅
+
+### App Store (zh-Hant)
+
+等待中的卡片會結霜，解鎖後會閃光
+可在設定中查看你的會員卡
+整體更穩定、更流暢
+
+### App Store (Japanese)
+
+待機中のカードは霜がつき、解けると光ります
+設定で自分の会員カードを確認できます
+全体の安定性と動きを改善しました
+
+### App Store (Russian)
+
+Карточки в ожидании покрыты инеем, а готовые сияют
+Ваша карта участника теперь в настройках
+Приложение стало стабильнее и плавнее
+
+### App Store (Spanish)
+
+Las tarjetas en espera se escarchan y brillan al liberarse
+Consulta tu tarjeta de miembro en Ajustes
+Más estable y fluida en general
+
+### App Store (German)
+
+Wartende Karten sind vereist und leuchten, wenn sie frei sind
+Deine Mitgliedskarte findest du in den Einstellungen
+Insgesamt stabiler und flüssiger
+
+### App Store (French)
+
+Les cartes en attente givrent, puis brillent une fois libres
+Retrouvez votre carte de membre dans les réglages
+Plus stable et plus fluide
+
+### App Store (Italian)
+
+Le schede in attesa si ghiacciano e brillano quando sono pronte
+Trovi la tua tessera nelle impostazioni
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+Cartões em espera ficam com gelo e brilham ao liberar
+Veja seu cartão de membro nos Ajustes
+Mais estável e fluido no geral
+
+### App Store (Thai)
+
+การ์ดที่รออยู่มีน้ำแข็งเกาะ และเปล่งแสงเมื่อพร้อม
+ดูบัตรสมาชิกของคุณได้ในการตั้งค่า
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (Vietnamese)
+
+Thẻ đang chờ phủ sương, sẵn sàng thì lấp lánh
+Xem thẻ thành viên của bạn trong Cài đặt
+Ổn định và mượt mà hơn
+
+### App Store (Czech)
+
+Čekající karty jsou ojíněné a po uvolnění se zalesknou
+Svou členskou kartu najdete v nastavení
+Celkově stabilnější a plynulejší
+
+### App Store (Danish)
+
+Ventende kort får rim og glimter, når de er klar
+Se dit medlemskort i indstillingerne
+Generelt mere stabil og smidig
+
+### App Store (Greek)
+
+Οι κάρτες σε αναμονή παγώνουν και λάμπουν όταν ελευθερωθούν
+Δείτε την κάρτα μέλους σας στις ρυθμίσεις
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (Finnish)
+
+Odottavat kortit huurtuvat ja välähtävät vapautuessaan
+Näet jäsenkorttisi asetuksista
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (Indonesian)
+
+Kartu yang menunggu berembun beku, lalu berkilau saat siap
+Lihat kartu anggota Anda di Pengaturan
+Lebih stabil dan lancar
+
+### App Store (Norwegian Bokmål)
+
+Ventende kort får rim og glitrer når de er klare
+Se medlemskortet ditt i innstillingene
+Mer stabil og jevnere i bruk
+
+### App Store (Dutch)
+
+Wachtende kaarten berijpen en glanzen als ze klaar zijn
+Bekijk je lidmaatschapskaart in de instellingen
+Stabieler en soepeler in gebruik
+
+### App Store (Polish)
+
+Czekające karty pokrywa szron, a gotowe błyszczą
+Twoja karta członkowska jest w ustawieniach
+Stabilniejsze i płynniejsze działanie
+
+### App Store (Swedish)
+
+Väntande kort får frost och glimmar när de är klara
+Se ditt medlemskort i inställningarna
+Stabilare och smidigare överlag
+
+### App Store (Turkish)
+
+Bekleyen kartlar buz tutar, hazır olunca parlar
+Üyelik kartınızı Ayarlar'da görün
+Daha kararlı ve akıcı çalışma
+
+### App Store (Arabic)
+
+البطاقات المنتظرة يكسوها الصقيع وتلمع عند جاهزيتها
+شاهد بطاقة عضويتك في الإعدادات
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어, ko)
