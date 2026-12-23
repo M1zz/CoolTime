@@ -133,7 +133,7 @@ struct HomeView: View {
                 UseItemSheet(item: item, isPresented: .init(
                     get: { selectedItem != nil },
                     set: { if !$0 { selectedItem = nil } }
-                )) { note, cost in
+                ), onResist: { manager.resistItem(item, cost: $0) }) { note, cost in
                     manager.useItem(item, note: note, actualCost: cost)
                     CoolTimeLibrary.donateUse(of: item)
                 }

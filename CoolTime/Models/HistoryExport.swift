@@ -3,7 +3,7 @@
 //  CoolTime
 //
 //  쿨타임 기록을 CSV 로 내보낸다. **무료다** — 내 기록을 밖으로 가져가는 길은 잠그지 않는다.
-//  사용 한 번이 한 줄이다. 엑셀 · Numbers 가 한글을 깨지 않게 UTF-8 BOM 을 붙인다.
+//  사용 한 번 · 참은 한 번이 한 줄이다. 엑셀 · Numbers 가 한글을 깨지 않게 UTF-8 BOM 을 붙인다.
 //
 
 import Foundation
@@ -20,6 +20,7 @@ struct HistoryCSV: Transferable {
             String(localized: "쿨타임 중 사용", comment: "CSV export column: 1 if used before the cooldown ended"),
             String(localized: "비용", comment: "CSV export column: cost"),
             String(localized: "메모", comment: "CSV export column: note"),
+            String(localized: "참았어요", comment: "Button and CSV column: I wanted it but held off"),
         ]
         let formatter = DateFormatter()
         formatter.locale = Locale(identifier: "en_US_POSIX")
@@ -30,7 +31,8 @@ struct HistoryCSV: Transferable {
                  formatter.string(from: record.date),
                  record.brokeCooldown ? "1" : "0",
                  record.cost.map(String.init) ?? "",
-                 record.note ?? ""]
+                 record.note ?? "",
+                 record.resisted == true ? "1" : "0"]
             }
         }
         text = "\u{FEFF}" + ([header] + rows).map { $0.map(Self.escape).joined(separator: ",") }.joined(separator: "\r\n")

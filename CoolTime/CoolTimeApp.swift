@@ -173,6 +173,11 @@ enum ScreenshotSeed {
             item.usageHistory = (0..<row.5).map { n in
                 UsageRecord(date: last.addingTimeInterval(-Double(n) * row.2), note: nil, cost: Money.local(won: row.3), brokeCooldown: n >= row.5 - row.6)
             }
+            if index == 0 || index == 3 {   // 참은 기록 두어 개
+                item.usageHistory += (1...2).map { n in
+                    UsageRecord(date: now.addingTimeInterval(-Double(n + index) * day), cost: item.estimatedCost, brokeCooldown: false, resisted: true)
+                }
+            }
             item.totalUseCount = row.5
             item.breakCount = row.6
             item.lastUsedDate = last

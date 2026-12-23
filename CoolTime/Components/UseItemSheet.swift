@@ -11,12 +11,17 @@ import SwiftUI
 struct UseItemSheet: View {
     let item: CooldownItem
     @Binding var isPresented: Bool
+    /// 쓰지 않고 참았을 때. 적은 금액이 있으면 함께 넘긴다.
+    var onResist: (Int?) -> Void = { _ in }
     let onUse: (String?, Int?) -> Void
 
     @Environment(\.colorScheme) private var colorScheme
     @State private var note: String = ""
     @State private var actualCost: String = ""
     @FocusState private var isNoteFocused: Bool
+    @State private var purchases = PurchaseManager.shared
+    @State private var showsPaywall = false
+    @State private var hasResisted = false
 
     private var isOnCooldown: Bool {
         item.isOnCooldown
@@ -32,6 +37,9 @@ struct UseItemSheet: View {
                     // 쿨타임 경고 (쿨타임 중일 때)
                     if isOnCooldown {
                         cooldownWarning
+                        // 참는 쪽이 먼저 — 시트를 올리지 않아도 보이는 자리
+                        resistButton
+                        if !item.resists.isEmpty { resistSummary }
                     }
 
                     // 메모 입력
@@ -42,8 +50,12 @@ struct UseItemSheet: View {
                         costSection
                     }
 
-                    // 사용 버튼
                     useButton
+
+                    if !isOnCooldown {
+                        resistButton
+                        if !item.resists.isEmpty { resistSummary }
+                    }
                 }
                 .padding()
             }
@@ -60,6 +72,8 @@ struct UseItemSheet: View {
         }
         .presentationDetents([.medium, .large])
         .presentationDragIndicator(.visible)
+        .sheet(isPresented: $showsPaywall) { PaywallView(highlight: .pro) }
+        .sensoryFeedback(.success, trigger: hasResisted)
     }
 
     // MARK: - Item Header
@@ -190,6 +204,46 @@ struct UseItemSheet: View {
                     .stroke(AppTheme.borderColor(for: colorScheme), lineWidth: 1)
             )
         }
+    }
+
+    // MARK: - 참았어요
+
+    /// 누르면 시트를 닫지 않고 아래 합계가 오르는 것을 보여 준다. 한 번 열어 한 번만 남긴다.
+    private var resistButton: some View {
+        Button {
+            guard purchases.allows(.resistLog) else { return showsPaywall = true }
+            onResist(Int(actualCost))
+            withAnimation { hasResisted = true }
+        } label: {
+            HStack {
+                Image(systemName: hasResisted ? "checkmark" : "hand.raised.fill")
+                Text("참았어요", comment: "Button and CSV column: I wanted it but held off")
+                if !purchases.allows(.resistLog) {
+                    Image(systemName: "lock.fill")
+                }
+            }
+            .font(.headline)
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 16)
+            .foregroundStyle(AppTheme.ready)
+            .background(
+                RoundedRectangle(cornerRadius: 16)
+                    .fill(AppTheme.ready.opacity(0.15))
+            )
+        }
+        .disabled(hasResisted)
+    }
+
+    private var resistSummary: some View {
+        VStack(spacing: 8) {
+            LabeledContent("참은 횟수", value: item.resists.count.formatted())
+            if item.resists.totalCost > 0 {
+                LabeledContent("참아서 아낀 돈", value: Money.text(item.resists.totalCost))
+            }
+        }
+        .font(.body)
+        .monospacedDigit()
+        .padding(.horizontal, 4)
     }
 
     // MARK: - Use Button

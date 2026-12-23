@@ -72,16 +72,21 @@ final class CooldownManager {
 
         var savings = 0
         for item in items {
-            guard let cost = item.estimatedCost, item.cooldownDuration > 0 else { continue }
+            // 직접 남긴 "참았어요" 가 어림값보다 크면 그 기록을 쓴다 (겹쳐 세지 않는다)
+            let resisted = item.resists.filter { $0.date >= startOfMonth }.totalCost
+            guard let cost = item.estimatedCost, item.cooldownDuration > 0 else {
+                savings = savings.saturatingPlus(resisted)
+                continue
+            }
 
             // 이번 달에 쿨타임으로 인해 사용 안 한 횟수 추정
             let expectedUsesPerMonth = 30.0 / (item.cooldownDuration / 86400)
-            let actualUses = item.usageHistory.filter {
+            let actualUses = item.uses.filter {
                 $0.date >= startOfMonth
             }.count
 
             let savedUses = max(0, Int(expectedUsesPerMonth) - actualUses - 1)
-            savings = savings.saturatingPlus(savedUses.saturatingTimes(cost))
+            savings = savings.saturatingPlus(max(resisted, savedUses.saturatingTimes(cost)))
         }
 
         return savings
@@ -261,6 +266,13 @@ final class CooldownManager {
         fetchItems()
     }
 
+    /// 참았어요 — 쓰지 않고 넘긴 것을 남긴다.
+    func resistItem(_ item: CooldownItem, cost: Int? = nil) {
+        item.resist(cost: cost)
+        saveContext()
+        LeeoAnalyticsCenter.track(.custom(name: "resisted", parameters: [:]))
+    }
+
     /// 쿨타임 깨기 (쿨타임 중에 사용)
     func breakCooldown(_ item: CooldownItem, note: String? = nil) {
         useItem(item, note: "⚠️ 쿨타임 중 사용: \(note ?? "")")
@@ -399,7 +411,7 @@ extension CooldownManager {
         let calendar = Calendar.current
 
         for item in items {
-            for record in item.usageHistory {
+            for record in item.uses {
                 let day = calendar.startOfDay(for: record.date)
                 activity[day, default: 0] += 1
             }

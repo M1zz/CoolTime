@@ -95,6 +95,17 @@ final class CooldownItem {
         lastUsedDate = Date()
     }
     
+    /// 쓰고 싶었지만 참았다. 쿨타임 · 준수율은 그대로 두고 기록만 남긴다.
+    func resist(cost: Int? = nil) {
+        usageHistory.append(UsageRecord(date: Date(), cost: cost ?? estimatedCost, brokeCooldown: false, resisted: true))
+    }
+
+    /// 실제로 쓴 기록만.
+    var uses: [UsageRecord] { usageHistory.filter { $0.resisted != true } }
+
+    /// 참은 기록만.
+    var resists: [UsageRecord] { usageHistory.filter { $0.resisted == true } }
+
     /// 쿨타임 리셋
     func resetCooldown() {
         lastUsedDate = nil
@@ -121,12 +132,19 @@ extension Int {
 
 // MARK: - 사용 기록
 
+extension [UsageRecord] {
+    /// 적힌 금액의 합.
+    var totalCost: Int { reduce(0) { $0.saturatingPlus($1.cost ?? 0) } }
+}
+
 struct UsageRecord: Codable, Identifiable {
     var id: UUID = UUID()
     var date: Date
     var note: String?
     var cost: Int?
     var brokeCooldown: Bool  // 쿨타임 중에 사용했는지
+    /// 쓰지 않고 참은 기록이면 true. 기록 묶음 안의 칸이라 iCloud 스키마는 그대로고, 옛 기록에는 없어 옵셔널이다.
+    var resisted: Bool?
 }
 
 // MARK: - 시간 포맷팅 Extension

@@ -20,6 +20,9 @@ struct StatsView: View {
                     // 전체 요약
                     overallSummary
                     
+                    // 참은 기록 — 남긴 사람에게만
+                    if !resists.isEmpty { resistCard }
+
                     // 준수율 차트
                     complianceChart
                         .proLocked(insightsLocked, tier: .pro) { showsPaywall = true }
@@ -150,6 +153,44 @@ struct StatsView: View {
         manager.items.reduce(0) { $0 + $1.breakCount }
     }
     
+    // MARK: - 참은 기록
+
+    private var resists: [(item: CooldownItem, record: UsageRecord)] {
+        manager.items.flatMap { item in item.resists.map { (item, $0) } }.sorted { $0.1.date > $1.1.date }
+    }
+
+    private var resistCard: some View {
+        let all = resists
+        let saved = all.map(\.record).totalCost
+        return VStack(alignment: .leading, spacing: 12) {
+            Text("참은 기록", comment: "Paywall comparison row and Stats section: times I held off")
+                .font(.headline)
+                .accessibilityAddTraits(.isHeader)
+            LabeledContent("참은 횟수", value: all.count.formatted())
+            if saved > 0 {
+                LabeledContent("참아서 아낀 돈", value: Money.text(saved))
+            }
+            Divider()
+            ForEach(all.prefix(5), id: \.record.id) { entry in
+                HStack {
+                    Text(verbatim: "\(entry.item.emoji) \(entry.item.name)")
+                        .lineLimit(1)
+                    Spacer()
+                    Text(entry.record.date, format: .dateTime.month().day())
+                        .foregroundStyle(.secondary)
+                }
+                .accessibilityElement(children: .combine)
+            }
+        }
+        .font(.body)
+        .monospacedDigit()
+        .padding()
+        .background(
+            RoundedRectangle(cornerRadius: 16)
+                .fill(Color(.secondarySystemBackground))
+        )
+    }
+
     // MARK: - Compliance Chart
     
     private var complianceChart: some View {
