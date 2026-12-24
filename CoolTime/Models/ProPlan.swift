@@ -91,7 +91,7 @@ struct PlanComparisonRow: Identifiable {
     static var all: [PlanComparisonRow] {
         let unlimited = String(localized: "무제한", comment: "Paywall comparison: no limit on items")
         return [
-            .init(title: String(localized: "쿨타임 아이템", comment: "Paywall comparison row: number of cooldown items"),
+            .init(title: ProFeature.unlimitedItems.title,
                   free: .text(String(localized: "\(ProFeature.freeItemLimit)개", comment: "Paywall comparison: free item limit, e.g. 5")),
                   plus: .text(unlimited), pro: .text(unlimited)),
             .init(title: String(localized: "추천 템플릿", comment: "Paywall comparison row: suggested templates"), free: .yes, plus: .yes, pro: .yes),
@@ -101,11 +101,11 @@ struct PlanComparisonRow: Identifiable {
             .init(title: String(localized: "전체 준수율 · 아낀 금액 · 사용 기록", comment: "Paywall comparison row: overall keep rate, money saved, usage history"),
                   free: .yes, plus: .yes, pro: .yes),
             .init(title: String(localized: "기록 CSV 내보내기", comment: "Paywall comparison row and Stats button: export history as CSV"), free: .yes, plus: .yes, pro: .yes),
-            .init(title: String(localized: "절반 응원 알림", comment: "Paywall comparison row: cheer notification at the halfway point"), free: .no, plus: .yes, pro: .yes),
-            .init(title: String(localized: "아이템별 · 카테고리별 준수율", comment: "Paywall comparison row: keep rate per item and per category"), free: .no, plus: .no, pro: .yes),
+            .init(title: ProFeature.halfwayCheer.title, free: .no, plus: .yes, pro: .yes),
+            .init(title: ProFeature.insights.title, free: .no, plus: .no, pro: .yes),
             .init(title: String(localized: "최근 활동 흐름", comment: "Paywall comparison row: recent activity"), free: .no, plus: .no, pro: .yes),
-            .init(title: String(localized: "참은 기록", comment: "Paywall comparison row and Stats section: times I held off"), free: .no, plus: .no, pro: .yes),
-            .init(title: String(localized: "홈 · 잠금화면 위젯", comment: "Paywall comparison row: Home Screen and Lock Screen widgets"), free: .no, plus: .no, pro: .yes),
+            .init(title: ProFeature.resistLog.title, free: .no, plus: .no, pro: .yes),
+            .init(title: ProFeature.widgets.title, free: .no, plus: .no, pro: .yes),
         ]
     }
 }
@@ -193,3 +193,29 @@ enum ProEntitlement {
         originalAppVersion.compare(lastBuildBeforePaywall, options: .numeric) != .orderedDescending
     }
 }
+
+// MARK: - 기능의 이름과 기호
+
+extension ProFeature {
+    /// 페이월 비교표와 회원 카드 화면이 함께 읽는 이름.
+    var title: String {
+        switch self {
+        case .unlimitedItems: String(localized: "쿨타임 아이템", comment: "Paywall comparison row: number of cooldown items")
+        case .halfwayCheer: String(localized: "절반 응원 알림", comment: "Paywall comparison row: cheer notification at the halfway point")
+        case .insights: String(localized: "아이템별 · 카테고리별 준수율", comment: "Paywall comparison row: keep rate per item and per category")
+        case .widgets: String(localized: "홈 · 잠금화면 위젯", comment: "Paywall comparison row: Home Screen and Lock Screen widgets")
+        case .resistLog: String(localized: "참은 기록", comment: "Paywall comparison row and Stats section: times I held off")
+        }
+    }
+
+    var systemImage: String {
+        switch self {
+        case .unlimitedItems: "infinity"
+        case .halfwayCheer: "bell.badge"
+        case .insights: "chart.bar.xaxis"
+        case .widgets: "rectangle.3.group"
+        case .resistLog: "hand.raised"
+        }
+    }
+}
+

@@ -579,18 +579,23 @@ struct SettingsView: View {
     /// 구독 중이면 구독 관리와 '평생으로 바꾸기' 가 요금제 줄 아래에 늘 선다.
     private var planSection: some View {
         Section {
-            Button {
-                showsPaywall = true
-            } label: {
-                HStack {
-                    Label {
-                        Text("쿨타임 Plus · Pro")
-                    } icon: {
-                        Image(systemName: "sparkles")
+            // 산 사람은 이 자리에서 내 회원 카드로, 무료면 요금제 화면으로 간다
+            if let plan = purchases.tier.plan {
+                LeeoMemberCardRow<CoolTimeSpec>(plan) { PaywallView() }
+            } else {
+                Button {
+                    showsPaywall = true
+                } label: {
+                    HStack {
+                        Label {
+                            Text("쿨타임 Plus · Pro")
+                        } icon: {
+                            Image(systemName: "sparkles")
+                        }
+                        Spacer()
+                        Text(verbatim: purchases.tier.title)
+                            .foregroundStyle(.secondary)
                     }
-                    Spacer()
-                    Text(verbatim: purchases.tier.title)
-                        .foregroundStyle(.secondary)
                 }
             }
             if purchases.subscription != nil {
@@ -599,8 +604,6 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
-            // 내 회원 카드: 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
-            LeeoMemberCardRow<CoolTimeSpec>()
             LeeoTipJarLink<CoolTimeSpec>(tipJar: CoolTimeTip.tipJar)
             if let first = PurchaseManager.shared.store.gifts.first,
                let last = PurchaseManager.shared.store.gifts.last {
