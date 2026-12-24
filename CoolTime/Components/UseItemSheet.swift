@@ -73,7 +73,9 @@ struct UseItemSheet: View {
         .presentationDetents([.medium, .large])
         .presentationDragIndicator(.visible)
         .sheet(isPresented: $showsPaywall) { PaywallView(highlight: .pro) }
+        #if !os(visionOS)   // visionOS 는 26 부터 있고, 기기에 진동도 없다
         .sensoryFeedback(.success, trigger: hasResisted)
+        #endif
     }
 
     // MARK: - Item Header
