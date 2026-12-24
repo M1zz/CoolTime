@@ -3,6 +3,133 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+Pro에서 참은 날과 아낀 금액을 남겨요
+구매한 분은 설정에서 회원 카드를 볼 수 있어요
+
+### App Store (English)
+
+With Pro, log the days you held off and money saved
+Plus and Pro members get a card in Settings
+
+### App Store (en-GB)
+
+With Pro, log the days you held off and money saved
+Plus and Pro members get a card in Settings
+
+### App Store (zh-Hans)
+
+Pro 可记录忍住的日子和省下的钱
+Plus 和 Pro 用户可在设置中查看会员卡
+
+### App Store (zh-Hant)
+
+Pro 可記錄忍住的日子和省下的錢
+Plus 和 Pro 用戶可在設定中查看會員卡
+
+### App Store (Japanese)
+
+Proなら我慢した日と節約した金額を残せます
+PlusとProの方は設定で会員カードを見られます
+
+### App Store (Russian)
+
+В Pro видны дни, когда вы удержались, и экономия
+У владельцев Plus и Pro есть карта в настройках
+
+### App Store (Spanish)
+
+Con Pro, anota los días que aguantaste y lo ahorrado
+Con Plus o Pro tienes tu tarjeta en Ajustes
+
+### App Store (German)
+
+Mit Pro siehst du Verzichtstage und Erspartes
+Mit Plus oder Pro gibt es eine Mitgliedskarte
+
+### App Store (French)
+
+Avec Pro, notez les jours tenus et l’argent gardé
+Avec Plus ou Pro, votre carte est dans Réglages
+
+### App Store (Italian)
+
+Con Pro annoti i giorni di rinuncia e i risparmi
+Con Plus o Pro hai la tua tessera in Impostazioni
+
+### App Store (pt-BR)
+
+No Pro, anote os dias que resistiu e o que poupou
+Quem tem Plus ou Pro vê seu cartão nos Ajustes
+
+### App Store (Thai)
+
+Pro บันทึกวันที่อดใจได้และเงินที่ประหยัด
+ผู้ใช้ Plus และ Pro ดูบัตรสมาชิกได้ในการตั้งค่า
+
+### App Store (Vietnamese)
+
+Pro ghi lại ngày bạn nhịn được và tiền tiết kiệm
+Người dùng Plus và Pro có thẻ hội viên ở Cài đặt
+
+### App Store (Czech)
+
+V Pro vidíte dny, kdy jste odolali, a úspory
+S Plus nebo Pro máte v Nastavení členskou kartu
+
+### App Store (Danish)
+
+Med Pro ser du dage, du holdt dig, og det sparede
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Greek)
+
+Με το Pro βλέπεις τις μέρες που άντεξες και το όφελος
+Με Plus ή Pro έχεις κάρτα μέλους στις Ρυθμίσεις
+
+### App Store (Finnish)
+
+Prossa näet päivät, jolloin maltoit, ja säästöt
+Plus- ja Pro-käyttäjillä on jäsenkortti
+
+### App Store (Indonesian)
+
+Dengan Pro, catat hari kamu menahan diri dan hematnya
+Pengguna Plus dan Pro punya kartu di Pengaturan
+
+### App Store (Norwegian Bokmål)
+
+Med Pro ser du dager du sto imot og det du sparte
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Dutch)
+
+Met Pro zie je dagen dat je volhield en wat je spaarde
+Met Plus of Pro heb je een ledenkaart
+
+### App Store (Polish)
+
+W Pro zapiszesz dni bez zakupu i oszczędności
+Masz Plus lub Pro? Karta czeka w Ustawieniach
+
+### App Store (Swedish)
+
+Med Pro ser du dagar du stod emot och vad du sparat
+Med Plus eller Pro får du ett medlemskort
+
+### App Store (Turkish)
+
+Pro ile dayandığınız günleri ve birikimi görün
+Plus ve Pro kullanıcılarının kartı Ayarlar'da
+
+### App Store (Arabic)
+
+مع Pro سجّل أيام صبرك وما وفّرته
+لمشتركي Plus وPro بطاقة عضوية في الإعدادات
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
