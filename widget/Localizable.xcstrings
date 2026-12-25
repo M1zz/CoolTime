@@ -12,19 +12,19 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dodržování %lld %%"
+            "value" : "Úspěšnost %lld %%"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Overholdelse %lld%%"
+            "value" : "%lld%% overholdt"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld %% Einhaltung"
+            "value" : "%lld %% eingehalten"
           }
         },
         "el" : {
@@ -36,43 +36,43 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld%% compliance"
+            "value" : "%lld%% success rate"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld%% compliance"
+            "value" : "%lld%% success rate"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld%% de cumplimiento"
+            "value" : "%lld%% de éxito"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noudattaminen %lld %%"
+            "value" : "Onnistuminen %lld %%"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Respect : %lld %%"
+            "value" : "Réussite : %lld %%"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kepatuhan %lld%%"
+            "value" : "Disiplin %lld%%"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rispetto %lld%%"
+            "value" : "Successo %lld%%"
           }
         },
         "ja" : {
@@ -90,37 +90,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Etterlevelse %lld%%"
+            "value" : "Suksessrate %lld%%"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Naleving %lld%%"
+            "value" : "%lld%% volgehouden"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przestrzeganie %lld%%"
+            "value" : "Skuteczność: %lld%%"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cumprimento de %lld%%"
+            "value" : "%lld%% de sucesso"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Соблюдение: %lld%%"
+            "value" : "Успех: %lld%%"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Följsamhet %lld%%"
+            "value" : "%lld%% hållna"
           }
         },
         "th" : {
@@ -132,13 +132,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uyum %%%lld"
+            "value" : "Başarı %%%lld"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tuân thủ %lld%%"
+            "value" : "Chờ đủ %lld%%"
           }
         },
         "zh-Hans" : {
@@ -1572,7 +1572,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "+%lld dalších"
+            "value" : "Další: +%lld"
           }
         },
         "da" : {
@@ -1632,7 +1632,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "+%lld altri"
+            "value" : "Altri: +%lld"
           }
         },
         "ja" : {
@@ -1720,13 +1720,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✅ جاهز: %lld"
+            "value" : "✅ متاح: %lld"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✅ K dispozici: %lld"
+            "value" : "✅ Připraveno: %lld"
           }
         },
         "da" : {
@@ -1738,13 +1738,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✅ %lld verfügbar"
+            "value" : "✅ %lld bereit"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✅ %lld διαθέσιμα"
+            "value" : "✅ Διαθέσιμα: %lld"
           }
         },
         "en" : {
@@ -1762,7 +1762,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✅ %lld disponibles"
+            "value" : "✅ Disponibles: %lld"
           }
         },
         "fi" : {
@@ -1774,7 +1774,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✅ %lld disponibles"
+            "value" : "✅ Disponibles : %lld"
           }
         },
         "id" : {
@@ -1786,7 +1786,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✅ %lld disponibili"
+            "value" : "✅ Ora si può: %lld"
           }
         },
         "ja" : {
@@ -1804,13 +1804,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✅ %lld klare"
+            "value" : "✅ Klar: %lld"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✅ %lld beschikbaar"
+            "value" : "✅ Mag nu: %lld"
           }
         },
         "pl" : {
@@ -1822,7 +1822,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✅ %lld disponíveis"
+            "value" : "✅ Disponíveis: %lld"
           }
         },
         "ru" : {
@@ -1970,7 +1970,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Już wkrótce!"
+            "value" : "Już za chwilę!"
           }
         },
         "pt-BR" : {
@@ -2000,7 +2000,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Çok yakında!"
+            "value" : "Birazdan!"
           }
         },
         "vi" : {
@@ -2034,7 +2034,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Konec další čekací doby"
+            "value" : "Kdy skončí nejbližší čekací doba"
           }
         },
         "da" : {
@@ -2046,7 +2046,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nächstes Ende einer Abklingzeit"
+            "value" : "Wann die nächste Abklingzeit endet"
           }
         },
         "el" : {
@@ -2070,7 +2070,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fin de la próxima espera"
+            "value" : "Cuándo termina la próxima espera"
           }
         },
         "fi" : {
@@ -2088,13 +2088,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waktu jeda berikutnya berakhir"
+            "value" : "Waktu berakhir cooldown berikutnya"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prossima fine ricarica"
+            "value" : "Quando finisce la prossima ricarica"
           }
         },
         "ja" : {
@@ -2118,13 +2118,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Volgende wachttijd eindigt"
+            "value" : "Wanneer de volgende wachttijd afloopt"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Koniec następnego czasu oczekiwania"
+            "value" : "Najbliższy koniec czasu oczekiwania"
           }
         },
         "pt-BR" : {
@@ -2148,7 +2148,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คูลดาวน์ถัดไปจะจบเมื่อ"
+            "value" : "เวลาที่คูลดาวน์ถัดไปจะจบ"
           }
         },
         "tr" : {
@@ -2160,7 +2160,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thời gian chờ kế tiếp kết thúc"
+            "value" : "Thời điểm lần chờ kế tiếp kết thúc"
           }
         },
         "zh-Hans" : {
@@ -2236,7 +2236,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En attente"
+            "value" : "En recharge"
           }
         },
         "id" : {
@@ -2254,7 +2254,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "待機中"
+            "value" : "待ち時間中"
           }
         },
         "ko" : {
@@ -2272,7 +2272,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In afwachting"
+            "value" : "In de wacht"
           }
         },
         "pl" : {
@@ -2284,7 +2284,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aguardando"
+            "value" : "Em recarga"
           }
         },
         "ru" : {
@@ -2308,13 +2308,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bekliyor"
+            "value" : "Beklemede"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đang đợi"
+            "value" : "Đang chờ"
           }
         },
         "zh-Hans" : {
@@ -2336,13 +2336,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "كلها جاهزة"
+            "value" : "كلها متاحة"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vše je k dispozici"
+            "value" : "Vše připraveno"
           }
         },
         "da" : {
@@ -2354,7 +2354,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles verfügbar"
+            "value" : "Alles bereit"
           }
         },
         "el" : {
@@ -2402,7 +2402,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tutto disponibile"
+            "value" : "Ora si può tutto"
           }
         },
         "ja" : {
@@ -2426,7 +2426,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles beschikbaar"
+            "value" : "Alles mag weer"
           }
         },
         "pl" : {
@@ -2462,7 +2462,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her şey kullanılabilir"
+            "value" : "Hepsi kullanılabilir"
           }
         },
         "vi" : {
@@ -2490,13 +2490,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "كلها جاهزة!"
+            "value" : "كلها متاحة!"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vše je k dispozici!"
+            "value" : "Vše připraveno!"
           }
         },
         "da" : {
@@ -2508,7 +2508,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles verfügbar!"
+            "value" : "Alles bereit!"
           }
         },
         "el" : {
@@ -2556,7 +2556,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tutto disponibile!"
+            "value" : "Ora si può tutto!"
           }
         },
         "ja" : {
@@ -2580,7 +2580,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles beschikbaar!"
+            "value" : "Alles mag weer!"
           }
         },
         "pl" : {
@@ -2616,7 +2616,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her şey kullanılabilir!"
+            "value" : "Hepsi kullanılabilir!"
           }
         },
         "vi" : {
@@ -2644,13 +2644,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "جاهز"
+            "value" : "متاح"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "K dispozici"
+            "value" : "Připraveno"
           }
         },
         "da" : {
@@ -2662,7 +2662,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verfügbar"
+            "value" : "Bereit"
           }
         },
         "el" : {
@@ -2710,7 +2710,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Disponibile"
+            "value" : "Ora si può"
           }
         },
         "ja" : {
@@ -2734,7 +2734,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beschikbaar"
+            "value" : "Mag nu"
           }
         },
         "pl" : {
@@ -3054,7 +3054,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ economizados neste mês"
+            "value" : "Economia de %@ neste mês"
           }
         },
         "ru" : {
@@ -3320,7 +3320,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalam waktu jeda"
+            "value" : "Sedang cooldown"
           }
         },
         "it" : {
@@ -3374,7 +3374,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I väntetid"
+            "value" : "Väntetid pågår"
           }
         },
         "th" : {
@@ -3474,7 +3474,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waktu jeda dalam sekali lihat"
+            "value" : "Cek semua cooldown dalam sekali lihat"
           }
         },
         "it" : {
@@ -3516,7 +3516,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suas recargas num relance"
+            "value" : "Veja suas recargas de uma só vez"
           }
         },
         "ru" : {
@@ -3528,7 +3528,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dina väntetider i en blick"
+            "value" : "Se dina väntetider med en enda blick"
           }
         },
         "th" : {
@@ -3676,7 +3676,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Käytettävissä Prolla"
+            "value" : "Avautuu Pro-paketilla"
           }
         },
         "id" : {

@@ -232,7 +232,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使ったと記録"
+            "value" : "使用を記録"
           }
         },
         "ko" : {
@@ -314,13 +314,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "جاهز للاستخدام الآن"
+            "value" : "متاح الآن"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Teď můžete"
+            "value" : "Teď už můžeš"
           }
         },
         "da" : {
@@ -338,7 +338,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Επιτρέπεται τώρα"
+            "value" : "Διαθέσιμο τώρα"
           }
         },
         "en" : {
@@ -368,7 +368,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "C’est permis"
+            "value" : "Disponible"
           }
         },
         "id" : {
@@ -386,7 +386,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今なら使えます"
+            "value" : "もう使えます"
           }
         },
         "ko" : {
@@ -428,7 +428,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klart nu"
+            "value" : "Redo nu"
           }
         },
         "th" : {
@@ -440,7 +440,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Şimdi olur"
+            "value" : "Şimdi kullanılabilir"
           }
         },
         "vi" : {
@@ -474,19 +474,19 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zde se objeví odpočty nastavené v iPhonu"
+            "value" : "Tady se objeví čekací doby nastavené na iPhonu"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nedkølinger fra din iPhone vises her"
+            "value" : "Ventetider, du sætter på din iPhone, vises her"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hier erscheinen die Cooldowns von deinem iPhone"
+            "value" : "Hier erscheinen die Abklingzeiten von deinem iPhone"
           }
         },
         "el" : {
@@ -510,7 +510,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aquí aparecen los enfriamientos que pongas en el iPhone"
+            "value" : "Aquí aparecen las esperas que añadas en el iPhone"
           }
         },
         "fi" : {
@@ -522,19 +522,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les délais créés sur l’iPhone s’affichent ici"
+            "value" : "Les temps de recharge créés sur l’iPhone s’affichent ici"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeda yang kamu atur di iPhone muncul di sini"
+            "value" : "Cooldown yang kamu pasang di iPhone muncul di sini"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Qui compaiono le pause impostate su iPhone"
+            "value" : "Qui compaiono le ricariche impostate su iPhone"
           }
         },
         "ja" : {
@@ -552,49 +552,49 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nedkjølinger fra iPhonen vises her"
+            "value" : "Ventetider du legger til på iPhone, vises her"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cooldowns van je iPhone verschijnen hier"
+            "value" : "Wachttijden die je op je iPhone instelt, verschijnen hier"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tu pojawią się odliczania ustawione na iPhonie"
+            "value" : "Tu pojawią się czasy oczekiwania ustawione na iPhonie"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Os intervalos criados no iPhone aparecem aqui"
+            "value" : "As recargas criadas no iPhone aparecem aqui"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Здесь появятся таймеры, заданные на iPhone"
+            "value" : "Здесь появятся перезарядки, заданные на iPhone"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nedkylningar från iPhonen visas här"
+            "value" : "Väntetider du lägger till på iPhone visas här"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คูลไทม์ที่ตั้งบน iPhone จะแสดงที่นี่"
+            "value" : "คูลดาวน์ที่ตั้งบน iPhone จะแสดงที่นี่"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iPhone'da kurduğun beklemeler burada görünür"
+            "value" : "iPhone'da eklediğin bekleme süreleri burada görünür"
           }
         },
         "vi" : {
@@ -628,13 +628,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ještě to neuběhlo. Přesto zapsat?"
+            "value" : "Čekací doba ještě běží. Přesto zapsat?"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ikke ovre endnu. Registrér alligevel?"
+            "value" : "Ventetiden er ikke slut. Registrér alligevel?"
           }
         },
         "de" : {
@@ -652,13 +652,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Still cooling down. Log it anyway?"
+            "value" : "Still on cooldown. Log it anyway?"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Still cooling down. Log it anyway?"
+            "value" : "Still on cooldown. Log it anyway?"
           }
         },
         "es" : {
@@ -670,25 +670,25 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aika ei ole vielä kulunut. Kirjataanko silti?"
+            "value" : "Odotusaika on vielä kesken. Kirjataanko silti?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce n’est pas encore fini. Noter quand même ?"
+            "value" : "Encore en recharge. Noter quand même ?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Belum selesai. Tetap catat?"
+            "value" : "Masih cooldown. Tetap catat?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Non è ancora finita. Registrare comunque?"
+            "value" : "La ricarica non è ancora finita. Registrare comunque?"
           }
         },
         "ja" : {
@@ -712,49 +712,49 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nog niet voorbij. Toch vastleggen?"
+            "value" : "De wachttijd loopt nog. Toch vastleggen?"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeszcze nie minęło. Zapisać mimo to?"
+            "value" : "Czas oczekiwania jeszcze trwa. Zapisać mimo to?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ainda não acabou. Registrar mesmo assim?"
+            "value" : "Ainda está em recarga. Registrar mesmo assim?"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Время ещё не вышло. Всё равно отметить?"
+            "value" : "Перезарядка ещё идёт. Всё равно отметить?"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Inte över än. Logga ändå?"
+            "value" : "Väntetiden är inte slut än. Logga ändå?"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ยังไม่ครบเวลา จะบันทึกเลยไหม"
+            "value" : "ยังอยู่ในคูลดาวน์ ยังต้องการบันทึกไหม"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Henüz bitmedi. Yine de kaydedilsin mi?"
+            "value" : "Hâlâ bekleme süresinde. Yine de kaydedilsin mi?"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chưa hết thời gian chờ. Vẫn ghi lại?"
+            "value" : "Chưa hết thời gian chờ. Vẫn ghi lại chứ?"
           }
         },
         "zh-Hans" : {
@@ -930,73 +930,73 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "سأنتظر"
+            "value" : "سأقاوم الرغبة"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Počkám"
+            "value" : "Odolám"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeg venter"
+            "value" : "Jeg holder igen"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ich warte"
+            "value" : "Ich halte durch"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Θα περιμένω"
+            "value" : "Θα αντισταθώ"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I’ll Wait"
+            "value" : "I’ll Hold Off"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I’ll Wait"
+            "value" : "I’ll Hold Off"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esperaré"
+            "value" : "Me aguanto"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odotan"
+            "value" : "Vastustan kiusausta"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "J’attends"
+            "value" : "Je résiste"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aku tunggu"
+            "value" : "Aku tahan dulu"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aspetto"
+            "value" : "Resisto"
           }
         },
         "ja" : {
@@ -1014,55 +1014,55 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeg venter"
+            "value" : "Jeg står imot"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ik wacht"
+            "value" : "Ik wacht nog even"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Poczekam"
+            "value" : "Oprę się"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vou esperar"
+            "value" : "Vou resistir"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Потерплю"
+            "value" : "Удержусь"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jag väntar"
+            "value" : "Jag står emot"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "รอก่อน"
+            "value" : "อดใจไว้ก่อน"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bekleyeceğim"
+            "value" : "Kendimi tutacağım"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mình chờ"
+            "value" : "Mình sẽ nhịn"
           }
         },
         "zh-Hans" : {
@@ -1090,7 +1090,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zbývá"
+            "value" : "Zbývající čas"
           }
         },
         "da" : {
@@ -1144,7 +1144,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sisa waktu"
+            "value" : "Sisa cooldown"
           }
         },
         "it" : {
@@ -1204,7 +1204,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เวลาที่เหลือ"
+            "value" : "คูลดาวน์ที่เหลือ"
           }
         },
         "tr" : {
@@ -1238,13 +1238,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "كلها جاهزة للاستخدام"
+            "value" : "كلها متاحة الآن"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vše je volné"
+            "value" : "Vše připraveno"
           }
         },
         "da" : {
@@ -1256,13 +1256,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles erlaubt"
+            "value" : "Alles bereit"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Όλα επιτρέπονται"
+            "value" : "Όλα διαθέσιμα"
           }
         },
         "en" : {
@@ -1280,19 +1280,19 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ya puedes con todo"
+            "value" : "Ya puedes usarlo todo"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaikki on vapaana"
+            "value" : "Kaikki käytettävissä"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tout est permis"
+            "value" : "Tout est disponible"
           }
         },
         "id" : {
@@ -1304,7 +1304,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tutto disponibile"
+            "value" : "Ora si può tutto"
           }
         },
         "ja" : {
@@ -1334,7 +1334,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wszystko dozwolone"
+            "value" : "Wszystko dostępne"
           }
         },
         "pt-BR" : {
@@ -1352,7 +1352,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Allt är klart"
+            "value" : "Allt redo"
           }
         },
         "th" : {
@@ -1364,7 +1364,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hepsi serbest"
+            "value" : "Hepsi kullanılabilir"
           }
         },
         "vi" : {
@@ -1392,13 +1392,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "افتحها مع Pro على iPhone"
+            "value" : "يمكن فتحها بخطة Pro من تطبيق iPhone"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odemkněte s Pro v iPhonu"
+            "value" : "Odemkneš na iPhonu s tarifem Pro"
           }
         },
         "da" : {
@@ -1416,7 +1416,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ξεκλείδωμα με Pro στο iPhone"
+            "value" : "Ξεκλείδωμα από το iPhone, με το Pro"
           }
         },
         "en" : {
@@ -1440,7 +1440,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avaa Prolla iPhonessa"
+            "value" : "Avaa iPhonessa Pro-paketilla"
           }
         },
         "fr" : {
@@ -1458,13 +1458,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sblocca con Pro su iPhone"
+            "value" : "Sblocca Pro dall’app su iPhone"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iPhoneのProで使えます"
+            "value" : "iPhoneでProにすると使えます"
           }
         },
         "ko" : {
@@ -1476,7 +1476,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lås opp med Pro på iPhone"
+            "value" : "Lås opp Pro i iPhone-appen"
           }
         },
         "nl" : {
@@ -1488,7 +1488,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odblokuj z Pro na iPhonie"
+            "value" : "Odblokujesz na iPhonie, kupując Pro"
           }
         },
         "pt-BR" : {
@@ -1500,7 +1500,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Откройте с Pro на iPhone"
+            "value" : "Доступно в Pro. Оформите на iPhone"
           }
         },
         "sv" : {
@@ -1552,19 +1552,19 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukazuje, kolik zbývá u odpočtu, který skončí nejdřív."
+            "value" : "Ukazuje zbývající čas čekací doby, která skončí nejdřív."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viser tiden tilbage for den nedkøling, der slutter først."
+            "value" : "Viser tiden tilbage for den ventetid, der slutter først."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zeigt die Restzeit des Cooldowns, der zuerst endet."
+            "value" : "Zeigt die Restzeit der Abklingzeit, die zuerst endet."
           }
         },
         "el" : {
@@ -1588,31 +1588,31 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Muestra el tiempo que le queda al enfriamiento que termina antes."
+            "value" : "Muestra cuánto falta para que termine la primera espera."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Näyttää ensimmäisenä päättyvän odotuksen jäljellä olevan ajan."
+            "value" : "Näyttää, paljonko ensimmäisenä päättyvää odotusaikaa on jäljellä."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Affiche le temps restant du délai qui se termine en premier."
+            "value" : "Affiche le temps restant de la recharge qui se termine en premier."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Menampilkan sisa waktu jeda yang paling cepat selesai."
+            "value" : "Menampilkan sisa waktu cooldown yang paling cepat selesai."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mostra il tempo rimasto della pausa che finisce per prima."
+            "value" : "Mostra il tempo rimasto della ricarica che finisce per prima."
           }
         },
         "ja" : {
@@ -1630,49 +1630,49 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viser tiden som er igjen av nedkjølingen som slutter først."
+            "value" : "Viser hvor lenge det er igjen av ventetiden som slutter først."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toont de resterende tijd van de cooldown die het eerst afloopt."
+            "value" : "Toont de resterende tijd van de wachttijd die het eerst afloopt."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pokazuje, ile zostało do końca najbliższego odliczania."
+            "value" : "Pokazuje, ile zostało do końca czasu oczekiwania, który minie najwcześniej."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mostra o tempo restante do intervalo que termina primeiro."
+            "value" : "Mostra o tempo restante da recarga que termina primeiro."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Показывает, сколько осталось до ближайшего конца ожидания."
+            "value" : "Показывает, сколько осталось до ближайшего окончания перезарядки."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Visar tiden kvar för nedkylningen som tar slut först."
+            "value" : "Visar hur lång tid som är kvar tills nästa väntetid tar slut."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แสดงเวลาที่เหลือของคูลไทม์ที่จะหมดก่อน"
+            "value" : "แสดงเวลาที่เหลือของคูลดาวน์ที่จะจบเร็วที่สุด"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "İlk bitecek beklemenin kalan süresini gösterir."
+            "value" : "İlk bitecek bekleme süresinden kalan zamanı gösterir."
           }
         },
         "vi" : {
@@ -1724,7 +1724,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Παράδοση φαγητού"
+            "value" : "Delivery φαγητού"
           }
         },
         "en" : {
@@ -1748,7 +1748,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ruokalähetti"
+            "value" : "Ruoan kotiinkuljetus"
           }
         },
         "fr" : {
@@ -1790,13 +1790,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bezorgmaaltijd"
+            "value" : "Maaltijdbezorging"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jedzenie na wynos"
+            "value" : "Jedzenie z dostawą"
           }
         },
         "pt-BR" : {
@@ -1814,13 +1814,13 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hämtmat"
+            "value" : "Matleverans"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สั่งอาหาร"
+            "value" : "อาหารเดลิเวอรี่"
           }
         },
         "tr" : {
@@ -1968,7 +1968,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Näthandel"
+            "value" : "Nätshopping"
           }
         },
         "th" : {
@@ -2014,7 +2014,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Káva s sebou"
+            "value" : "Nápoje z kavárny"
           }
         },
         "da" : {
@@ -2062,7 +2062,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Boissons au café"
+            "value" : "Cafés et boissons"
           }
         },
         "id" : {
@@ -2110,7 +2110,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Café na cafeteria"
+            "value" : "Bebidas de cafeteria"
           }
         },
         "ru" : {
@@ -2122,7 +2122,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kafébesök"
+            "value" : "Kafédryck"
           }
         },
         "th" : {
@@ -2152,7 +2152,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "咖啡店飲品"
+            "value" : "咖啡廳飲料"
           }
         }
       }
