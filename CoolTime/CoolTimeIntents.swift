@@ -230,6 +230,7 @@ struct CoolTimeShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: CheckCooldownIntent(),
             phrases: [
+                "Is my cooldown over in \(.applicationName)",
                 "Can I use \(\.$item) in \(.applicationName)",
                 "Check \(.applicationName)"
             ],
@@ -239,6 +240,7 @@ struct CoolTimeShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: UseItemIntent(),
             phrases: [
+                "I just used something in \(.applicationName)",
                 "I used \(\.$item) in \(.applicationName)",
                 "Log a use in \(.applicationName)"
             ],
@@ -248,6 +250,7 @@ struct CoolTimeShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: AddCooldownIntent(),
             phrases: [
+                "Start a new cooldown in \(.applicationName)",
                 "Add a cooldown in \(.applicationName)",
                 "New \(.applicationName) item"
             ],
@@ -257,6 +260,7 @@ struct CoolTimeShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: ReadyItemsIntent(),
             phrases: [
+                "What’s off cooldown in \(.applicationName)",
                 "What can I use in \(.applicationName)",
                 "What’s ready in \(.applicationName)"
             ],
