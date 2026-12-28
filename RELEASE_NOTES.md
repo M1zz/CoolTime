@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+참았어요 기록을 누구나 남길 수 있어요
+참은 횟수와 아낀 돈을 바로 확인해요
+아이템이 다 찼을 때 방법을 알려 드려요
+
+### App Store (English)
+
+Everyone can now log when they held off
+See times resisted and money saved
+Clear options when your list is full
+
+### App Store (en-GB)
+
+Everyone can now log when they held off
+See times resisted and money saved
+Clear options when your list is full
+
+### App Store (zh-Hans)
+
+所有人都可以记录“忍住了”
+马上看到忍住的次数和省下的钱
+项目已满时会告诉你怎么办
+
+### App Store (zh-Hant)
+
+所有人都可以記錄「忍住了」
+馬上看到忍住的次數和省下的錢
+項目已滿時會告訴你怎麼辦
+
+### App Store (Japanese)
+
+「がまんした」を誰でも記録できます
+がまんした回数と節約額がすぐわかります
+項目がいっぱいのときの方法をご案内します
+
+### App Store (Russian)
+
+Отмечать «удержался» теперь могут все
+Сразу видно число раз и экономию
+Подсказка, когда список заполнен
+
+### App Store (Spanish)
+
+Ya todos pueden anotar cuando resisten
+Ve al momento las veces y lo ahorrado
+Opciones claras si tu lista está llena
+
+### App Store (German)
+
+„Widerstanden“ kann jetzt jeder notieren
+Sofort sehen: wie oft, wie viel gespart
+Klare Optionen, wenn die Liste voll ist
+
+### App Store (French)
+
+Chacun peut noter une envie évitée
+Voyez aussitôt le total et les économies
+Des options quand la liste est pleine
+
+### App Store (Italian)
+
+Tutti possono segnare quando resistono
+Vedi subito le volte e quanto risparmi
+Opzioni chiare quando la lista è piena
+
+### App Store (pt-BR)
+
+Agora todos podem anotar quando resistem
+Veja na hora as vezes e o valor poupado
+Opções claras quando a lista está cheia
+
+### App Store (Thai)
+
+ทุกคนบันทึก "อดใจได้" ได้แล้ว
+เห็นจำนวนครั้งและเงินที่ประหยัดได้ทันที
+มีทางเลือกชัดเจนเมื่อรายการเต็ม
+
+### App Store (Vietnamese)
+
+Ai cũng có thể ghi lại lúc đã kiềm chế
+Xem ngay số lần và số tiền tiết kiệm
+Gợi ý rõ ràng khi danh sách đã đầy
+
+### App Store (Czech)
+
+„Odolal jsem“ si teď může zapsat každý
+Hned vidíte počet i ušetřené peníze
+Jasné možnosti, když je seznam plný
+
+### App Store (Danish)
+
+Alle kan nu notere, når de står imod
+Se straks antal gange og sparede penge
+Klare muligheder, når listen er fuld
+
+### App Store (Greek)
+
+Όλοι μπορούν να σημειώνουν «Αντιστάθηκα»
+Δες αμέσως πόσες φορές και πόσα γλίτωσες
+Σαφείς επιλογές όταν η λίστα γεμίσει
+
+### App Store (Finnish)
+
+Kaikki voivat nyt kirjata vastustamisen
+Näet heti kerrat ja säästetyn summan
+Selkeät vaihtoehdot, kun lista on täynnä
+
+### App Store (Indonesian)
+
+Kini semua bisa mencatat saat menahan
+Langsung lihat jumlah dan uang hematnya
+Pilihan jelas saat daftar sudah penuh
+
+### App Store (Norwegian Bokmål)
+
+Alle kan nå notere når de står imot
+Se straks antall ganger og sparte penger
+Tydelige valg når listen er full
+
+### App Store (Dutch)
+
+Iedereen kan nu noteren wat is weerstaan
+Zie direct hoe vaak en hoeveel bespaard
+Duidelijke opties als je lijst vol is
+
+### App Store (Polish)
+
+Każdy może teraz zapisać, że się oparł
+Od razu widać liczbę i oszczędności
+Jasne opcje, gdy lista jest pełna
+
+### App Store (Swedish)
+
+Alla kan nu notera när de står emot
+Se direkt antal och sparade pengar
+Tydliga val när listan är full
+
+### App Store (Turkish)
+
+Artık herkes direndiğini kaydedebilir
+Kaç kez ve ne kadar, hemen görün
+Liste dolduğunda net seçenekler
+
+### App Store (Arabic)
+
+صار بإمكان الجميع تسجيل لحظات الصبر
+شاهد فورًا عدد المرات وما وفّرته
+خيارات واضحة عند امتلاء القائمة
+
 ## 2026.52.2
 
 ### 앱스토어 (한국어)

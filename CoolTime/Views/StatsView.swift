@@ -44,7 +44,7 @@ struct StatsView: View {
             .navigationTitle("통계")
             .navigationBarTitleDisplayMode(.inline)
             .sheet(isPresented: $showsPaywall) {
-                PaywallView(highlight: .pro)
+                PaywallView(highlight: .pro, reason: "insights")
             }
             .toolbar {
                 // 기록 내보내기는 무료다.
