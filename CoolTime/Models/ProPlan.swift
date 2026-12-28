@@ -5,9 +5,9 @@
 //  쿨타임의 세 칸 — 무료 · Plus · Pro. **무엇이 어느 칸에서 열리는지는 여기 한 곳에만 적는다.**
 //  페이월 · 비교표 · 잠긴 자리 · 위젯이 모두 이 목록을 읽는다.
 //
-//   · 무료: 쿨타임 아이템 5개, 추천 템플릿, 깨기 전 경고 · 메모 · 비용, 끝 알림, 전체 준수율 · 아낀 금액 · 사용 기록, CSV 내보내기
+//   · 무료: 쿨타임 아이템 5개, 추천 템플릿, 깨기 전 경고 · 메모 · 비용, 끝 알림, 전체 준수율 · 아낀 금액 · 사용 기록, 참은 기록, CSV 내보내기
 //   · Plus: 아이템 무제한, 절반 응원 알림
-//   · Pro:  Plus 전부 + 홈 · 잠금화면 위젯, 아이템별 · 카테고리별 준수율, 최근 활동 흐름, 참은 기록
+//   · Pro:  Plus 전부 + 홈 · 잠금화면 위젯, 아이템별 · 카테고리별 준수율, 최근 활동 흐름
 //
 //  ⚠️ 잠그지 않는 것: 이미 만든 아이템 보기 · 쓰기 · 지우기, 기록 내보내기, 깨기 전 경고. 무료 한도를 넘겨
 //     가진 아이템(예전 버전 · Siri 로 만든 것)도 그대로 쓴다. 막는 것은 **새로 거는 일** 하나다.
@@ -59,7 +59,7 @@ enum ProFeature: String, CaseIterable, Identifiable {
     case insights
     /// 홈 · 잠금화면 위젯.
     case widgets
-    /// "참았어요" 로 참은 날과 금액 남기기. 남긴 기록을 보는 것은 잠그지 않는다.
+    /// "참았어요" 로 참은 날과 금액 남기기. 앱의 목적 그 자체라 누구나 남긴다.
     case resistLog
 
     var id: String { rawValue }
@@ -71,7 +71,8 @@ enum ProFeature: String, CaseIterable, Identifiable {
     var tier: ProTier {
         switch self {
         case .unlimitedItems, .halfwayCheer: .plus
-        case .insights, .widgets, .resistLog: .pro
+        case .resistLog: .free
+        case .insights, .widgets: .pro
         }
     }
 }
@@ -97,6 +98,7 @@ struct PlanComparisonRow: Identifiable {
             .init(title: String(localized: "추천 템플릿", comment: "Paywall comparison row: suggested templates"), free: .yes, plus: .yes, pro: .yes),
             .init(title: String(localized: "깨기 전 경고 · 메모 · 비용 기록", comment: "Paywall comparison row: warning before breaking a cooldown, notes, actual cost"),
                   free: .yes, plus: .yes, pro: .yes),
+            .init(title: ProFeature.resistLog.title, free: .yes, plus: .yes, pro: .yes),
             .init(title: String(localized: "끝 알림", comment: "Paywall comparison row: notification when a cooldown ends"), free: .yes, plus: .yes, pro: .yes),
             .init(title: String(localized: "전체 준수율 · 아낀 금액 · 사용 기록", comment: "Paywall comparison row: overall keep rate, money saved, usage history"),
                   free: .yes, plus: .yes, pro: .yes),
@@ -104,8 +106,7 @@ struct PlanComparisonRow: Identifiable {
             .init(title: ProFeature.halfwayCheer.title, free: .no, plus: .yes, pro: .yes),
             .init(title: ProFeature.insights.title, free: .no, plus: .no, pro: .yes),
             .init(title: String(localized: "최근 활동 흐름", comment: "Paywall comparison row: recent activity"), free: .no, plus: .no, pro: .yes),
-            .init(title: ProFeature.resistLog.title, free: .no, plus: .no, pro: .yes),
-            .init(title: ProFeature.widgets.title, free: .no, plus: .no, pro: .yes),
+                        .init(title: ProFeature.widgets.title, free: .no, plus: .no, pro: .yes),
         ]
     }
 }

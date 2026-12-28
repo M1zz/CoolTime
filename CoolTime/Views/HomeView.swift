@@ -140,9 +140,9 @@ struct HomeView: View {
             }
             // 할인 기간이면 앱을 연 뒤 한 번 할인 배너를 띄운다. 단추는 요금제를 연다 (LeeoKit).
             .leeoSaleBanner { showsSalePaywall = true }
-            .sheet(isPresented: $showsSalePaywall) { PaywallView() }
+            .sheet(isPresented: $showsSalePaywall) { PaywallView(reason: "sale") }
             .sheet(isPresented: $showsProPaywall) {
-                PaywallView(highlight: .pro)
+                PaywallView(highlight: .pro, reason: "widget")
             }
             .sheet(isPresented: $showsGraduation) {
                 LeeoGraduationOfferView(graduate: purchases.product(ProEntitlement.graduateID)) {

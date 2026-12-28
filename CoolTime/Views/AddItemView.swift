@@ -186,7 +186,7 @@ struct AddItemView: View {
                 if addAfterPaywall, manager.canAddItem { addItem() }
                 addAfterPaywall = false
             }) { tier in
-                PaywallView(highlight: tier)
+                PaywallView(highlight: tier, reason: addAfterPaywall ? "item_limit" : "halfway_cheer")
             }
             .navigationTitle("새 쿨타임")
             .navigationBarTitleDisplayMode(.inline)

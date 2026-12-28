@@ -40,6 +40,7 @@ struct UseItemSheet: View {
                         // 참는 쪽이 먼저 — 시트를 올리지 않아도 보이는 자리
                         resistButton
                         if !item.resists.isEmpty { resistSummary }
+                        resistOffer
                     }
 
                     // 메모 입력
@@ -55,6 +56,7 @@ struct UseItemSheet: View {
                     if !isOnCooldown {
                         resistButton
                         if !item.resists.isEmpty { resistSummary }
+                        resistOffer
                     }
                 }
                 .padding()
@@ -72,7 +74,7 @@ struct UseItemSheet: View {
         }
         .presentationDetents([.medium, .large])
         .presentationDragIndicator(.visible)
-        .sheet(isPresented: $showsPaywall) { PaywallView(highlight: .pro) }
+        .sheet(isPresented: $showsPaywall) { PaywallView(highlight: .pro, reason: "after_resist") }
         #if !os(visionOS)   // visionOS 는 26 부터 있고, 기기에 진동도 없다
         .sensoryFeedback(.success, trigger: hasResisted)
         #endif
@@ -213,16 +215,12 @@ struct UseItemSheet: View {
     /// 누르면 시트를 닫지 않고 아래 합계가 오르는 것을 보여 준다. 한 번 열어 한 번만 남긴다.
     private var resistButton: some View {
         Button {
-            guard purchases.allows(.resistLog) else { return showsPaywall = true }
             onResist(Int(actualCost))
             withAnimation { hasResisted = true }
         } label: {
             HStack {
                 Image(systemName: hasResisted ? "checkmark" : "hand.raised.fill")
                 Text("참았어요", comment: "Button and CSV column: I wanted it but held off")
-                if !purchases.allows(.resistLog) {
-                    Image(systemName: "lock.fill")
-                }
             }
             .font(.headline)
             .frame(maxWidth: .infinity)
@@ -246,6 +244,23 @@ struct UseItemSheet: View {
         .font(.body)
         .monospacedDigit()
         .padding(.horizontal, 4)
+    }
+
+    /// 막 참은 사람에게만, 그 자리에서 한 번. 참은 것을 아이템별로 돌아보는 길이 Pro 에 있다.
+    @ViewBuilder
+    private var resistOffer: some View {
+        if hasResisted, !purchases.allows(.insights) {
+            Button { showsPaywall = true } label: {
+                Label {
+                    Text("어떤 것을 잘 참는지 아이템별로 보기", comment: "Use sheet, right after logging 'I held off': opens the Pro paywall (per-item stats)")
+                } icon: {
+                    Image(systemName: "chart.bar.xaxis")
+                }
+                .font(.body)
+                .frame(maxWidth: .infinity)
+            }
+            .tint(AppTheme.ready)
+        }
     }
 
     // MARK: - Use Button

@@ -27,7 +27,7 @@ struct TemplatesView: View {
                 if let pendingTemplate, manager.canAddItem { addTemplate(pendingTemplate) }
                 pendingTemplate = nil
             }) {
-                PaywallView(highlight: .plus)
+                PaywallView(highlight: .plus, reason: "item_limit")
             }
             .navigationTitle("템플릿")
             .navigationBarTitleDisplayMode(.inline)

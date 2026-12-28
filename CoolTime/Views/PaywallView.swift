@@ -16,6 +16,8 @@ import LeeoKit
 struct PaywallView: View {
     /// 어디서 들어왔는가. 그 칸을 위에 세우고 테두리로 짚는다.
     var highlight: ProTier?
+    /// 어느 문턱에서 열렸는가. 통계에 그대로 남는다.
+    var reason: String?
 
     @State private var purchases = PurchaseManager.shared
     @Environment(\.dismiss) private var dismiss
@@ -74,7 +76,7 @@ struct PaywallView: View {
                 }
             }
             .task {
-                LeeoAnalyticsCenter.track(.paywallShown(reason: highlight.map { "\($0)" } ?? "settings"))
+                LeeoAnalyticsCenter.track(.paywallShown(reason: reason ?? highlight.map { "\($0)" } ?? "settings"))
                 await loadPlans()
             }
         }
@@ -91,6 +93,12 @@ struct PaywallView: View {
                 .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
+            // 다 차서 온 사람에게는 돈을 내지 않는 길도 말한다.
+            if reason == "item_limit" {
+                Text("지금 있는 아이템 하나를 지우면 새로 걸 수 있어요.", comment: "Paywall, opened because the free item limit is reached: the free way out")
+                    .font(.body)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
         }
     }
 
