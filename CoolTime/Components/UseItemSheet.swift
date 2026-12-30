@@ -22,6 +22,8 @@ struct UseItemSheet: View {
     @State private var purchases = PurchaseManager.shared
     @State private var showsPaywall = false
     @State private var hasResisted = false
+    /// 참았어요를 누르면 끝까지 올린다. 반만 올라온 높이에서는 오른 합계와 그 아래 제안이 접힌 선 밑이다.
+    @State private var detent: PresentationDetent = .medium
 
     private var isOnCooldown: Bool {
         item.isOnCooldown
@@ -72,7 +74,7 @@ struct UseItemSheet: View {
                 }
             }
         }
-        .presentationDetents([.medium, .large])
+        .presentationDetents([.medium, .large], selection: $detent)
         .presentationDragIndicator(.visible)
         .sheet(isPresented: $showsPaywall) { PaywallView(highlight: .pro, reason: "after_resist") }
         #if !os(visionOS)   // visionOS 는 26 부터 있고, 기기에 진동도 없다
@@ -212,11 +214,14 @@ struct UseItemSheet: View {
 
     // MARK: - 참았어요
 
-    /// 누르면 시트를 닫지 않고 아래 합계가 오르는 것을 보여 준다. 한 번 열어 한 번만 남긴다.
+    /// 누르면 시트를 닫지 않고 끝까지 올려 아래 합계가 오르는 것을 보여 준다. 한 번 열어 한 번만 남긴다.
     private var resistButton: some View {
         Button {
             onResist(Int(actualCost))
-            withAnimation { hasResisted = true }
+            withAnimation {
+                hasResisted = true
+                detent = .large
+            }
         } label: {
             HStack {
                 Image(systemName: hasResisted ? "checkmark" : "hand.raised.fill")
