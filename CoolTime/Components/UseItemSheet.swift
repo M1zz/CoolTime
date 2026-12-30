@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 /// 아이템 사용 확인 시트
 struct UseItemSheet: View {
@@ -224,7 +225,7 @@ struct UseItemSheet: View {
             }
         } label: {
             HStack {
-                Image(systemName: hasResisted ? "checkmark" : "hand.raised.fill")
+                LeeoPhaseIcon(hasResisted ? .done : .idle, idle: "hand.raised.fill")
                 Text("참았어요", comment: "Button and CSV column: I wanted it but held off")
             }
             .font(.headline)
@@ -242,8 +243,10 @@ struct UseItemSheet: View {
     private var resistSummary: some View {
         VStack(spacing: 8) {
             LabeledContent("참은 횟수", value: item.resists.count.formatted())
+                .leeoRolling(item.resists.count)
             if item.resists.totalCost > 0 {
                 LabeledContent("참아서 아낀 돈", value: Money.text(item.resists.totalCost))
+                    .leeoRolling(item.resists.totalCost)
             }
         }
         .font(.body)

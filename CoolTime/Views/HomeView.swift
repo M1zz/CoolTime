@@ -348,6 +348,7 @@ struct HomeView: View {
                     .padding(.horizontal, 10)
                     .padding(.vertical, 4)
                     .background(Capsule().fill(AppTheme.ready))
+                    .leeoRolling(displayedAvailableItems.count)
                     .accessibilityHidden(true)
             }
             .accessibilityElement(children: .combine)
@@ -397,6 +398,7 @@ struct HomeView: View {
                     .padding(.horizontal, 10)
                     .padding(.vertical, 4)
                     .background(Capsule().fill(AppTheme.cooldown))
+                    .leeoRolling(displayedOnCooldownItems.count)
                     .accessibilityHidden(true)
             }
             .accessibilityElement(children: .combine)
@@ -508,6 +510,7 @@ struct SummaryCard: View {
                     .foregroundStyle(.primary)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
+                    .leeoRolling(value)
             }
 
             Spacer()

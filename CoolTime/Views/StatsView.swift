@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 import Charts
 
 /// 통계 화면
@@ -94,6 +95,7 @@ struct StatsView: View {
                     Text("\(Int(manager.overallComplianceRate * 100))%")
                         .font(.title)
                         .fontWeight(.bold)
+                        .leeoRolling(Int(manager.overallComplianceRate * 100))
                     
                     Text("전체 준수율")
                         .font(.body)
@@ -167,8 +169,10 @@ struct StatsView: View {
                 .font(.headline)
                 .accessibilityAddTraits(.isHeader)
             LabeledContent("참은 횟수", value: all.count.formatted())
+                .leeoRolling(all.count)
             if saved > 0 {
                 LabeledContent("참아서 아낀 돈", value: Money.text(saved))
+                    .leeoRolling(saved)
             }
             Divider()
             ForEach(all.prefix(5), id: \.record.id) { entry in
@@ -377,6 +381,7 @@ struct StatItem: View {
             Text(value)
                 .font(.title2)
                 .fontWeight(.bold)
+                .leeoRolling(value)
             
             Text(label)
                 .font(.body)
