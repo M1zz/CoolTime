@@ -98,14 +98,14 @@ struct UseItemSheet: View {
                     Image(systemName: "clock.fill")
                     Text("남은 시간: \(item.remainingCooldown.cooldownFormatted)")
                 }
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(AppTheme.cooldown)
             } else {
                 HStack(spacing: 4) {
                     Image(systemName: "checkmark.circle.fill")
                     Text("사용 가능")
                 }
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(AppTheme.ready)
             }
         }
@@ -130,7 +130,7 @@ struct UseItemSheet: View {
                 .foregroundStyle(AppTheme.warning)
 
             Text("지금 사용하면 준수율이 낮아집니다")
-                .font(.subheadline)
+                .font(.body)
                 .fontWeight(.semibold)
 
             Spacer()
@@ -153,7 +153,7 @@ struct UseItemSheet: View {
     private var noteSection: some View {
         VStack(alignment: .leading, spacing: 8) {
             Text("메모 (선택)")
-                .font(.subheadline)
+                .font(.body)
                 .fontWeight(.semibold)
                 .foregroundStyle(.secondary)
 
@@ -179,7 +179,7 @@ struct UseItemSheet: View {
         VStack(alignment: .leading, spacing: 8) {
             HStack {
                 Text("실제 비용 (선택)")
-                    .font(.subheadline)
+                    .font(.body)
                     .fontWeight(.semibold)
                     .foregroundStyle(.secondary)
 
@@ -187,7 +187,7 @@ struct UseItemSheet: View {
 
                 if let estimated = item.estimatedCost {
                     Text("예상: \(Money.text(estimated))")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.tertiary)
                 }
             }

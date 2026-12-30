@@ -32,7 +32,7 @@ struct ItemCard: View {
                         Image(systemName: "checkmark.circle.fill")
                             .font(.caption)
                         Text("사용 가능")
-                            .font(.caption)
+                            .font(.body)
                             .fontWeight(.bold)
                     }
                     .foregroundStyle(AppTheme.ready)
@@ -41,7 +41,7 @@ struct ItemCard: View {
                         Image(systemName: "clock.fill")
                             .font(.caption)
                         Text(item.remainingCooldown.cooldownFormatted)
-                            .font(.caption)
+                            .font(.body)
                             .fontWeight(.bold)
                     }
                     .foregroundStyle(AppTheme.cooldown)
@@ -49,7 +49,7 @@ struct ItemCard: View {
 
                 if let cost = item.estimatedCost {
                     Text(verbatim: Money.text(cost))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }
@@ -63,7 +63,7 @@ struct ItemCard: View {
                         Image(systemName: "play.fill")
                             .font(.caption)
                         Text("사용")
-                            .font(.caption)
+                            .font(.body)
                             .fontWeight(.bold)
                     }
                     .foregroundStyle(AppTheme.onFill)
@@ -80,7 +80,7 @@ struct ItemCard: View {
                         Image(systemName: "bolt.fill")
                             .font(.caption)
                         Text("깨기")
-                            .font(.caption)
+                            .font(.body)
                             .fontWeight(.bold)
                     }
                     .foregroundStyle(AppTheme.onFill)

@@ -83,7 +83,7 @@ struct OnboardingView: View {
                 if currentPage < pages.count - 1 {
                     Button { completeOnboarding(skipped: true) } label: {
                         Text("건너뛰기")
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                 }
