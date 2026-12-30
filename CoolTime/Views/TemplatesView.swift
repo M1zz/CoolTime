@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// 템플릿 선택 화면
 struct TemplatesView: View {
@@ -96,13 +97,15 @@ struct TemplateCard: View {
                             .fill(Color.green.opacity(0.2))
                             .frame(width: 50, height: 50)
                         
-                        Image(systemName: "checkmark")
-                            .foregroundStyle(.green)
-                            .font(.title3)
                     } else {
                         Text(template.emoji)
                             .font(.title2)
                     }
+
+                    // 추가되면 체크가 튀어나오며 자리 잡는다 (LeeoKit)
+                    LeeoPhaseIcon(isAdded ? .done : .idle)
+                        .foregroundStyle(.green)
+                        .font(.title3)
                 }
                 
                 Text(template.name)
