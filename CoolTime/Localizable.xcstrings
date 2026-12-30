@@ -13576,6 +13576,161 @@
         }
       }
     },
+    "무료 아이템 %lld개가 모두 찼어요. 하나를 지우면 새로 걸 수 있어요." : {
+      "comment" : "Paywall, opened because the free item limit is reached: say it is full first, then the free way out. %lld = free item limit (5)",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وصلت إلى الحد المجاني وهو %lld عناصر. احذف عنصرًا لإضافة عنصر جديد."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bezplatný limit %lld položek je plný. Smažte jednu a můžete přidat novou."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Den gratis grænse på %lld emner er nået. Slet et for at tilføje et nyt."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das kostenlose Limit von %lld Einträgen ist erreicht. Lösche einen, um einen neuen hinzuzufügen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έφτασες το δωρεάν όριο των %lld στοιχείων. Διάγραψε ένα για να προσθέσεις νέο."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All %lld free items are in use. Delete one to add a new one."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All %lld free items are in use. Delete one to add a new one."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Has llegado al límite gratuito de %lld elementos. Elimina uno para añadir otro."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilmainen %lld kohteen raja on täynnä. Poista yksi, niin voit lisätä uuden."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La limite gratuite de %lld éléments est atteinte. Supprimez-en un pour en ajouter un nouveau."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batas gratis %lld item sudah penuh. Hapus satu untuk menambah yang baru."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hai raggiunto il limite gratuito di %lld elementi. Eliminane uno per aggiungerne uno nuovo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無料の%lld項目がいっぱいです。1つ削除すれば、新しく追加できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무료 아이템 %lld개가 모두 찼어요. 하나를 지우면 새로 걸 수 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gratisgrensen på %lld elementer er nådd. Slett ett for å legge til et nytt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De gratis limiet van %lld items is bereikt. Verwijder er een om een nieuw item toe te voegen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bezpłatny limit %lld pozycji jest pełny. Usuń jedną, aby dodać nową."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Você atingiu o limite gratuito de %lld itens. Apague um para adicionar outro."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бесплатный лимит (%lld) исчерпан. Удалите один пункт, чтобы добавить новый."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gratisgränsen på %lld objekt är nådd. Ta bort ett för att lägga till ett nytt."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายการฟรี %lld รายการเต็มแล้ว ลบหนึ่งรายการเพื่อเพิ่มรายการใหม่"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld öğelik ücretsiz sınır doldu. Yeni bir öğe eklemek için birini silin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bạn đã dùng hết %lld mục miễn phí. Xóa một mục để thêm mục mới."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "免费的 %lld 个项目已满。删除一个，就能添加新的。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "免費的 %lld 個項目已滿。刪除一個，就能加入新的。"
+          }
+        }
+      }
+    },
     "미용실" : {
       "localizations" : {
         "ar" : {
@@ -49721,161 +49876,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "依項目查看哪些忍得最好"
-          }
-        }
-      }
-    },
-    "지금 있는 아이템 하나를 지우면 새로 걸 수 있어요." : {
-      "comment" : "Paywall, opened because the free item limit is reached: the free way out",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "أو احذف عنصرًا موجودًا لإضافة عنصر جديد."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nebo smažte jednu ze stávajících položek a přidejte novou."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eller slet et af dine nuværende emner for at tilføje et nyt."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Oder lösche einen vorhandenen Eintrag, um einen neuen hinzuzufügen."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ή διάγραψε ένα από τα υπάρχοντα για να προσθέσεις νέο."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Or delete an item you already have to add a new one."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Or delete an item you already have to add a new one."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O elimina uno de tus elementos para añadir otro."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tai poista jokin nykyisistä, niin voit lisätä uuden."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ou supprimez un élément existant pour en ajouter un nouveau."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Atau hapus satu item yang ada untuk menambah yang baru."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Oppure elimina un elemento esistente per aggiungerne uno nuovo."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "いまある項目を1つ削除すれば、新しく追加できます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "지금 있는 아이템 하나를 지우면 새로 걸 수 있어요."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eller slett et av elementene du har, for å legge til et nytt."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Of verwijder een bestaand item om een nieuw toe te voegen."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Albo usuń jedną z pozycji, aby dodać nową."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ou apague um item que você já tem para adicionar outro."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Или удалите один из пунктов, чтобы добавить новый."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eller ta bort ett av dina objekt för att lägga till ett nytt."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "หรือลบรายการที่มีอยู่หนึ่งรายการเพื่อเพิ่มรายการใหม่"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ya da yeni bir öğe eklemek için mevcut öğelerden birini silin."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hoặc xóa một mục đang có để thêm mục mới."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "也可以删除一个现有项目，再添加新的。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "也可以刪除一個現有項目，再加入新的。"
           }
         }
       }

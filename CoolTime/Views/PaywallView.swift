@@ -95,7 +95,8 @@ struct PaywallView: View {
                 .fixedSize(horizontal: false, vertical: true)
             // 다 차서 온 사람에게는 돈을 내지 않는 길도 말한다.
             if reason == "item_limit" {
-                Text("지금 있는 아이템 하나를 지우면 새로 걸 수 있어요.", comment: "Paywall, opened because the free item limit is reached: the free way out")
+                Text("무료 아이템 \(ProFeature.freeItemLimit)개가 모두 찼어요. 하나를 지우면 새로 걸 수 있어요.",
+                     comment: "Paywall, opened because the free item limit is reached: say it is full first, then the free way out. %lld = free item limit (5)")
                     .font(.body)
                     .fixedSize(horizontal: false, vertical: true)
             }
