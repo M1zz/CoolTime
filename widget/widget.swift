@@ -61,78 +61,77 @@ struct CoolTimeEntry: TimelineEntry {
     }
 }
 
+// MARK: - 글자 크기
+// 위젯의 모든 글은 본문 크기 이상이다. 자리가 정해져 있어 글자 크기 설정을 따라 더 커지면 잘리므로
+// 기본 크기에 묶어 두고, 다 들어가지 않는 정보는 줄이지 않고 뺀다.
+
+private let readyColor = Color(red: 0.2, green: 0.7, blue: 0.3)
+private let cooldownColor = Color(red: 0.3, green: 0.5, blue: 0.9)
+
+private extension View {
+    func widgetText() -> some View { dynamicTypeSize(.large) }
+}
+
 // MARK: - Small Widget View
 
 struct SmallWidgetView: View {
     let entry: CoolTimeEntry
 
-    private var readyColor: Color {
-        Color(red: 0.2, green: 0.7, blue: 0.3)
-    }
-
-    private var cooldownColor: Color {
-        Color(red: 0.3, green: 0.5, blue: 0.9)
-    }
-
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 2) {
             // 헤더
             HStack {
                 Text("쿨타임")
                     .font(.headline)
-                    .fontWeight(.bold)
+                    .lineLimit(1)
                 Spacer()
                 Image(systemName: "clock.fill")
                     .foregroundStyle(cooldownColor)
             }
 
-            Spacer()
+            Spacer(minLength: 0)
 
             if let next = entry.nextAvailable {
-                // 다음 사용 가능 아이템
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(next.emoji)
-                        .font(.title)
+                // 가장 먼저 끝나는 것: 남은 시간이 주인공
+                Text(verbatim: "\(next.emoji) \(next.name)")
+                    .font(.body)
+                    .lineLimit(1)
 
-                    Text(next.name)
-                        .font(.caption)
-                        .fontWeight(.medium)
-                        .lineLimit(1)
-
-                    Text(next.remainingCooldown.widgetFormatted)
-                        .font(.title3)
-                        .fontWeight(.bold)
-                        .foregroundStyle(cooldownColor)
-                }
+                Text(next.remainingCooldown.widgetFormatted)
+                    .font(.system(.largeTitle, design: .rounded).weight(.bold))
+                    .foregroundStyle(cooldownColor)
+                    .lineLimit(1)
             } else if entry.availableItems.isEmpty && entry.items.isEmpty {
                 // 아이템 없음
-                VStack(spacing: 4) {
-                    Image(systemName: "sparkles")
-                        .font(.title2)
-                        .foregroundStyle(.secondary)
-                    Text("아이템 추가")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                }
+                Image(systemName: "sparkles")
+                    .font(.title2)
+                    .foregroundStyle(.secondary)
+                Text("아이템 추가")
+                    .font(.body)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
             } else {
                 // 모두 사용 가능
-                VStack(alignment: .leading, spacing: 4) {
+                HStack(spacing: 6) {
                     Image(systemName: "checkmark.circle.fill")
-                        .font(.title)
                         .foregroundStyle(readyColor)
-
-                    Text("모두 사용 가능!")
-                        .font(.caption)
-                        .fontWeight(.semibold)
-                        .foregroundStyle(readyColor)
-
-                    Text("\(entry.availableItems.count)개")
-                        .font(.title3)
-                        .fontWeight(.bold)
+                    // 단위가 긴 언어에서는 숫자만
+                    ViewThatFits(in: .horizontal) {
+                        Text("\(entry.availableItems.count)개")
+                        Text(verbatim: "\(entry.availableItems.count)")
+                    }
+                    .lineLimit(1)
                 }
+                .font(.title2.weight(.bold))
+
+                Text("모두 사용 가능!")
+                    .font(.body.weight(.semibold))
+                    .foregroundStyle(readyColor)
+                    .fixedSize(horizontal: false, vertical: true)
             }
         }
-        .padding()
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .widgetText()
     }
 }
 
@@ -141,93 +140,71 @@ struct SmallWidgetView: View {
 struct MediumWidgetView: View {
     let entry: CoolTimeEntry
 
-    private var readyColor: Color {
-        Color(red: 0.2, green: 0.7, blue: 0.3)
-    }
-
-    private var cooldownColor: Color {
-        Color(red: 0.3, green: 0.5, blue: 0.9)
-    }
-
     var body: some View {
-        HStack(spacing: 16) {
-            // 왼쪽: 요약
-            VStack(alignment: .leading, spacing: 8) {
+        HStack(spacing: 14) {
+            // 왼쪽: 지금 쓸 수 있는 수 하나
+            VStack(alignment: .leading, spacing: 0) {
                 Text("쿨타임")
                     .font(.headline)
-                    .fontWeight(.bold)
+                    .lineLimit(1)
 
-                Spacer()
+                Spacer(minLength: 0)
 
-                HStack(spacing: 12) {
-                    StatBox(
-                        value: entry.availableItems.count.formatted(),
-                        label: String(localized: "사용 가능"),
-                        color: readyColor
-                    )
+                Text(entry.availableItems.count.formatted())
+                    .font(.system(size: 40, weight: .bold, design: .rounded))
+                    .foregroundStyle(readyColor)
+                    .lineLimit(1)
 
-                    StatBox(
-                        value: entry.onCooldownItems.count.formatted(),
-                        label: String(localized: "대기 중"),
-                        color: cooldownColor
-                    )
-                }
-
-                if entry.stats.complianceRate > 0 {
-                    HStack(spacing: 4) {
-                        Image(systemName: "checkmark.shield.fill")
-                            .font(.caption2)
-                        Text("\(Int(entry.stats.complianceRate * 100))% 준수")
-                            .font(.caption2)
-                    }
+                Text("사용 가능")
+                    .font(.body)
                     .foregroundStyle(.secondary)
-                }
+                    .lineLimit(1)
             }
+            .fixedSize(horizontal: true, vertical: false)
 
             Divider()
 
             // 오른쪽: 쿨타임 목록
-            VStack(alignment: .leading, spacing: 6) {
+            VStack(alignment: .leading, spacing: 4) {
                 if entry.onCooldownItems.isEmpty {
                     VStack(spacing: 4) {
                         Image(systemName: "sparkles")
                             .font(.title2)
-                            .foregroundStyle(readyColor)
                         Text("모두 사용 가능!")
-                            .font(.caption)
-                            .fontWeight(.medium)
-                            .foregroundStyle(readyColor)
+                            .font(.body.weight(.medium))
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
+                    .foregroundStyle(readyColor)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                 } else {
                     ForEach(entry.onCooldownItems.prefix(3)) { item in
-                        HStack(spacing: 8) {
-                            Text(item.emoji)
+                        HStack(spacing: 6) {
+                            Text(verbatim: "\(item.emoji) \(item.name)")
                                 .font(.body)
-
-                            Text(item.name)
-                                .font(.caption)
                                 .lineLimit(1)
 
-                            Spacer()
+                            Spacer(minLength: 4)
 
                             Text(item.remainingCooldown.widgetFormatted)
-                                .font(.caption)
-                                .fontWeight(.semibold)
+                                .font(.body.weight(.semibold))
                                 .foregroundStyle(cooldownColor)
+                                .lineLimit(1)
+                                .fixedSize()
                         }
                     }
 
                     if entry.onCooldownItems.count > 3 {
                         Text("+\(entry.onCooldownItems.count - 3)개 더")
-                            .font(.caption2)
+                            .font(.body)
                             .foregroundStyle(.secondary)
+                            .lineLimit(1)
                     }
                 }
             }
-            .frame(maxWidth: .infinity)
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
         }
-        .padding()
+        .widgetText()
     }
 }
 
@@ -236,153 +213,115 @@ struct MediumWidgetView: View {
 struct LargeWidgetView: View {
     let entry: CoolTimeEntry
 
-    private var readyColor: Color {
-        Color(red: 0.2, green: 0.7, blue: 0.3)
-    }
-
-    private var cooldownColor: Color {
-        Color(red: 0.3, green: 0.5, blue: 0.9)
-    }
+    /// 쓸 수 있는 것이 함께 보일 때는 네 줄, 없으면 다섯 줄까지 들어간다
+    private var cooldownRows: Int { entry.availableItems.isEmpty ? 5 : 4 }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
+        VStack(alignment: .leading, spacing: 10) {
             // 헤더
-            HStack {
+            HStack(alignment: .top) {
                 VStack(alignment: .leading, spacing: 2) {
                     Text("쿨타임")
-                        .font(.title2)
-                        .fontWeight(.bold)
+                        .font(.title2.weight(.bold))
+                        .lineLimit(1)
 
                     if entry.stats.monthlySavings > 0 {
                         Text("이번 달 \(Money.text(entry.stats.monthlySavings)) 절약")
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
+                            .lineLimit(2)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                 }
 
-                Spacer()
+                Spacer(minLength: 8)
 
                 // 준수율 원
                 ZStack {
                     Circle()
                         .stroke(Color(.systemGray5), lineWidth: 4)
-                        .frame(width: 50, height: 50)
 
                     Circle()
                         .trim(from: 0, to: entry.stats.complianceRate)
                         .stroke(readyColor, style: StrokeStyle(lineWidth: 4, lineCap: .round))
-                        .frame(width: 50, height: 50)
                         .rotationEffect(.degrees(-90))
                         // 시계처럼 위에서 시계 방향으로 찬다. 오른쪽에서 왼쪽으로 쓰는 언어(아랍어)에선 회전이 거꾸로 돌아 아래에서 시작했다
                         .environment(\.layoutDirection, .leftToRight)
 
                     Text("\(Int(entry.stats.complianceRate * 100))%")
-                        .font(.caption2)
-                        .fontWeight(.bold)
+                        .font(.body.weight(.bold))
+                        .lineLimit(1)
+                        .fixedSize()
                 }
+                .frame(width: 62, height: 62)
             }
 
             Divider()
 
-            // 사용 가능 섹션
+            // 사용 가능 섹션: 이름은 빼고 그림만 한 줄로
             if !entry.availableItems.isEmpty {
-                VStack(alignment: .leading, spacing: 8) {
+                VStack(alignment: .leading, spacing: 4) {
                     HStack(spacing: 4) {
                         Image(systemName: "checkmark.circle.fill")
                             .foregroundStyle(readyColor)
                         Text("사용 가능")
-                            .font(.subheadline)
-                            .fontWeight(.semibold)
+                            .font(.headline)
+                            .lineLimit(1)
                     }
 
-                    ScrollView(.horizontal, showsIndicators: false) {
-                        HStack(spacing: 12) {
-                            ForEach(entry.availableItems.prefix(5)) { item in
-                                VStack(spacing: 4) {
-                                    Text(item.emoji)
-                                        .font(.title2)
-                                    Text(item.name)
-                                        .font(.caption2)
-                                        .lineLimit(1)
-                                }
-                                .frame(width: 50)
-                            }
-                        }
-                    }
+                    Text(verbatim: entry.availableItems.prefix(8).map(\.emoji).joined(separator: " "))
+                        .font(.title2)
+                        .lineLimit(1)
                 }
             }
 
             // 쿨타임 중 섹션
             if !entry.onCooldownItems.isEmpty {
-                VStack(alignment: .leading, spacing: 8) {
+                VStack(alignment: .leading, spacing: 6) {
                     HStack(spacing: 4) {
                         Image(systemName: "clock.fill")
                             .foregroundStyle(cooldownColor)
                         Text("쿨타임 중")
-                            .font(.subheadline)
-                            .fontWeight(.semibold)
+                            .font(.headline)
+                            .lineLimit(1)
                     }
 
-                    ForEach(entry.onCooldownItems.prefix(4)) { item in
-                        HStack(spacing: 12) {
-                            Text(item.emoji)
-                                .font(.title3)
+                    ForEach(entry.onCooldownItems.prefix(cooldownRows)) { item in
+                        VStack(spacing: 2) {
+                            HStack(spacing: 6) {
+                                Text(verbatim: "\(item.emoji) \(item.name)")
+                                    .font(.body)
+                                    .lineLimit(1)
 
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text(item.name)
-                                    .font(.caption)
-                                    .fontWeight(.medium)
+                                Spacer(minLength: 4)
 
-                                // 프로그레스 바
-                                GeometryReader { geo in
-                                    ZStack(alignment: .leading) {
-                                        RoundedRectangle(cornerRadius: 2)
-                                            .fill(Color(.systemGray5))
-                                            .frame(height: 4)
-
-                                        RoundedRectangle(cornerRadius: 2)
-                                            .fill(cooldownColor)
-                                            .frame(width: geo.size.width * item.cooldownProgress, height: 4)
-                                    }
-                                }
-                                .frame(height: 4)
+                                Text(item.remainingCooldown.widgetFormatted)
+                                    .font(.body.weight(.bold))
+                                    .foregroundStyle(cooldownColor)
+                                    .lineLimit(1)
+                                    .fixedSize()
                             }
 
-                            Spacer()
+                            // 프로그레스 바
+                            GeometryReader { geo in
+                                ZStack(alignment: .leading) {
+                                    RoundedRectangle(cornerRadius: 2)
+                                        .fill(Color(.systemGray5))
 
-                            Text(item.remainingCooldown.widgetFormatted)
-                                .font(.caption)
-                                .fontWeight(.bold)
-                                .foregroundStyle(cooldownColor)
+                                    RoundedRectangle(cornerRadius: 2)
+                                        .fill(cooldownColor)
+                                        .frame(width: geo.size.width * item.cooldownProgress)
+                                }
+                            }
+                            .frame(height: 4)
                         }
                     }
                 }
             }
 
-            Spacer()
+            Spacer(minLength: 0)
         }
-        .padding()
-    }
-}
-
-// MARK: - Helper Views
-
-struct StatBox: View {
-    let value: String
-    let label: String
-    let color: Color
-
-    var body: some View {
-        VStack(spacing: 2) {
-            Text(value)
-                .font(.title2)
-                .fontWeight(.bold)
-                .foregroundStyle(color)
-
-            Text(label)
-                .font(.caption2)
-                .foregroundStyle(.secondary)
-        }
+        .widgetText()
     }
 }
 
@@ -521,6 +460,7 @@ struct CoolTimeAccessoryView: View {
         }
     }
 
+    // 동그라미: 글자 크기는 시스템이 정하는 자리라 글꼴을 따로 주지 않는다. 남은 시간 하나만 둔다
     private var circularView: some View {
         ZStack {
             if let item = entry.nextItem {
@@ -535,19 +475,16 @@ struct CoolTimeAccessoryView: View {
                     // 시계처럼 위에서 시계 방향으로 찬다. 오른쪽에서 왼쪽으로 쓰는 언어(아랍어)에선 회전이 거꾸로 돌아 아래에서 시작했다
                     .environment(\.layoutDirection, .leftToRight)
 
-                VStack(spacing: 0) {
-                    Text(item.emoji)
-                        .font(.caption)
-                    Text(item.remainingCooldown.widgetFormatted)
-                        .font(.caption2)
-                        .fontWeight(.bold)
-                }
+                // 단위가 긴 언어에서는 숫자와 단위가 두 줄로 접힌다
+                Text(item.remainingCooldown.widgetFormatted)
+                    .fontWeight(.bold)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.center)
+                    .padding(.horizontal, 6)
             } else {
-                VStack(spacing: 2) {
+                VStack(spacing: 0) {
                     Image(systemName: "checkmark")
-                        .font(.title3)
                     Text("\(entry.availableCount)")
-                        .font(.caption2)
                         .fontWeight(.bold)
                 }
             }
@@ -557,38 +494,34 @@ struct CoolTimeAccessoryView: View {
     private var rectangularView: some View {
         HStack(spacing: 8) {
             if let item = entry.nextItem {
-                Text(item.emoji)
-                    .font(.title3)
-
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(item.name)
-                        .font(.caption)
-                        .fontWeight(.medium)
+                VStack(alignment: .leading, spacing: 0) {
+                    Text(verbatim: "\(item.emoji) \(item.name)")
+                        .font(.body)
                         .lineLimit(1)
 
                     Text(item.remainingCooldown.widgetFormatted)
-                        .font(.caption2)
-                        .foregroundStyle(.secondary)
+                        .font(.system(.title, design: .rounded).weight(.bold))
+                        .lineLimit(1)
                 }
-
-                Spacer()
             } else {
                 Image(systemName: "checkmark.circle.fill")
-                    .font(.title3)
+                    .font(.title2)
 
-                VStack(alignment: .leading, spacing: 2) {
+                VStack(alignment: .leading, spacing: 0) {
                     Text("모두 사용 가능")
-                        .font(.caption)
-                        .fontWeight(.medium)
+                        .font(.headline)
+                        .lineLimit(1)
 
                     Text("\(entry.availableCount)개 아이템")
-                        .font(.caption2)
+                        .font(.body)
                         .foregroundStyle(.secondary)
+                        .lineLimit(1)
                 }
-
-                Spacer()
             }
+
+            Spacer(minLength: 0)
         }
+        .dynamicTypeSize(.large)
     }
 
     private var inlineView: some View {
@@ -617,7 +550,6 @@ struct LockedWidgetView: View {
                 }
             case .accessoryCircular:
                 Image(systemName: "lock.fill")
-                    .font(.title3)
                     .accessibilityLabel(Text("Pro에서 열려요"))
             case .accessoryRectangular:
                 Label {
