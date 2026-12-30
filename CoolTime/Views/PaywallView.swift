@@ -184,7 +184,7 @@ struct PaywallView: View {
                     .accessibilityAddTraits(.isHeader)
                 if purchases.tier == tier {
                     Text("지금 쓰는 칸", comment: "Paywall: badge on the plan the person already has")
-                        .font(.footnote.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundStyle(AppTheme.ready)
                         .padding(.horizontal, 8)
                         .padding(.vertical, 2)
@@ -372,7 +372,7 @@ struct PaywallView: View {
         VStack(alignment: .leading, spacing: 10) {
             Text("구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 요금으로 자동 갱신되고, Apple 계정으로 결제됩니다. 연 구독을 처음 시작하면 첫 해는 할인된 값으로 결제되고 그 뒤에는 정가로 갱신됩니다. 해지와 관리는 App Store 계정 설정에서 할 수 있어요. 평생은 구독이 아니라 한 번만 결제합니다.",
                  comment: "Paywall: auto-renewal terms")
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
             HStack(spacing: 16) {
@@ -383,7 +383,7 @@ struct PaywallView: View {
                     Text("개인정보 처리방침", comment: "Paywall: privacy policy link")
                 }
             }
-            .font(.footnote)
+            .font(.body)
             Button {
                 redeemingCode = true
             } label: {
@@ -393,7 +393,7 @@ struct PaywallView: View {
                     Image(systemName: "ticket")
                 }
             }
-            .font(.footnote)
+            .font(.body)
             .disabled(purchases.isWorking)
         }
     }

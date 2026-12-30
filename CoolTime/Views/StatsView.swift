@@ -96,7 +96,7 @@ struct StatsView: View {
                         .fontWeight(.bold)
                     
                     Text("전체 준수율")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .multilineTextAlignment(.center)
                         .lineLimit(2)
@@ -203,18 +203,18 @@ struct StatsView: View {
                 BarMark(
                     x: .value("준수율", item.complianceRate * 100),
                     y: .value("아이템", "\(item.emoji) \(item.name)"),
-                    height: .ratio(0.45)
+                    height: .ratio(0.3)
                 )
                 .foregroundStyle(barColor(for: item.complianceRate))
                 // 항목 이름은 막대 바로 위에 직접 단다. 축 글자로 두면 아랍어처럼 키가 큰 글자가 칸 경계선에 걸쳐 막대와 겹쳤다.
                 .annotation(position: .top, alignment: .leading, spacing: 2) {
                     Text(verbatim: "\(item.emoji) \(item.name)")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .lineLimit(1)
                 }
             }
-            .frame(height: CGFloat(manager.items.filter { $0.totalUseCount > 0 }.count) * 44)
+            .frame(height: CGFloat(manager.items.filter { $0.totalUseCount > 0 }.count) * 68)   // 본문 크기 이름 한 줄 + 막대
             .chartXScale(domain: 0...100)
             .chartYAxis { AxisMarks { _ in AxisGridLine() } }
             // 0→100 눈금은 데이터 축이라 아랍어에서도 왼쪽에서 오른쪽으로 둔다.
@@ -245,16 +245,16 @@ struct StatsView: View {
             ForEach(manager.statsByCategory(), id: \.category) { stat in
                 HStack {
                     Text(CategoryName.localized(stat.category))
-                        .font(.subheadline)
+                        .font(.body)
                     
                     Spacer()
                     
                     Text("\(stat.items)개")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                     
                     Text("\(Int(stat.compliance * 100))%")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(barColor(for: stat.compliance))
                         .fontWeight(.semibold)
                 }
@@ -280,18 +280,18 @@ struct StatsView: View {
             
             if sortedDates.isEmpty {
                 Text("아직 활동이 없어요")
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             } else {
                 ForEach(Array(sortedDates), id: \.self) { date in
                     HStack {
                         Text(date, style: .date)
-                            .font(.caption)
+                            .font(.body)
                         
                         Spacer()
                         
                         Text("\(activity[date] ?? 0)회 사용")
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                 }
@@ -320,7 +320,7 @@ struct StatsView: View {
                             Spacer()
                             Text("\(item.totalUseCount)회")
                         }
-                        .font(.caption)
+                        .font(.body)
                         
                         HStack {
                             Text("쿨타임 깬 횟수")
@@ -328,7 +328,7 @@ struct StatsView: View {
                             Text("\(item.breakCount)회")
                                 .foregroundStyle(item.breakCount > 0 ? .red : .primary)
                         }
-                        .font(.caption)
+                        .font(.body)
                         
                         // 아이템별 준수율은 Pro (위 차트와 같은 값)
                         if !insightsLocked {
@@ -338,7 +338,7 @@ struct StatsView: View {
                                 Text("\(Int(item.complianceRate * 100))%")
                                     .foregroundStyle(barColor(for: item.complianceRate))
                             }
-                            .font(.caption)
+                            .font(.body)
                         }
                         
                         if let cost = item.estimatedCost, item.totalUseCount > 0 {
@@ -347,7 +347,7 @@ struct StatsView: View {
                                 Spacer()
                                 Text(verbatim: Money.text(cost.saturatingTimes(item.totalUseCount)))
                             }
-                            .font(.caption)
+                            .font(.body)
                         }
                     }
                     .padding(.vertical, 8)
@@ -355,7 +355,7 @@ struct StatsView: View {
                     HStack {
                         Text(item.emoji)
                         Text(item.name)
-                            .font(.subheadline)
+                            .font(.body)
                     }
                 }
             }
@@ -379,7 +379,7 @@ struct StatItem: View {
                 .fontWeight(.bold)
             
             Text(label)
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
     }

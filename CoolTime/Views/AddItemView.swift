@@ -178,7 +178,7 @@ struct AddItemView: View {
                     }
                     
                     Text("비용을 입력하면 절약 금액을 계산해드려요")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }
@@ -228,11 +228,11 @@ struct AddItemView: View {
             }
             
             Text(name.isEmpty ? String(localized: "이름") : name)
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(name.isEmpty ? .secondary : .primary)
             
             Text(everyLabel)
-                .font(.caption2)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
     }
@@ -317,7 +317,7 @@ struct QuickSelectButton: View {
     var body: some View {
         Button(action: action) {
             Text(label)
-                .font(.caption)
+                .font(.body)
                 .padding(.horizontal, 12)
                 .padding(.vertical, 6)
                 .background(Color(.tertiarySystemBackground))
