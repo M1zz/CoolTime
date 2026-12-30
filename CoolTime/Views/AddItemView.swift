@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// 커스텀 아이템 추가 화면
 struct AddItemView: View {
@@ -182,6 +183,7 @@ struct AddItemView: View {
                         .foregroundStyle(.secondary)
                 }
             }
+            .leeoDepth(paywallTier != nil)
             .sheet(item: $paywallTier, onDismiss: {
                 if addAfterPaywall, manager.canAddItem { addItem() }
                 addAfterPaywall = false

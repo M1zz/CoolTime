@@ -82,6 +82,8 @@ struct HomeView: View {
                 }
                 .padding()
             }
+            // 피사계 심도: 시트가 뜬 동안 목록이 뒤로 물러난다. 남은 시간이 매초 바뀌어도 다시 재생되지 않는다.
+            .leeoDepth(isSheetUp)
             .background(AppTheme.pageBackground(for: colorScheme))
             .navigationTitle("")
             .navigationBarTitleDisplayMode(.inline)
@@ -196,6 +198,11 @@ struct HomeView: View {
     #endif
 
     // MARK: - Computed Properties
+
+    /// 홈 위로 시트(추가 · 템플릿 · 통계 · 설정 · 사용하기)가 떠 있는가.
+    private var isSheetUp: Bool {
+        manager.showingAddSheet || manager.showingTemplates || manager.showingStats || manager.showingSettings || selectedItem != nil
+    }
 
     private var displayedAvailableItems: [CooldownItem] {
         manager.searchText.isEmpty ? manager.availableItems : manager.filteredAvailableItems
@@ -561,6 +568,7 @@ struct SettingsView: View {
                     LeeoShareAppLink<CoolTimeSpec>()
                 }
             }
+            .leeoDepth(showsPaywall || showsGraduation)
             .navigationTitle("설정")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
