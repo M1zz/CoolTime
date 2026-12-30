@@ -22,22 +22,26 @@ struct StatsView: View {
                     overallSummary
                     
                     // 참은 기록 — 남긴 사람에게만
-                    if !resists.isEmpty { resistCard }
+                    if !resists.isEmpty { resistCard.leeoStagger(2) }
 
                     // 준수율 차트
                     complianceChart
                         .proLocked(insightsLocked, tier: .pro) { showsPaywall = true }
+                        .leeoStagger(3)
 
                     // 카테고리별 통계
                     categoryStats
                         .proLocked(insightsLocked, tier: .pro) { showsPaywall = true }
+                        .leeoStagger(4)
 
                     // 최근 활동
                     recentActivity
                         .proLocked(insightsLocked, tier: .pro) { showsPaywall = true }
+                        .leeoStagger(5)
                     
                     // 개별 아이템 상세
                     itemDetails
+                        .leeoStagger(6)
                 }
                 .padding()
             }
@@ -106,6 +110,7 @@ struct StatsView: View {
                         .frame(maxWidth: 92)
                 }
             }
+            .leeoStagger(0)
             
             // 요약 통계
             HStack(spacing: 24) {
@@ -124,6 +129,7 @@ struct StatsView: View {
                     label: String(localized: "깬 횟수")
                 )
             }
+            .leeoStagger(1)
         }
         .padding()
         .background(

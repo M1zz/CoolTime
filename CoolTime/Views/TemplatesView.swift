@@ -23,6 +23,7 @@ struct TemplatesView: View {
                 }
                 .padding()
             }
+            .leeoDepth(showsPaywall)
             .background(Color(.systemGroupedBackground))
             .sheet(isPresented: $showsPaywall, onDismiss: {
                 if let pendingTemplate, manager.canAddItem { addTemplate(pendingTemplate) }
