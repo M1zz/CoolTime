@@ -68,10 +68,10 @@ struct CooldownRow: View {
                 TimelineView(.periodic(from: .now, by: 60)) { context in
                     if let end = item.endsAt, end > context.date {
                         item.remaining(at: context.date)
-                            .font(.caption.monospacedDigit())
+                            .font(.body.monospacedDigit())
                             .foregroundStyle(.orange)
                     } else {
-                        Text("지금 써도 돼요").font(.caption).foregroundStyle(.green)
+                        Text("지금 써도 돼요").font(.body).foregroundStyle(.green)
                     }
                 }
             }
@@ -101,12 +101,12 @@ struct CooldownDetail: View {
                         Text(item.emoji).font(.title2)
                         if cooling {
                             item.remaining(at: context.date)
-                                .font(.caption.monospacedDigit())
+                                .font(.body.monospacedDigit())
                                 .multilineTextAlignment(.center)
                                 .lineLimit(1).minimumScaleFactor(0.6)
                                 .padding(.horizontal, 14)
                         } else {
-                            Text("지금 써도 돼요").font(.caption2).foregroundStyle(.green)
+                            Text("지금 써도 돼요").font(.body).foregroundStyle(.green)
                         }
                     }
                 }

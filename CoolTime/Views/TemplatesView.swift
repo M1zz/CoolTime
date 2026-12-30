@@ -106,18 +106,18 @@ struct TemplateCard: View {
                 }
                 
                 Text(template.name)
-                    .font(.caption)
+                    .font(.body)
                     .fontWeight(.medium)
                     .lineLimit(2)
                     .multilineTextAlignment(.center)
                 
                 Text(formatCooldown(template.cooldownDuration))
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                 
                 if let cost = template.estimatedCost {
                     Text(verbatim: Money.text(cost))
-                        .font(.caption2)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }

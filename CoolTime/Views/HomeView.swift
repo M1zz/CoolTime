@@ -215,11 +215,11 @@ struct HomeView: View {
 
             VStack(alignment: .leading, spacing: 2) {
                 Text("알림이 꺼져있어요")
-                    .font(.subheadline)
+                    .font(.body)
                     .fontWeight(.semibold)
 
                 Text("쿨타임 종료 알림을 받으려면 설정에서 켜주세요")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
 
@@ -227,7 +227,7 @@ struct HomeView: View {
 
             Button(action: { manager.openNotificationSettings() }) {
                 Text("설정")
-                    .font(.caption)
+                    .font(.body)
                     .fontWeight(.bold)
                     .foregroundStyle(AppTheme.onFill)
                     .padding(.horizontal, 12)
@@ -321,7 +321,7 @@ struct HomeView: View {
                     .multilineTextAlignment(.trailing)
                 Image(systemName: "arrow.up.forward")
             }
-            .font(.footnote.weight(.semibold))
+            .font(.body.weight(.semibold))
             .foregroundStyle(AppTheme.ready)
         }
         .buttonStyle(.plain)
@@ -342,7 +342,7 @@ struct HomeView: View {
                 Spacer()
 
                 Text("\(displayedAvailableItems.count)")
-                    .font(.subheadline)
+                    .font(.body)
                     .fontWeight(.bold)
                     .foregroundStyle(AppTheme.onFill)
                     .padding(.horizontal, 10)
@@ -391,7 +391,7 @@ struct HomeView: View {
                 Spacer()
 
                 Text("\(displayedOnCooldownItems.count)")
-                    .font(.subheadline)
+                    .font(.body)
                     .fontWeight(.bold)
                     .foregroundStyle(AppTheme.onFill)
                     .padding(.horizontal, 10)
@@ -498,7 +498,7 @@ struct SummaryCard: View {
         HStack {
             VStack(alignment: .leading, spacing: 6) {
                 Text(title)
-                    .font(.caption)
+                    .font(.body)
                     .fontWeight(.semibold)
                     .foregroundStyle(.secondary)
 

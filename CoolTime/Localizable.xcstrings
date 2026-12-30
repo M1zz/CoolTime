@@ -8139,7 +8139,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Покупки в играх — раз в 2 недели"
+            "value" : "Покупки в играх: раз в 2 недели"
           }
         },
         "sv" : {
@@ -9063,7 +9063,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Концерт или спектакль — раз в 2 месяца"
+            "value" : "Концерт или спектакль: раз в 2 месяца"
           }
         },
         "sv" : {
@@ -10914,7 +10914,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Маникюр — раз в 3 недели"
+            "value" : "Маникюр: раз в 3 недели"
           }
         },
         "sv" : {
@@ -11530,7 +11530,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Читмил на диете — раз в неделю"
+            "value" : "Читмил на диете: раз в неделю"
           }
         },
         "sv" : {
@@ -11838,7 +11838,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сладкое — раз в 4 дня"
+            "value" : "Сладкое: раз в 4 дня"
           }
         },
         "sv" : {
@@ -12765,7 +12765,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Лотерея — раз в неделю"
+            "value" : "Лотерея: раз в неделю"
           }
         },
         "sv" : {
@@ -13073,7 +13073,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Массаж — раз в 2 недели"
+            "value" : "Массаж: раз в 2 недели"
           }
         },
         "sv" : {
@@ -13535,7 +13535,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Марафон сериалов — раз в 3 дня"
+            "value" : "Марафон сериалов: раз в 3 дня"
           }
         },
         "sv" : {
@@ -13998,7 +13998,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Парикмахерская — раз в месяц"
+            "value" : "Парикмахерская: раз в месяц"
           }
         },
         "sv" : {
@@ -14152,7 +14152,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Доставка еды — раз в 3 дня"
+            "value" : "Доставка еды: раз в 3 дня"
           }
         },
         "sv" : {
@@ -20274,7 +20274,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ночной перекус — раз в 5 дней"
+            "value" : "Ночной перекус: раз в 5 дней"
           }
         },
         "sv" : {
@@ -20892,7 +20892,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Кино — раз в 2 недели"
+            "value" : "Кино: раз в 2 недели"
           }
         },
         "sv" : {
@@ -21816,7 +21816,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Одежда — раз в 2 недели"
+            "value" : "Одежда: раз в 2 недели"
           }
         },
         "sv" : {
@@ -22432,7 +22432,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Еда вне дома — раз в неделю"
+            "value" : "Еда вне дома: раз в неделю"
           }
         },
         "sv" : {
@@ -22586,7 +22586,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "День отдыха от тренировок — раз в 3 дня"
+            "value" : "День отдыха от тренировок: раз в 3 дня"
           }
         },
         "sv" : {
@@ -23205,7 +23205,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Алкоголь — раз в 3 дня"
+            "value" : "Алкоголь: раз в 3 дня"
           }
         },
         "sv" : {
@@ -24437,7 +24437,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Электроника — раз в 6 месяцев"
+            "value" : "Электроника: раз в 6 месяцев"
           }
         },
         "sv" : {
@@ -27209,7 +27209,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Торговля раз в неделю — без импульсивных сделок"
+            "value" : "Торговля раз в неделю, без импульсивных сделок"
           }
         },
         "sv" : {
@@ -27517,7 +27517,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Импульсивные покупки — только раз в неделю"
+            "value" : "Импульсивные покупки: только раз в неделю"
           }
         },
         "sv" : {
@@ -28441,7 +28441,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Кофе — через день"
+            "value" : "Кофе: через день"
           }
         },
         "sv" : {
@@ -31479,7 +31479,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Крупные траты — раз в месяц"
+            "value" : "Крупные траты: раз в месяц"
           }
         },
         "sv" : {
@@ -31942,7 +31942,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Такси — раз в 3 дня"
+            "value" : "Такси: раз в 3 дня"
           }
         },
         "sv" : {
@@ -33328,7 +33328,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фастфуд — раз в 5 дней"
+            "value" : "Фастфуд: раз в 5 дней"
           }
         },
         "sv" : {
@@ -34100,7 +34100,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поездка за границу раз в 2 месяца — более чем достаточно"
+            "value" : "Поездки за границу раз в 2 месяца более чем достаточно"
           }
         },
         "sv" : {
@@ -34408,7 +34408,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отдых в отеле — раз в 3 недели"
+            "value" : "Отдых в отеле: раз в 3 недели"
           }
         },
         "sv" : {
@@ -37440,7 +37440,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ — уже можно."
+            "value" : "%@: уже можно."
           }
         },
         "sv" : {
@@ -41297,7 +41297,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Видно без открытия приложения, итоги — в цифрах"
+            "value" : "Видно без открытия приложения, итоги в цифрах"
           }
         },
         "es" : {
@@ -45917,7 +45917,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её минимум за 24 часа до конца периода; оплата списывается с Аккаунта Apple. При первом оформлении годовой подписки первый год оплачивается со скидкой, затем продление идёт по обычной цене. Отменить подписку и управлять ею можно в настройках учётной записи App Store. «Навсегда» — не подписка: вы платите один раз."
+            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её минимум за 24 часа до конца периода; оплата списывается с Аккаунта Apple. При первом оформлении годовой подписки первый год оплачивается со скидкой, затем продление идёт по обычной цене. Отменить подписку и управлять ею можно в настройках учётной записи App Store. «Навсегда» не является подпиской: вы платите один раз."
           }
         },
         "es" : {
@@ -45929,7 +45929,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abos verlängern sich automatisch zum gleichen Preis, wenn du sie nicht mindestens 24 Stunden vor Ende des Zeitraums kündigst, und werden über deinen Apple Account abgerechnet. Startest du zum ersten Mal ein Jahresabo, zahlst du im ersten Jahr den reduzierten Preis, danach verlängert es sich zum regulären Preis. Kündigen und verwalten kannst du Abos in den Einstellungen deines App Store-Accounts. Der lebenslange Zugang ist kein Abo – du zahlst nur einmal."
+            "value" : "Abos verlängern sich automatisch zum gleichen Preis, wenn du sie nicht mindestens 24 Stunden vor Ende des Zeitraums kündigst, und werden über deinen Apple Account abgerechnet. Startest du zum ersten Mal ein Jahresabo, zahlst du im ersten Jahr den reduzierten Preis, danach verlängert es sich zum regulären Preis. Kündigen und verwalten kannst du Abos in den Einstellungen deines App Store-Accounts. Der lebenslange Zugang ist kein Abo: Du zahlst nur einmal."
           }
         },
         "fr" : {
@@ -45965,13 +45965,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Předplatné se automaticky obnovuje za stejnou cenu, pokud ho nezrušíš nejméně 24 hodin před koncem období, a platí se z tvého účtu Apple. Když roční předplatné zahájíš poprvé, první rok zaplatíš se slevou a pak se obnovuje za běžnou cenu. Zrušit a spravovat předplatné můžeš v nastavení účtu App Store. Doživotní přístup není předplatné – platíš jen jednou."
+            "value" : "Předplatné se automaticky obnovuje za stejnou cenu, pokud ho nezrušíš nejméně 24 hodin před koncem období, a platí se z tvého účtu Apple. Když roční předplatné zahájíš poprvé, první rok zaplatíš se slevou a pak se obnovuje za běžnou cenu. Zrušit a spravovat předplatné můžeš v nastavení účtu App Store. Doživotní přístup není předplatné: platíš jen jednou."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonnementer fornyes automatisk til samme pris, medmindre de opsiges mindst 24 timer før periodens udløb, og opkræves via din Apple-konto. Starter du et årligt abonnement for første gang, betaler du den nedsatte pris det første år, hvorefter det fornyes til normalpris. Du kan opsige og administrere abonnementer i indstillingerne for din App Store-konto. Livstidsadgang er ikke et abonnement – du betaler kun én gang."
+            "value" : "Abonnementer fornyes automatisk til samme pris, medmindre de opsiges mindst 24 timer før periodens udløb, og opkræves via din Apple-konto. Starter du et årligt abonnement for første gang, betaler du den nedsatte pris det første år, hvorefter det fornyes til normalpris. Du kan opsige og administrere abonnementer i indstillingerne for din App Store-konto. Livstidsadgang er ikke et abonnement: Du betaler kun én gang."
           }
         },
         "el" : {
@@ -45983,7 +45983,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tilaukset uusiutuvat automaattisesti samaan hintaan, ellei niitä peruta viimeistään 24 tuntia ennen jakson päättymistä, ja ne veloitetaan Apple-tililtäsi. Kun aloitat vuositilauksen ensimmäistä kertaa, ensimmäinen vuosi veloitetaan alennettuun hintaan ja sen jälkeen tilaus uusiutuu normaalihintaan. Voit perua ja hallita tilauksia App Store -tilisi asetuksissa. Elinikäinen käyttöoikeus ei ole tilaus – maksat vain kerran."
+            "value" : "Tilaukset uusiutuvat automaattisesti samaan hintaan, ellei niitä peruta viimeistään 24 tuntia ennen jakson päättymistä, ja ne veloitetaan Apple-tililtäsi. Kun aloitat vuositilauksen ensimmäistä kertaa, ensimmäinen vuosi veloitetaan alennettuun hintaan ja sen jälkeen tilaus uusiutuu normaalihintaan. Voit perua ja hallita tilauksia App Store -tilisi asetuksissa. Elinikäinen käyttöoikeus ei ole tilaus: maksat vain kerran."
           }
         },
         "id" : {
@@ -45995,7 +45995,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonnementer fornyes automatisk til samme pris med mindre de sies opp minst 24 timer før perioden er over, og belastes Apple-kontoen din. Starter du et årsabonnement for første gang, betaler du redusert pris det første året, og deretter fornyes det til ordinær pris. Du kan si opp og administrere abonnementer i innstillingene for App Store-kontoen din. Livstidstilgang er ikke et abonnement – du betaler bare én gang."
+            "value" : "Abonnementer fornyes automatisk til samme pris med mindre de sies opp minst 24 timer før perioden er over, og belastes Apple-kontoen din. Starter du et årsabonnement for første gang, betaler du redusert pris det første året, og deretter fornyes det til ordinær pris. Du kan si opp og administrere abonnementer i innstillingene for App Store-kontoen din. Livstidstilgang er ikke et abonnement: Du betaler bare én gang."
           }
         },
         "nl" : {
@@ -46013,7 +46013,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prenumerationer förnyas automatiskt till samma pris om de inte sägs upp minst 24 timmar innan perioden tar slut, och debiteras ditt Apple-konto. Startar du en årsprenumeration för första gången betalar du rabatterat pris första året, sedan förnyas den till ordinarie pris. Du kan säga upp och hantera prenumerationer i inställningarna för ditt App Store-konto. Livstidsåtkomst är ingen prenumeration – du betalar bara en gång."
+            "value" : "Prenumerationer förnyas automatiskt till samma pris om de inte sägs upp minst 24 timmar innan perioden tar slut, och debiteras ditt Apple-konto. Startar du en årsprenumeration för första gången betalar du rabatterat pris första året, sedan förnyas den till ordinarie pris. Du kan säga upp och hantera prenumerationer i inställningarna för ditt App Store-konto. Livstidsåtkomst är ingen prenumeration: du betalar bara en gång."
           }
         },
         "tr" : {
