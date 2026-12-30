@@ -51,11 +51,12 @@ struct CooldownComplicationView: View {
             let timer = end > entry.date ? item.remaining(at: entry.date, units: 1) : Text(verbatim: "")
             switch family {
             case .accessoryCircular:
+                // 글자 크기는 시스템이 정하는 자리라 글꼴 종류만 고른다
                 VStack(spacing: 0) {
-                    Text(item.emoji).font(.caption)
-                    timer.font(.system(.caption, design: .rounded).weight(.semibold).monospacedDigit())
+                    Text(item.emoji)
+                    timer.font(.system(.body, design: .rounded).weight(.semibold).monospacedDigit())
                         .multilineTextAlignment(.center)
-                        .minimumScaleFactor(0.5)
+                        .lineLimit(1)
                 }
             case .accessoryCorner:
                 Text(item.emoji).font(.title3).widgetLabel { timer }
@@ -64,8 +65,7 @@ struct CooldownComplicationView: View {
             default:
                 VStack(alignment: .leading, spacing: 0) {
                     Text(verbatim: "\(item.emoji) \(item.name)").font(.headline).lineLimit(1).widgetAccentable()
-                    timer.font(.system(.title3, design: .rounded).weight(.semibold).monospacedDigit())
-                    Text("남은 쿨타임").font(.caption2).foregroundStyle(.secondary)
+                    timer.font(.system(.title2, design: .rounded).weight(.semibold).monospacedDigit())
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
@@ -80,7 +80,7 @@ struct CooldownComplicationView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Label("쿨타임", systemImage: symbol).font(.headline).widgetAccentable()
                     Text(entry.locked ? "iPhone에서 Pro로 열 수 있어요" : "모두 써도 돼요")
-                        .font(.caption2).foregroundStyle(.secondary)
+                        .font(.body).foregroundStyle(.secondary)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
