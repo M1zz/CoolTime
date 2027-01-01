@@ -7,7 +7,10 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 ### 앱스토어 (한국어)
 
-작던 글자를 키워 더 읽기 편해졌어요
+누른 아이콘이 그대로 골라지게 고쳤어요
+통계에 실제 쓴 비용이 바르게 더해져요
+참은 직후 아낀 돈을 바로 볼 수 있어요
+앱과 위젯의 글자가 더 커졌어요
 
 ### App Store (Arabic)
 
@@ -15,11 +18,17 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 ### App Store (en)
 
-Small text is now larger, easier to read
+The icon you tap is now the one you get
+Stats now add up what you actually spent
+See money saved right after you hold off
+Larger text in the app and widgets
 
 ### App Store (en-GB)
 
-Small text is now larger, easier to read
+The icon you tap is now the one you get
+Stats now add up what you actually spent
+See money saved right after you hold off
+Larger text in the app and widgets
 
 ### App Store (zh-Hans)
 
