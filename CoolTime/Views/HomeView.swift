@@ -80,6 +80,7 @@ struct HomeView: View {
                         emptyState
                     }
                 }
+                .frame(maxWidth: .infinity)
                 .padding()
             }
             // 피사계 심도: 시트가 뜬 동안 목록이 뒤로 물러난다. 남은 시간이 매초 바뀌어도 다시 재생되지 않는다.

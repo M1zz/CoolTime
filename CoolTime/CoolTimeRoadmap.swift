@@ -18,7 +18,7 @@ import LeeoKit
 extension CoolTimeSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // MARK: 다음에 만들어요
-        .init(id: "sync.icloud", status: .planned,
+        .init(id: "sync.icloud", status: .shipped("1.0.5"),
               title: NSLocalizedString("기기 간 동기화", comment: "Roadmap item: sync across devices"),
               detail: NSLocalizedString("아이폰과 아이패드에서 같은 쿨타임을 이어서 봐요.", comment: "Roadmap item detail: sync across devices")),
         .init(id: "backup", status: .building,
