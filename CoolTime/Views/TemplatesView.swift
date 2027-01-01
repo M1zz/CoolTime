@@ -136,6 +136,7 @@ struct TemplateCard: View {
                     .stroke(isAdded ? Color.green : Color.clear, lineWidth: 2)
             )
         }
+        .buttonStyle(.plain)
         .disabled(isAdded)
     }
     

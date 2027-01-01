@@ -81,7 +81,7 @@ struct StatsView: View {
             ZStack {
                 Circle()
                     .stroke(Color(.systemGray5), lineWidth: 12)
-                    .frame(width: 120, height: 120)
+                    .frame(width: 152, height: 152)
                 
                 Circle()
                     .trim(from: 0, to: manager.overallComplianceRate)
@@ -89,7 +89,7 @@ struct StatsView: View {
                         complianceGradient,
                         style: StrokeStyle(lineWidth: 12, lineCap: .round)
                     )
-                    .frame(width: 120, height: 120)
+                    .frame(width: 152, height: 152)
                     .rotationEffect(.degrees(-90))
                     // 시계처럼 위에서 시계 방향으로 찬다. 오른쪽에서 왼쪽으로 쓰는 언어(아랍어)에선 회전이 거꾸로 돌아 아래에서 시작했다
                     .environment(\.layoutDirection, .leftToRight)
@@ -351,13 +351,20 @@ struct StatsView: View {
                             .font(.body)
                         }
                         
-                        if let cost = item.estimatedCost, item.totalUseCount > 0 {
+                        // 기록마다 실제 비용이 있으면 그 값, 없으면 예상 비용이 적혀 있다
+                        let uses = item.uses
+                        if uses.totalCost > 0 {
                             HStack {
                                 Text("총 지출 (추정)")
                                 Spacer()
-                                Text(verbatim: Money.text(cost.saturatingTimes(item.totalUseCount)))
+                                Text(verbatim: Money.text(uses.totalCost))
                             }
                             .font(.body)
+                        }
+
+                        if !uses.isEmpty {
+                            Divider()
+                            ForEach(uses.suffix(5).reversed()) { useRow($0) }
                         }
                     }
                     .padding(.vertical, 8)
@@ -376,6 +383,21 @@ struct StatsView: View {
                 .fill(Color(.secondarySystemBackground))
         )
     }
+}
+
+/// 쓴 기록 한 줄 — 날짜와 비용, 그 아래 메모.
+private func useRow(_ record: UsageRecord) -> some View {
+    VStack(alignment: .leading, spacing: 2) {
+        HStack {
+            Text(record.date, format: .dateTime.month().day())
+                .foregroundStyle(.secondary)
+            Spacer()
+            if let cost = record.cost { Text(verbatim: Money.text(cost)) }
+        }
+        if let note = record.note { Text(verbatim: note) }
+    }
+    .font(.body)
+    .accessibilityElement(children: .combine)
 }
 
 struct StatItem: View {

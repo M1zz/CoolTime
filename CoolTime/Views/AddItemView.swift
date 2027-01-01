@@ -103,6 +103,8 @@ struct AddItemView: View {
                                         )
                                         .cornerRadius(4)
                                 }
+                                // 폼의 한 줄 안에 여럿이라, 모양을 정하지 않으면 한 번에 모두 눌려 늘 마지막 것이 골라진다.
+                                .buttonStyle(.plain)
                             }
                         }
                         .padding(.vertical, 8)
@@ -322,9 +324,10 @@ struct QuickSelectButton: View {
                 .font(.body)
                 .padding(.horizontal, 12)
                 .padding(.vertical, 6)
-                .background(Color(.tertiarySystemBackground))
+                .background(Color(.tertiarySystemFill))
                 .cornerRadius(8)
         }
+        .buttonStyle(.plain)
     }
 }
 
