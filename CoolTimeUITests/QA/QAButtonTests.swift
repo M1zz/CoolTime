@@ -14,11 +14,12 @@ final class QAButtonTests: QABase {
     /// 설정의 화면 이동 버튼들: 눌러서 새 화면이 뜨고, 돌아갈 버튼이 있다. 행마다 앱을 새로 켠다.
     func test_SettingsRows() {
         var dead: [String] = []
-        for row in ["쿨타임 Plus · Pro, 무료", "Siri와 단축어", "백업 및 복원", "앞으로 만들 기능", "피드백 보내기", "친구에게 소개하기"] {
+        for row in ["쿨타임 Plus · Pro", "개발자 응원하기", "선물하기", "함께 쓰는 앱", "내 데이터는 어디에", "Siri와 단축어", "백업 및 복원", "앞으로 만들 기능", "피드백 보내기", "친구에게 소개하기"] {
             if app != nil { app.terminate() }
             launch()
             app.buttons["gearshape.fill"].tap()
-            let b = app.buttons[row]
+            let b = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", row)).firstMatch
+            if !b.waitForExistence(timeout: 3) { app.swipeUp(); sleep(1) }   // 화면 아래 행은 밀어야 생긴다
             guard b.waitForExistence(timeout: 5) else { dead.append("\(row): 버튼 없음"); continue }
             sleep(1)
             let before = allTexts()

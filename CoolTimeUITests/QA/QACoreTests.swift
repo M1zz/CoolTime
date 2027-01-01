@@ -159,6 +159,10 @@ final class QACoreTests: QABase {
             found = app.buttons["삭제"].exists
         }
         XCTAssertTrue(found, "아직 안 쓴 아이템을 지울 길이 없음(길게 누르면 사용하기 화면이 열림, 밀기도 반응 없음)")
+        app.buttons["삭제"].tap(); sleep(1)
+        XCTAssertEqual(cardCount(name), 0, "안 쓴 아이템을 지웠는데 아직 보임")
+        relaunch()
+        XCTAssertEqual(cardCount(name), 0, "다시 켠 뒤 지운 아이템이 되살아남")
     }
 
     /// 쓴 기록이 있는 아이템을 지워도 앱이 꺼지지 않는다(3번 되풀이).
@@ -166,7 +170,7 @@ final class QACoreTests: QABase {
     func test11_DeleteUsedItemsNoCrash() {
         launch()
         if allCards().count < 3 { relaunch(); sleep(3) }   // 새로 깐 첫 실행이면 기존 기록이 다시 켤 때 나타난다
-        if allCards().count == 0 { createItem(unique("기록")) }
+        while allCards().count < 3 { createItem(unique("기록"), cost: "5000"); sleep(1) }
         for i in 0..<3 {
             let available = app.buttons.matching(NSPredicate(format: "label ENDSWITH ', 사용 가능'")).allElementsBoundByIndex
             guard let target = available.first else { break }
@@ -184,8 +188,9 @@ final class QACoreTests: QABase {
     }
 
     /// 앱을 지우고 새로 깔면 빈 상태로 시작하고, 껐다 켜도 지운 예전 기록이 돌아오지 않는다.
-    /// (스토어: "기록은 이 기기에만 저장되며 계정이 필요 없습니다") — 실행 전에 앱을 지워야 의미가 있다.
+    /// 실행 전에 앱을 지워야 의미가 있다. iCloud 에 로그인하지 않은 시뮬레이터에서는 iCloud 자동 복원까지는 가리지 못한다.
     func test12_ReinstallStaysEmptyAfterRelaunch() {
+        cleansFirstLaunch = false
         launch()
         let first = allCards().count
         print("QAORIGIN first=\(first)")

@@ -4,6 +4,8 @@ import XCTest
 class QABase: XCTestCase {
     var app: XCUIApplication!
     var lang = "ko"
+    /// 격리: 시험의 첫 실행에서 앞 시험이 남긴 아이템을 지운다(무료 5개 한도에 걸리지 않게).
+    var cleansFirstLaunch = true
 
     override func setUp() {
         continueAfterFailure = false
@@ -19,11 +21,12 @@ class QABase: XCTestCase {
         sleep(1)
         let skip = app.buttons[lang == "ko" ? "건너뛰기" : "Skip"]
         if skip.waitForExistence(timeout: 2) { skip.tap(); sleep(1) }
+        if cleansFirstLaunch { cleansFirstLaunch = false; clearAll() }
     }
 
     /// 첫 화면의 아이템 카드 전부(사용 가능 · 쿨타임 중)
     func allCards() -> [XCUIElement] {
-        app.buttons.matching(NSPredicate(format: "label MATCHES %@", ".+, (사용 가능|쿨타임 .*|Available|Ready|.*left|.*remaining)$")).allElementsBoundByIndex
+        app.buttons.matching(NSPredicate(format: "label MATCHES[c] %@", ".+, (사용 가능|쿨타임 .*|Available|Ready|.*left|.*remaining)$")).allElementsBoundByIndex
     }
 
     /// 격리: 남아 있는 아이템을 길게 눌러 모두 지운다(무료는 5개까지라 매번 비운다).
@@ -31,7 +34,7 @@ class QABase: XCTestCase {
         for _ in 0..<10 {
             guard let c = allCards().first else { return }
             c.press(forDuration: 1.5)
-            let del = app.buttons["삭제"]
+            let del = app.buttons["trash"]   // 메뉴의 삭제(언어와 무관한 식별자)
             if !del.waitForExistence(timeout: 3) {
                 dump("clear_no_menu"); shot("clear_no_menu")
                 XCTFail("길게 눌렀는데 삭제 메뉴가 없음: \(c.label)"); return
@@ -133,5 +136,35 @@ class QABase: XCTestCase {
             let rawKey = t.range(of: "^[a-z][a-zA-Z0-9]*([._][a-zA-Z0-9]+)+$", options: .regularExpression) != nil
             return hangul || rawKey
         }
+    }
+
+    // MARK: 화면 점(픽셀)으로 보는 것
+
+    typealias RGB = (r: Double, g: Double, b: Double)
+
+    /// 그림의 점 색 전부(가로 200점 이하로 줄이지 않고 그대로 읽는다)
+    func pixels(_ image: UIImage) -> (w: Int, h: Int, at: (Int, Int) -> RGB) {
+        let cg = image.cgImage!, w = cg.width, h = cg.height
+        var data = [UInt8](repeating: 0, count: w * h * 4)
+        let ctx = CGContext(data: &data, width: w, height: h, bitsPerComponent: 8, bytesPerRow: w * 4,
+                            space: CGColorSpace(name: CGColorSpace.sRGB)!, bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
+        ctx.draw(cg, in: CGRect(x: 0, y: 0, width: w, height: h))
+        return (w, h, { x, y in let i = (y * w + x) * 4; return (Double(data[i]), Double(data[i + 1]), Double(data[i + 2])) })
+    }
+
+    /// 글자와 바탕의 명도 대비(WCAG). 바탕은 가장 많은 색, 글자는 바탕과 가장 먼 색으로 본다.
+    func contrast(_ element: XCUIElement) -> Double {
+        let p = pixels(element.screenshot().image)
+        func lum(_ c: RGB) -> Double {
+            func f(_ v: Double) -> Double { let s = v / 255; return s <= 0.03928 ? s / 12.92 : pow((s + 0.055) / 1.055, 2.4) }
+            return 0.2126 * f(c.r) + 0.7152 * f(c.g) + 0.0722 * f(c.b)
+        }
+        var count: [Int: (Int, Double)] = [:]
+        for y in 0..<p.h { for x in 0..<p.w {
+            let c = p.at(x, y), key = Int(c.r) << 16 | Int(c.g) << 8 | Int(c.b)
+            count[key] = ((count[key]?.0 ?? 0) + 1, count[key]?.1 ?? lum(c))
+        } }
+        guard let bg = count.values.max(by: { $0.0 < $1.0 })?.1 else { return 0 }
+        return count.values.filter { $0.0 >= 5 }.map { (max($0.1, bg) + 0.05) / (min($0.1, bg) + 0.05) }.max() ?? 0
     }
 }

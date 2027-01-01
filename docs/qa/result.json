@@ -1,42 +1,423 @@
 {
-  "date": "2026-12-15",
-  "commit": "d22ac7d",
+  "date": "2027-01-01",
+  "commit": "d26f6e9",
   "verdict": "fail",
-  "passed": 13,
-  "failed": 4,
+  "passed": 24,
+  "failed": 7,
   "bugs": [
-    {"id": "B1", "title": "쿨타임 중 아이템을 지우다 앱이 꺼짐(1번 발생, 재시험 3번 재현 안 됨, 충돌 기록 있음)", "severity": "high", "locale": "ko", "test": "CoolTimeUITests/QACoreTests/test11_DeleteUsedItemsNoCrash"},
-    {"id": "B2", "title": "미국 영어에서 템플릿 가격 · 절약 금액이 원화(₩)로 보임", "severity": "medium", "locale": "en-US", "test": "CoolTimeUITests/QALocaleTests/test_enUS"},
-    {"id": "B3", "title": "아직 안 쓴 아이템은 지울 방법이 없음(길게 누르면 사용하기 화면이 열림)", "severity": "medium", "locale": "ko", "test": "CoolTimeUITests/QACoreTests/test10_DeleteAvailableItem"},
-    {"id": "B4", "title": "앱을 지우고 새로 깔면 첫 실행은 비고, 다시 켜면 예전 기록이 말없이 돌아옴(스토어의 '이 기기에만 저장'과 다름)", "severity": "medium", "locale": "ko", "test": "CoolTimeUITests/QACoreTests/test12_ReinstallStaysEmptyAfterRelaunch"},
-    {"id": "B5", "title": "쿨타임 중인 카드 본체를 눌러도 반응 없음('깨기' 버튼만 동작)", "severity": "low", "locale": "ko", "test": "CoolTimeUITests/QAButtonTests/test_CooldownCardTapResponds"},
-    {"id": "B6", "title": "영어 요금제 표에서 Unlimited 가 Unlimit-ed 로 끊김", "severity": "low", "locale": "en-US", "test": ""},
-    {"id": "B7", "title": "사용 가능 카드에서 긴 이름이 글자 중간에서 줄바뀜", "severity": "low", "locale": "ko", "test": ""}
+    {
+      "id": "B1",
+      "title": "새 쿨타임에서 어떤 아이콘을 눌러도 목록 맨 끝의 🔥가 골라짐",
+      "severity": "high",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAResistTests/test07_PickedIconIsTheTappedOne"
+    },
+    {
+      "id": "B2",
+      "title": "깰 때 적은 메모와 실제 비용이 상세 기록에 나오지 않음(지출은 예상 비용으로만 계산)",
+      "severity": "medium",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAResistTests/test04_MemoAndCostInHistory"
+    },
+    {
+      "id": "B3",
+      "title": "스토어는 iCloud로 기기끼리 맞춰진다는데 앱의 로드맵은 기기 간 동기화를 아직 만들 기능으로 적음",
+      "severity": "medium",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "id": "B4",
+      "title": "하늘색 글자가 흐려 읽기 어려움(템플릿 · 주기 단추 · 건너뛰기, 대비 1.29~1.75:1)",
+      "severity": "medium",
+      "locale": "ko,en-US",
+      "test": "CoolTimeUITests/QALookTests/test_TextContrast"
+    },
+    {
+      "id": "B5",
+      "title": "아이템이 없는 첫 화면의 바탕이 가운데에만 깔려 양옆이 흰 띠로 남음",
+      "severity": "low",
+      "locale": "ko,en-US",
+      "test": "CoolTimeUITests/QALookTests/test_EmptyHomeBackgroundFillsScreen"
+    },
+    {
+      "id": "B6",
+      "title": "영어 통계 원 안의 글자가 원 테두리와 겹침",
+      "severity": "low",
+      "locale": "en-US",
+      "test": ""
+    }
   ],
   "notChecked": [
     "쿨타임 절반 · 끝 알림 도착",
     "홈 화면 · 잠금 화면 위젯",
-    "Siri 에 목소리로 묻기",
-    "다시 쓸 수 있는 시각을 미리 알림 앱에 잇기",
-    "뒤에서 갑자기 꺼지던 문제 고침",
-    "구독 · 평생 구매 · 구매 복원 · 개발자 응원하기",
-    "다른 기기로 iCloud 복원",
+    "iCloud 동기화, 지웠다 깔았을 때 예전 기록이 돌아오는지",
+    "Siri에게 목소리로 묻기 · 단축어 실행",
+    "구독 · 평생 구매 · 구매 복원 · 선물 · 응원 결제",
     "리뷰 · 개인정보 처리방침 · 지원 페이지 · 퇴사각 바깥 링크",
-    "Apple Watch · visionOS 판",
-    "새 쿨타임의 아이콘 · 카테고리 고르기, 통계 CSV 내보내기",
-    "en-US 사용하기 화면 스크린샷",
+    "파일로 내보낸 백업을 다시 가져오기",
+    "Apple Watch · visionOS 판, 실기기",
     "ko · en-US 를 뺀 23개 언어(ar 오른쪽에서 왼쪽 배치 포함)"
   ],
   "suspects": [
-    {"id": "S1", "title": "iCloud 자동 복원으로 돌아온 아이템이 무료 한도(5개)를 넘어도 무료 상태에 그대로 들어옴(13~17개)", "severity": "low", "locale": "ko", "test": "CoolTimeUITests/QACoreTests/test12_ReinstallStaysEmptyAfterRelaunch"},
-    {"id": "S2", "title": "무료 한도가 찼을 때 템플릿 화면 카드 글씨가 흐리게 보임 — 한도 표시인지 대비 문제인지 못 가림", "severity": "low", "locale": "ko,en-US", "test": "CoolTimeUITests/QALocaleTests/test_ko"}
+    {
+      "id": "S1",
+      "title": "아무것도 참지 않았는데 아이템을 만들자마자 예상 절약이 ₩15,000으로 뜸(비용 ₩5,000 · 1주)",
+      "severity": "low",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "id": "S2",
+      "title": "스토어 설명은 절반 알림 · 위젯 · 아이템별 준수율을 말하지만 유료(Plus · Pro)라는 말이 없음",
+      "severity": "low",
+      "locale": "ko,en-US",
+      "test": ""
+    },
+    {
+      "id": "S3",
+      "title": "Plus 평생($0.99)이 연 구독($2.99)보다 쌈 — 시험용 가격인지 실제 가격인지 모름",
+      "severity": "low",
+      "locale": "ko,en-US",
+      "test": ""
+    },
+    {
+      "id": "S4",
+      "title": "이미 있는 백업 · 내보내기가 '앞으로 만들 기능'에 만드는 중으로 적혀 있음",
+      "severity": "low",
+      "locale": "ko",
+      "test": ""
+    }
   ],
-  "device": "iPhone 16 Plus (iOS 27.2.1, 실기기)",
-  "locales": ["ko", "en-US"],
+  "device": "QA Recheck iPhone Plus (iPhone 16 Plus 시뮬레이터, iOS 27.0)",
+  "locales": [
+    "ko",
+    "en-US"
+  ],
   "failures": [
-    {"feature": "아이템 지우기", "what": "아직 안 쓴 아이템을 길게 눌렀더니 삭제 메뉴 대신 사용하기 화면이 열렸고, 밀어도 지울 방법이 없다", "test": "CoolTimeUITests/QACoreTests/test10_DeleteAvailableItem", "locale": "ko"},
-    {"feature": "기록 저장", "what": "앱을 지우고 새로 깔아 첫 실행엔 0개였는데, 껐다 켜니 지운 앱의 예전 아이템 13개가 안내 없이 돌아왔다", "test": "CoolTimeUITests/QACoreTests/test12_ReinstallStaysEmptyAfterRelaunch", "locale": "ko"},
-    {"feature": "영어 화면", "what": "미국 영어로 켠 템플릿 화면의 가격이 모두 원화(₩)로 나온다", "test": "CoolTimeUITests/QALocaleTests/test_enUS", "locale": "en-US"},
-    {"feature": "쿨타임 중 아이템 누르기", "what": "쿨타임 중인 카드를 눌렀더니 아무 반응이 없다(깨기 버튼만 동작)", "test": "CoolTimeUITests/QAButtonTests/test_CooldownCardTapResponds", "locale": "ko"}
+    {
+      "feature": "메모 · 실제 비용 남기기",
+      "what": "쿨타임을 깨며 메모 '친구생일'과 실제 비용 ₩3,300을 적었는데, 통계의 상세 기록에 메모가 없고 지출은 예상 비용으로만 계산돼 ₩10,000으로 나왔다",
+      "test": "CoolTimeUITests/QAResistTests/test04_MemoAndCostInHistory",
+      "locale": "ko"
+    },
+    {
+      "feature": "고른 아이콘으로 만들기",
+      "what": "커피를 골라 만들었는데 첫 화면 카드가 🔥로 나왔다(카테고리 음식은 제대로 골라졌다)",
+      "test": "CoolTimeUITests/QAResistTests/test06_IconAndCategory",
+      "locale": "ko"
+    },
+    {
+      "feature": "아이콘 고르기",
+      "what": "비행기 · 햄버거 · 게임기 · 피자를 하나씩 눌렀는데 모두 목록 맨 끝의 🔥가 골라졌다",
+      "test": "CoolTimeUITests/QAResistTests/test07_PickedIconIsTheTappedOne",
+      "locale": "ko"
+    },
+    {
+      "feature": "스토어 설명과 앱 안내가 같은가",
+      "what": "스토어는 iCloud로 다른 기기와 맞춰진다고 하는데, 앱의 '앞으로 만들 기능'에는 기기 간 동기화가 아직 만들 것으로 적혀 있다",
+      "test": "",
+      "locale": "ko"
+    },
+    {
+      "feature": "첫 화면 바탕",
+      "what": "아이템이 없는 첫 화면의 회색 바탕이 가운데에만 깔리고 양옆이 흰 띠로 남는다",
+      "test": "CoolTimeUITests/QALookTests/test_EmptyHomeBackgroundFillsScreen",
+      "locale": "ko,en-US"
+    },
+    {
+      "feature": "흐린 글자",
+      "what": "템플릿 이름 · 값, 주기 단추의 하늘색 글자 대비가 1.29~1.75 대 1로, 큰 글자 기준 3 대 1에도 못 미친다",
+      "test": "CoolTimeUITests/QALookTests/test_TextContrast",
+      "locale": "ko,en-US"
+    },
+    {
+      "feature": "영어 통계 원",
+      "what": "원 안의 'Overall success rate' 글자가 원 테두리와 겹친다",
+      "test": "",
+      "locale": "en-US"
+    }
+  ],
+  "checks": [
+    {
+      "area": "핵심 기능",
+      "feature": "이름 없이 추가 막기",
+      "what": "이름을 비우면 추가 단추가 눌리지 않았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test02_AddDisabledWithoutName"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "사용하면 쿨타임 시작",
+      "what": "1주 아이템을 사용하니 6일 23시간 남음으로 바뀌고, 다시 켜도 쿨타임 중이었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test03_UseStartsCooldownAndPersists"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "쿨타임 깨기 전 경고",
+      "what": "남은 시간과 준수율이 낮아진다는 안내가 나왔고, 깨니 통계의 깬 횟수가 1 늘어 다시 켜도 그대로였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test04_BreakCooldownWarnsAndRecords"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "쿨타임 리셋",
+      "what": "리셋하니 사용 가능으로 돌아왔고 다시 켜도 그대로였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test06_ResetCooldownPersists"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "추천 템플릿",
+      "what": "호캉스를 한 번 눌러 첫 화면에 더해졌고 다시 켜도 남았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test07_TemplateAddPersists"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "검색",
+      "what": "이름으로 찾으니 그 아이템이 보였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test08_SearchFilters"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "안 쓴 아이템 지우기 (지난 실패)",
+      "what": "길게 누르니 삭제 메뉴가 나와 지웠고, 다시 켜도 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test10_DeleteAvailableItem"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "쓴 아이템 지우기 (지난 꺼짐)",
+      "what": "사용 기록이 있는 아이템 3개를 잇달아 지워도 앱이 꺼지지 않았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test11_DeleteUsedItemsNoCrash"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "쿨타임 중 참았어요",
+      "what": "참은 횟수 1과 아낀 돈 ₩5,000이 바로 보였고, 쿨타임은 그대로, 다시 켠 통계에도 남았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAResistTests/test01_ResistDuringCooldownPersists"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "사용 가능한 것도 참았어요",
+      "what": "참은 횟수와 아낀 돈 ₩7,000이 보였고 아이템은 사용 가능 그대로였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAResistTests/test02_ResistReadyItem"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "아이템이 다 찼을 때 안내",
+      "what": "여섯째를 더하니 하나를 지우면 된다는 안내가 나왔고, 적던 이름이 남았으며, 하나 지우니 더할 수 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAResistTests/test03_FullListExplainsAndDeletingFreesSlot"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "메모 · 실제 비용 남기기",
+      "what": "쿨타임을 깨며 메모 '친구생일'과 실제 비용 ₩3,300을 적었는데, 통계의 상세 기록에 메모가 없고 지출은 예상 비용으로만 계산돼 ₩10,000으로 나왔다",
+      "result": "fail",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAResistTests/test04_MemoAndCostInHistory"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "기록 CSV 내보내기",
+      "what": "내보내기 창이 떴고, 만들어진 파일에 메모와 실제 비용이 맞게 들어 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAResistTests/test05_ExportCSV"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "고른 아이콘으로 만들기",
+      "what": "커피를 골라 만들었는데 첫 화면 카드가 🔥로 나왔다(카테고리 음식은 제대로 골라졌다)",
+      "result": "fail",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAResistTests/test06_IconAndCategory"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "아이콘 고르기",
+      "what": "비행기 · 햄버거 · 게임기 · 피자를 하나씩 눌렀는데 모두 목록 맨 끝의 🔥가 골라졌다",
+      "result": "fail",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAResistTests/test07_PickedIconIsTheTappedOne"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "스토어 설명과 앱 안내가 같은가",
+      "what": "스토어는 iCloud로 다른 기기와 맞춰진다고 하는데, 앱의 '앞으로 만들 기능'에는 기기 간 동기화가 아직 만들 것으로 적혀 있다",
+      "result": "fail",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "알림 도착",
+      "what": "쿨타임 절반 · 끝 알림은 며칠을 기다려야 해 보지 못했다",
+      "result": "skip",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "위젯",
+      "what": "Pro 결제가 필요하고 홈 · 잠금 화면에 올려야 해 보지 못했다",
+      "result": "skip",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "iCloud 동기화 · 복원 (지난 실패)",
+      "what": "시뮬레이터에 iCloud 로그인이 없어, 지웠다 깔면 예전 기록이 말없이 돌아오는지 가리지 못했다",
+      "result": "skip",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "결제",
+      "what": "구독 · 평생 구매 · 복원 · 선물 · 응원은 결제 전까지만 봤다",
+      "result": "skip",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "area": "저장",
+      "feature": "직접 만든 아이템",
+      "what": "만든 아이템이 강제로 껐다 켠 뒤에도 사용 가능 상태로 남았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test01_CreateCustomItemPersists"
+    },
+    {
+      "area": "저장",
+      "feature": "지운 아이템",
+      "what": "지운 아이템이 다시 켠 뒤에도 돌아오지 않았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test05_DeletePersists"
+    },
+    {
+      "area": "저장",
+      "feature": "첫 안내",
+      "what": "첫 안내를 끝내니 다시 켜도 나오지 않았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test09_OnboardingStaysDone"
+    },
+    {
+      "area": "저장",
+      "feature": "새로 깐 상태",
+      "what": "지우고 새로 깐 뒤 두 번 켜도 아이템이 0개 그대로였다(iCloud 없는 기기 기준)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QACoreTests/test12_ReinstallStaysEmptyAfterRelaunch"
+    },
+    {
+      "area": "다국어",
+      "feature": "영어 주요 화면 (지난 실패)",
+      "what": "새로 깔아 첫 안내부터 요금제까지 20장을 돌았고, 가격이 모두 달러이며 한글이나 키 이름이 없었다",
+      "result": "pass",
+      "locale": "en-US",
+      "test": "CoolTimeUITests/QALocaleTests/test_enUS"
+    },
+    {
+      "area": "다국어",
+      "feature": "한국어 주요 화면",
+      "what": "새로 깔아 첫 안내부터 요금제까지 20장을 돌았고 키 이름 노출이 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QALocaleTests/test_ko"
+    },
+    {
+      "area": "다국어",
+      "feature": "영어 하위 화면",
+      "what": "참았어요 · 통계 · 설정 아래 8개 화면에 번역 안 된 글이 없었다",
+      "result": "pass",
+      "locale": "en-US",
+      "test": "CoolTimeUITests/QALookTests/test_sub_enUS"
+    },
+    {
+      "area": "다국어",
+      "feature": "한국어 하위 화면",
+      "what": "참았어요 · 통계 · 설정 아래 8개 화면에 키 이름 노출이 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QALookTests/test_sub_ko"
+    },
+    {
+      "area": "다국어",
+      "feature": "긴 이름 카드",
+      "what": "긴 이름 셋이 카드에서 잘리지 않고 끝까지 보였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QALookTests/test_LongNameCard"
+    },
+    {
+      "area": "다국어",
+      "feature": "첫 화면 바탕",
+      "what": "아이템이 없는 첫 화면의 회색 바탕이 가운데에만 깔리고 양옆이 흰 띠로 남는다",
+      "result": "fail",
+      "locale": "ko,en-US",
+      "test": "CoolTimeUITests/QALookTests/test_EmptyHomeBackgroundFillsScreen"
+    },
+    {
+      "area": "다국어",
+      "feature": "흐린 글자",
+      "what": "템플릿 이름 · 값, 주기 단추의 하늘색 글자 대비가 1.29~1.75 대 1로, 큰 글자 기준 3 대 1에도 못 미친다",
+      "result": "fail",
+      "locale": "ko,en-US",
+      "test": "CoolTimeUITests/QALookTests/test_TextContrast"
+    },
+    {
+      "area": "다국어",
+      "feature": "영어 통계 원",
+      "what": "원 안의 'Overall success rate' 글자가 원 테두리와 겹친다",
+      "result": "fail",
+      "locale": "en-US",
+      "test": ""
+    },
+    {
+      "area": "버튼",
+      "feature": "설정의 행들",
+      "what": "요금제 · 응원 · 선물 · 함께 쓰는 앱 · 내 데이터 · Siri · 백업 · 앞으로 만들 기능 · 피드백 · 소개 10개가 모두 열리고 돌아올 수 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAButtonTests/test_SettingsRows"
+    },
+    {
+      "area": "버튼",
+      "feature": "통계의 잠긴 칸",
+      "what": "누르니 요금제 화면이 떴고 닫을 수 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAButtonTests/test_StatsLockedOpensPaywall"
+    },
+    {
+      "area": "버튼",
+      "feature": "쿨타임 중 카드 누르기 (지난 실패)",
+      "what": "카드 본체를 누르니 쿨타임 깨기 화면이 열렸다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "CoolTimeUITests/QAButtonTests/test_CooldownCardTapResponds"
+    }
   ]
 }
